@@ -10,6 +10,8 @@ const includeFiles = [
   "colorful-bunch-violin-practice.html",
   "colorful-bunch-violin-score.js",
   "output/music/colorful-bunch-violin.musicxml",
+  "output/music/colorful-bunch-violin-easy.musicxml",
+  "output/pdf/colorful-bunch-violin-easy-a4.pdf",
   "output/pdf/colorful-bunch-all-characters-violin-score.pdf",
   "output/pdf/colorful-bunch-simon-violin-score.pdf",
   "game-runtime.js",

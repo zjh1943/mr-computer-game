@@ -1,0 +1,12 @@
+{
+  "pages": 5,
+  "engine": "Verovio 6.4.1-fbe8f46",
+  "paper": "A4 portrait",
+  "sizeMM": [
+    210,
+    297
+  ],
+  "simplified": true,
+  "maxAttacksPerBeatPerBank": 1,
+  "sourceXml": "/output/music/colorful-bunch-violin-easy.musicxml"
+}

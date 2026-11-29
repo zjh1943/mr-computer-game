@@ -1,5 +1,5 @@
 {
-  "pages": 5,
+  "pages": 8,
   "engine": "Verovio 6.4.1-fbe8f46",
   "paper": "A4 portrait",
   "sizeMM": [
@@ -7,6 +7,7 @@
     297
   ],
   "simplified": true,
-  "maxAttacksPerBeatPerBank": 1,
+  "opponentOriginalRhythm": true,
+  "playerMaxAttacksPerBeat": 2,
   "sourceXml": "/output/music/colorful-bunch-violin-easy.musicxml"
 }

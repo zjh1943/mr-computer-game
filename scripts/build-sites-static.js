@@ -8,6 +8,8 @@ const serverDir = path.join(dist, "server");
 const includeFiles = [
   "index.html",
   "colorful-bunch-violin-practice.html",
+  "colorful-bunch-violin-score.js",
+  "output/pdf/colorful-bunch-all-characters-violin-score.pdf",
   "output/pdf/colorful-bunch-simon-violin-score.pdf",
   "game-runtime.js",
   "game-cache.js",

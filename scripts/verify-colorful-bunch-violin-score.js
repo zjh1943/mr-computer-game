@@ -1,6 +1,7 @@
-const assert=require('node:assert/strict'),fs=require('node:fs');
-const score=fs.readFileSync('colorful-bunch-violin-practice.html','utf8'),model=require('../colorful-bunch-violin-score'),track=require('../dance-reference-data').tracks.find(t=>t.id==='reference-colorful-bunch'),result=model.build(track),notes=result.systems.flatMap(s=>s.banks.flatMap(b=>b.notes));
-assert.equal(notes.length,1815);assert.equal(notes.filter(n=>n.side==='player').length,774);assert.equal(notes.filter(n=>n.side!=='player').length,1041);assert.equal(result.systems[0].banks.length,1);assert(result.systems.some(s=>s.banks.length===2));assert.equal(new Set(notes.map(n=>n.character)).size,19);
-assert(score.includes('所有实际演奏角色'));assert(score.includes('colorful-bunch-violin-score.js'));assert(score.includes('colorful-bunch.ogg'));assert(score.includes('data-full-track="true"'));assert(!score.includes('西蒙独奏预览'));assert(score.includes('并非原调音高听写'));
-assert(fs.existsSync('output/pdf/colorful-bunch-all-characters-violin-score.pdf'));assert(fs.readFileSync('scripts/build-sites-static.js','utf8').includes('colorful-bunch-all-characters-violin-score.pdf'));
-console.log('Complete original violin score: 19 characters, 1815 notes, solo banks omitted when silent.');
+const fs=require('node:fs'),assert=require('node:assert/strict');
+require('./tests/colorful-notation.test');
+const html=fs.readFileSync('colorful-bunch-violin-practice.html','utf8'),m=JSON.parse(fs.readFileSync('assets/violin-score/manifest.json'));
+assert.equal(m.pages,9);assert.equal(m.sourceHeads,1815);assert(html.includes('colorful-bunch.ogg'));assert(html.includes('manifest.json'));assert(!html.includes("shape(svg,'ellipse'"));
+for(let i=1;i<=m.pages;i++)assert(fs.statSync('assets/violin-score/page-'+i+'.svg').size>10000);
+assert(fs.statSync('output/pdf/colorful-bunch-all-characters-violin-score.pdf').size>10000);
+console.log('Professional score assets and complete audio verified.');

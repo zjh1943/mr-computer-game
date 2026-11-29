@@ -1,0 +1,13 @@
+{
+  "sourceHeads": 1815,
+  "bars": 146,
+  "ticksPerQuarter": 24,
+  "voicesBalanced": true,
+  "mapping": [
+    "E4",
+    "G4",
+    "B4",
+    "D5"
+  ],
+  "unknownOriginalKey": true
+}

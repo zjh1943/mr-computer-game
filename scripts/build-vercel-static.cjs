@@ -5,6 +5,7 @@ fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});
 for(const f of fs.readdirSync(root))if(/\.(html|css|js|svg)$/.test(f)&&f!=='server.js')fs.copyFileSync(path.join(root,f),path.join(out,f));
 for(const d of ['assets','rhythm-world'])if(fs.existsSync(path.join(root,d)))fs.cpSync(path.join(root,d),path.join(out,d),{recursive:true});
 if(fs.existsSync(path.join(root,'output/pdf'))){fs.mkdirSync(path.join(out,'output'),{recursive:true});fs.cpSync(path.join(root,'output/pdf'),path.join(out,'output/pdf'),{recursive:true});}
+if(fs.existsSync(path.join(root,'output/music')))fs.cpSync(path.join(root,'output/music'),path.join(out,'output/music'),{recursive:true});
 fs.mkdirSync(path.join(out,'games'),{recursive:true});
 const computer=fs.readFileSync(path.join(root,'computer.html'),'utf8');
 for(const g of games){

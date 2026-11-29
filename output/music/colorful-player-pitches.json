@@ -1,0 +1,7748 @@
+{
+  "method": "YIN on isolated Voices-Player stem; automatic draft, not aurally verified",
+  "source": "assets/dance-reference/stems/colorful-bunch/Voices-Player.ogg",
+  "octaveShift": 12,
+  "lowNotesRaisedAnotherOctave": true,
+  "notes": [
+    {
+      "index": 21,
+      "time": 3.60902,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.976,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 22,
+      "time": 3.83459,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.94,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 25,
+      "time": 3.94737,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.958,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 27,
+      "time": 4.06015,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.963,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 29,
+      "time": 4.28571,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.948,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 31,
+      "time": 4.51128,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.964,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 33,
+      "time": 4.73684,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.946,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 35,
+      "time": 4.84962,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.955,
+      "rms": 0.0571,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 37,
+      "time": 4.96241,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.976,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 38,
+      "time": 5.18797,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.967,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 41,
+      "time": 5.41353,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 42,
+      "time": 5.6391,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.948,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 45,
+      "time": 5.75188,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.956,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 47,
+      "time": 5.86466,
+      "midi": 49,
+      "rawMidi": 49.15,
+      "confidence": 0.814,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 49,
+      "time": 6.09023,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.943,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 50,
+      "time": 6.20301,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.956,
+      "rms": 0.0578,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 52,
+      "time": 6.31579,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.98,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 55,
+      "time": 6.54135,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.947,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 57,
+      "time": 6.76692,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.98,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 62,
+      "time": 6.99248,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.942,
+      "rms": 0.0564,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 64,
+      "time": 7.21805,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.959,
+      "rms": 0.0583,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 75,
+      "time": 8.57143,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 78,
+      "time": 9.02256,
+      "midi": 61,
+      "rawMidi": 60.53,
+      "confidence": 0.939,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 84,
+      "time": 9.3609,
+      "midi": 56,
+      "rawMidi": 56.22,
+      "confidence": 0.73,
+      "rms": 0.0534,
+      "review": true,
+      "violinMidi": 68
+    },
+    {
+      "index": 85,
+      "time": 9.69925,
+      "midi": 59,
+      "rawMidi": 59.26,
+      "confidence": 0.901,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 89,
+      "time": 10.15038,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.954,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 92,
+      "time": 10.37594,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.945,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 95,
+      "time": 10.82707,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.951,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 103,
+      "time": 11.50376,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.957,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 105,
+      "time": 11.72932,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.957,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 107,
+      "time": 12.06767,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.957,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 111,
+      "time": 12.40602,
+      "midi": 53,
+      "rawMidi": 53.04,
+      "confidence": 0.973,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 65
+    },
+    {
+      "index": 112,
+      "time": 12.63158,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.952,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 115,
+      "time": 12.74436,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.958,
+      "rms": 0.057,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 118,
+      "time": 12.85714,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.964,
+      "rms": 0.0587,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 120,
+      "time": 12.96992,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.961,
+      "rms": 0.0569,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 121,
+      "time": 13.30827,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.97,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 124,
+      "time": 13.42105,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.973,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 126,
+      "time": 13.53383,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.964,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 127,
+      "time": 13.64662,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.974,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 129,
+      "time": 13.87218,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.982,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 133,
+      "time": 14.21053,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.959,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 135,
+      "time": 14.43609,
+      "midi": 42,
+      "rawMidi": 42.03,
+      "confidence": 0.99,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 183,
+      "time": 21.65414,
+      "midi": 49,
+      "rawMidi": 49.06,
+      "confidence": 0.621,
+      "rms": 0.054,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 185,
+      "time": 21.8797,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 187,
+      "time": 21.99248,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.969,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 189,
+      "time": 22.10526,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.96,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 191,
+      "time": 22.33083,
+      "midi": 49,
+      "rawMidi": 49.06,
+      "confidence": 0.642,
+      "rms": 0.0525,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 193,
+      "time": 22.55639,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 195,
+      "time": 22.66917,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.96,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 197,
+      "time": 22.78195,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.958,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 199,
+      "time": 22.89474,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.966,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 201,
+      "time": 23.00752,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.979,
+      "rms": 0.0575,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 203,
+      "time": 23.23308,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.94,
+      "rms": 0.0514,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 205,
+      "time": 23.34586,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.964,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 207,
+      "time": 23.45865,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.666,
+      "rms": 0.058,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 209,
+      "time": 23.68421,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.964,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 211,
+      "time": 23.79699,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 213,
+      "time": 23.90977,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.965,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 215,
+      "time": 24.13534,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.615,
+      "rms": 0.0521,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 217,
+      "time": 24.3609,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.972,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 219,
+      "time": 24.47368,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 221,
+      "time": 24.58647,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.974,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 223,
+      "time": 24.69925,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 226,
+      "time": 24.81203,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.975,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 227,
+      "time": 25.26316,
+      "midi": 49,
+      "rawMidi": 49.06,
+      "confidence": 0.64,
+      "rms": 0.0535,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 229,
+      "time": 25.48872,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.964,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 231,
+      "time": 25.6015,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 233,
+      "time": 25.71429,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.964,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 235,
+      "time": 25.93985,
+      "midi": 49,
+      "rawMidi": 49.07,
+      "confidence": 0.659,
+      "rms": 0.0366,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 237,
+      "time": 26.05263,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.661,
+      "rms": 0.0389,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 239,
+      "time": 26.2782,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.62,
+      "rms": 0.0536,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 241,
+      "time": 26.39098,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.969,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 243,
+      "time": 26.50376,
+      "midi": 49,
+      "rawMidi": 49.06,
+      "confidence": 0.589,
+      "rms": 0.0527,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 245,
+      "time": 26.61654,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.971,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 247,
+      "time": 26.84211,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.925,
+      "rms": 0.0507,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 249,
+      "time": 26.95489,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 252,
+      "time": 27.06767,
+      "midi": 49,
+      "rawMidi": 49.06,
+      "confidence": 0.69,
+      "rms": 0.0558,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 254,
+      "time": 27.29323,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.967,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 256,
+      "time": 27.40602,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.0512,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 258,
+      "time": 27.5188,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.96,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 260,
+      "time": 27.74436,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.972,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 262,
+      "time": 27.85714,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.974,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 264,
+      "time": 27.96992,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.953,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 266,
+      "time": 28.1203,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.96,
+      "rms": 0.0593,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 268,
+      "time": 28.27068,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.95,
+      "rms": 0.0573,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 269,
+      "time": 28.42105,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.97,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 272,
+      "time": 28.57143,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.982,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 274,
+      "time": 28.7218,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.961,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 276,
+      "time": 28.87218,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.966,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 289,
+      "time": 36.09023,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.974,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 291,
+      "time": 36.20301,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.982,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 292,
+      "time": 36.31579,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 293,
+      "time": 36.42857,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.954,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 294,
+      "time": 36.65414,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.984,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 295,
+      "time": 36.76692,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.971,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 297,
+      "time": 36.8797,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.965,
+      "rms": 0.0567,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 298,
+      "time": 36.99248,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 299,
+      "time": 37.10526,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.984,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 300,
+      "time": 37.21805,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.969,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 301,
+      "time": 37.33083,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.979,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 302,
+      "time": 37.44361,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.964,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 304,
+      "time": 37.55639,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.985,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 305,
+      "time": 37.66917,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.969,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 306,
+      "time": 37.78195,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.967,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 308,
+      "time": 37.89474,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.98,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 309,
+      "time": 38.00752,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.949,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 310,
+      "time": 38.1203,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.981,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 311,
+      "time": 38.23308,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.987,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 312,
+      "time": 38.45865,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.953,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 314,
+      "time": 38.57143,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.973,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 315,
+      "time": 38.68421,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 316,
+      "time": 38.79699,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.978,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 317,
+      "time": 38.90977,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.959,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 318,
+      "time": 39.02256,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.978,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 319,
+      "time": 39.13534,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.989,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 321,
+      "time": 39.24812,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.972,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 322,
+      "time": 39.3609,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.953,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 323,
+      "time": 39.47368,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.988,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 324,
+      "time": 39.58647,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.978,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 326,
+      "time": 39.69925,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.952,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 327,
+      "time": 39.81203,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.981,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 328,
+      "time": 39.92481,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.943,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 329,
+      "time": 40.03759,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.976,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 330,
+      "time": 40.15038,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.953,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 331,
+      "time": 40.26316,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.987,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 333,
+      "time": 40.37594,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.958,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 334,
+      "time": 40.48872,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.978,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 335,
+      "time": 40.6015,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.952,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 336,
+      "time": 40.71429,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.986,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 337,
+      "time": 40.82707,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.955,
+      "rms": 0.0562,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 338,
+      "time": 40.93985,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.981,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 339,
+      "time": 41.05263,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.956,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 341,
+      "time": 41.16541,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.983,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 342,
+      "time": 41.2782,
+      "midi": 58,
+      "rawMidi": 58.04,
+      "confidence": 0.971,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 343,
+      "time": 41.39098,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.961,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 345,
+      "time": 41.50376,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.978,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 346,
+      "time": 41.61654,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.95,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 347,
+      "time": 41.72932,
+      "midi": 52,
+      "rawMidi": 52.03,
+      "confidence": 0.974,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 348,
+      "time": 41.84211,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.989,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 349,
+      "time": 42.06767,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.958,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 351,
+      "time": 42.18045,
+      "midi": 52,
+      "rawMidi": 52.03,
+      "confidence": 0.98,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 352,
+      "time": 42.29323,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.97,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 353,
+      "time": 42.40602,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.979,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 354,
+      "time": 42.5188,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.948,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 355,
+      "time": 42.63158,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.979,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 356,
+      "time": 42.74436,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.989,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 357,
+      "time": 42.85714,
+      "midi": 52,
+      "rawMidi": 52.03,
+      "confidence": 0.976,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 359,
+      "time": 42.96992,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.955,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 361,
+      "time": 43.08271,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.966,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 362,
+      "time": 43.19549,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.947,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 363,
+      "time": 43.30827,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.967,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 428,
+      "time": 50.52632,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 430,
+      "time": 50.6391,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.971,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 433,
+      "time": 50.75188,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 434,
+      "time": 50.86466,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.966,
+      "rms": 0.0504,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 436,
+      "time": 50.97744,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.969,
+      "rms": 0.0512,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 439,
+      "time": 51.09023,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 440,
+      "time": 51.20301,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.967,
+      "rms": 0.0512,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 443,
+      "time": 51.42857,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.965,
+      "rms": 0.0506,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 445,
+      "time": 51.54135,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.973,
+      "rms": 0.0497,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 448,
+      "time": 51.65414,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.973,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 449,
+      "time": 51.76692,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.969,
+      "rms": 0.05,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 451,
+      "time": 51.8797,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.976,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 454,
+      "time": 51.99248,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.985,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 456,
+      "time": 52.10526,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.948,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 458,
+      "time": 52.33083,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.947,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 460,
+      "time": 52.44361,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.976,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 463,
+      "time": 52.55639,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.98,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 464,
+      "time": 52.66917,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.954,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 466,
+      "time": 52.78195,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.984,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 469,
+      "time": 52.89474,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.981,
+      "rms": 0.0518,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 470,
+      "time": 53.00752,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.957,
+      "rms": 0.0515,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 473,
+      "time": 53.23308,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.955,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 475,
+      "time": 53.34586,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.983,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 478,
+      "time": 53.45865,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.984,
+      "rms": 0.0516,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 479,
+      "time": 53.57143,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.954,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 481,
+      "time": 53.68421,
+      "midi": 58,
+      "rawMidi": 58.06,
+      "confidence": 0.966,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 484,
+      "time": 53.79699,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.977,
+      "rms": 0.0518,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 486,
+      "time": 53.90977,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.968,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 488,
+      "time": 54.13534,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.954,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 490,
+      "time": 54.24812,
+      "midi": 54,
+      "rawMidi": 54.05,
+      "confidence": 0.948,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 493,
+      "time": 54.3609,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.957,
+      "rms": 0.0573,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 494,
+      "time": 54.47368,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.968,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 496,
+      "time": 54.58647,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.96,
+      "rms": 0.0571,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 499,
+      "time": 54.69925,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.964,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 500,
+      "time": 54.81203,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.968,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 503,
+      "time": 55.03759,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.971,
+      "rms": 0.0567,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 505,
+      "time": 55.15038,
+      "midi": 54,
+      "rawMidi": 54.05,
+      "confidence": 0.96,
+      "rms": 0.0582,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 508,
+      "time": 55.26316,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.963,
+      "rms": 0.058,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 509,
+      "time": 55.37594,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.972,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 511,
+      "time": 55.48872,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.0574,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 514,
+      "time": 55.6015,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.963,
+      "rms": 0.0588,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 515,
+      "time": 55.71429,
+      "midi": 66,
+      "rawMidi": 66.02,
+      "confidence": 0.969,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 518,
+      "time": 55.93985,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.93,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 520,
+      "time": 56.05263,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.975,
+      "rms": 0.0505,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 522,
+      "time": 56.16541,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.984,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 524,
+      "time": 56.2782,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.946,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 526,
+      "time": 56.39098,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.978,
+      "rms": 0.0499,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 528,
+      "time": 56.50376,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.986,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 530,
+      "time": 56.61654,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.951,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 533,
+      "time": 56.84211,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.945,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 535,
+      "time": 56.95489,
+      "midi": 52,
+      "rawMidi": 52.03,
+      "confidence": 0.982,
+      "rms": 0.0518,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 537,
+      "time": 57.06767,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.986,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 539,
+      "time": 57.18045,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.95,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 542,
+      "time": 57.29323,
+      "midi": 52,
+      "rawMidi": 52.01,
+      "confidence": 0.99,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 543,
+      "time": 57.40602,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.946,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 546,
+      "time": 57.5188,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.938,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 548,
+      "time": 57.74436,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.948,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 552,
+      "time": 57.96992,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.964,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 553,
+      "time": 58.19549,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.0568,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 554,
+      "time": 58.42105,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.964,
+      "rms": 0.0579,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 559,
+      "time": 64.51128,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 561,
+      "time": 64.73684,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 565,
+      "time": 64.96241,
+      "midi": 54,
+      "rawMidi": 54.22,
+      "confidence": 0.83,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 566,
+      "time": 65.41353,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.0413,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 567,
+      "time": 65.86466,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.0261,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 568,
+      "time": 66.54135,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 569,
+      "time": 66.76692,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 570,
+      "time": 67.21805,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 571,
+      "time": 67.66917,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 572,
+      "time": 67.89474,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.955,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 573,
+      "time": 68.1203,
+      "midi": 49,
+      "rawMidi": 49.07,
+      "confidence": 0.63,
+      "rms": 0.0554,
+      "review": true,
+      "violinMidi": 61
+    },
+    {
+      "index": 575,
+      "time": 68.23308,
+      "midi": 42,
+      "rawMidi": 42.03,
+      "confidence": 0.965,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 576,
+      "time": 68.34586,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.957,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 577,
+      "time": 68.45865,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.961,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 581,
+      "time": 68.57143,
+      "midi": 54,
+      "rawMidi": 54.23,
+      "confidence": 0.79,
+      "rms": 0.0538,
+      "review": true,
+      "violinMidi": 66
+    },
+    {
+      "index": 582,
+      "time": 69.02256,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.962,
+      "rms": 0.0446,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 583,
+      "time": 69.47368,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.961,
+      "rms": 0.0265,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 584,
+      "time": 70.6015,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.0261,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 585,
+      "time": 70.82707,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.962,
+      "rms": 0.0316,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 586,
+      "time": 71.05263,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.963,
+      "rms": 0.0362,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 587,
+      "time": 71.2782,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.962,
+      "rms": 0.0425,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 588,
+      "time": 71.50376,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.963,
+      "rms": 0.0478,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 589,
+      "time": 71.72932,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.965,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 591,
+      "time": 71.95489,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.981,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 593,
+      "time": 72.18045,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.976,
+      "rms": 0.0579,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 658,
+      "time": 79.3985,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 662,
+      "time": 79.73684,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.983,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 666,
+      "time": 80.07519,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.957,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 669,
+      "time": 80.30075,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.963,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 672,
+      "time": 80.52632,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.982,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 675,
+      "time": 80.75188,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.97,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 677,
+      "time": 80.86466,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.977,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 679,
+      "time": 80.97744,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.946,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 681,
+      "time": 81.09023,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.969,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 683,
+      "time": 81.20301,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.971,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 687,
+      "time": 81.54135,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.956,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 691,
+      "time": 81.8797,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.991,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 694,
+      "time": 82.10526,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.966,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 697,
+      "time": 82.33083,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.941,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 700,
+      "time": 82.55639,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.949,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 702,
+      "time": 82.66917,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.953,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 704,
+      "time": 82.78195,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.984,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 706,
+      "time": 82.89474,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.953,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 708,
+      "time": 83.00752,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.951,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 712,
+      "time": 83.34586,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.976,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 716,
+      "time": 83.68421,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.963,
+      "rms": 0.0525,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 719,
+      "time": 83.90977,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.954,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 722,
+      "time": 84.13534,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.981,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 725,
+      "time": 84.3609,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.964,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 727,
+      "time": 84.47368,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.945,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 729,
+      "time": 84.58647,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.973,
+      "rms": 0.0566,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 731,
+      "time": 84.69925,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.943,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 733,
+      "time": 84.81203,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.947,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 737,
+      "time": 85.15038,
+      "midi": 57,
+      "rawMidi": 57.04,
+      "confidence": 0.991,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 69
+    },
+    {
+      "index": 741,
+      "time": 85.48872,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.947,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 744,
+      "time": 85.71429,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.987,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 748,
+      "time": 86.05263,
+      "midi": 57,
+      "rawMidi": 57.03,
+      "confidence": 0.993,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 69
+    },
+    {
+      "index": 751,
+      "time": 86.39098,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.957,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 758,
+      "time": 88.64662,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 759,
+      "time": 88.87218,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.991,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 760,
+      "time": 89.09774,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.978,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 762,
+      "time": 89.54887,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 763,
+      "time": 89.77444,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.993,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 764,
+      "time": 90,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 770,
+      "time": 92.25564,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 772,
+      "time": 92.4812,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.993,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 774,
+      "time": 92.70677,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.978,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 776,
+      "time": 93.15789,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 777,
+      "time": 93.38346,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.989,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 779,
+      "time": 93.60902,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 781,
+      "time": 93.83459,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.971,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 783,
+      "time": 94.96241,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.893,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 785,
+      "time": 95.41353,
+      "midi": 65,
+      "rawMidi": 65.06,
+      "confidence": 0.909,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 77
+    },
+    {
+      "index": 787,
+      "time": 95.6391,
+      "midi": 63,
+      "rawMidi": 63.07,
+      "confidence": 0.919,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 789,
+      "time": 96.76692,
+      "midi": 58,
+      "rawMidi": 58.08,
+      "confidence": 0.923,
+      "rms": 0.0562,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 790,
+      "time": 97.21805,
+      "midi": 60,
+      "rawMidi": 60.04,
+      "confidence": 0.982,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 72
+    },
+    {
+      "index": 793,
+      "time": 97.44361,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.959,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 795,
+      "time": 98.57143,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.967,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 797,
+      "time": 99.02256,
+      "midi": 65,
+      "rawMidi": 65.03,
+      "confidence": 0.912,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 77
+    },
+    {
+      "index": 799,
+      "time": 99.24812,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.979,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 800,
+      "time": 99.58647,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.985,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 803,
+      "time": 99.92481,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.966,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 805,
+      "time": 100.15038,
+      "midi": 44,
+      "rawMidi": 44.02,
+      "confidence": 0.879,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 56
+    },
+    {
+      "index": 806,
+      "time": 100.6015,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.949,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 809,
+      "time": 101.05263,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.967,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 836,
+      "time": 104.88722,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 839,
+      "time": 105.33835,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 843,
+      "time": 105.78947,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 847,
+      "time": 106.2406,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 851,
+      "time": 106.69173,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 856,
+      "time": 107.14286,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 860,
+      "time": 107.59398,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.975,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 864,
+      "time": 108.04511,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.975,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 866,
+      "time": 108.27068,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.96,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 869,
+      "time": 108.49624,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.943,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 871,
+      "time": 108.7218,
+      "midi": 54,
+      "rawMidi": 54.02,
+      "confidence": 0.949,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 874,
+      "time": 108.94737,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.949,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 876,
+      "time": 109.17293,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.952,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 879,
+      "time": 109.3985,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.966,
+      "rms": 0.049,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 880,
+      "time": 109.51128,
+      "midi": 65,
+      "rawMidi": 65.02,
+      "confidence": 0.915,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 77
+    },
+    {
+      "index": 882,
+      "time": 109.62406,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.931,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 883,
+      "time": 109.73684,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.961,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 886,
+      "time": 109.84962,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.927,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 888,
+      "time": 110.07519,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.948,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 891,
+      "time": 110.30075,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.943,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 893,
+      "time": 110.52632,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.947,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 896,
+      "time": 110.75188,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.934,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 898,
+      "time": 110.97744,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.992,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 901,
+      "time": 111.20301,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.937,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 902,
+      "time": 111.31579,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.959,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 904,
+      "time": 111.42857,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.938,
+      "rms": 0.0525,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 905,
+      "time": 111.54135,
+      "midi": 65,
+      "rawMidi": 65.01,
+      "confidence": 0.897,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 77
+    },
+    {
+      "index": 908,
+      "time": 111.65414,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.949,
+      "rms": 0.0517,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 910,
+      "time": 111.8797,
+      "midi": 54,
+      "rawMidi": 54.02,
+      "confidence": 0.953,
+      "rms": 0.0566,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 913,
+      "time": 112.10526,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.941,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 915,
+      "time": 112.33083,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.952,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 918,
+      "time": 112.55639,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.947,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 920,
+      "time": 112.78195,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.948,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 923,
+      "time": 113.00752,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.95,
+      "rms": 0.0525,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 925,
+      "time": 113.23308,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.982,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 928,
+      "time": 113.45865,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.943,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 930,
+      "time": 113.68421,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.97,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 933,
+      "time": 113.90977,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.971,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 935,
+      "time": 114.13534,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.972,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 938,
+      "time": 114.3609,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.962,
+      "rms": 0.057,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 940,
+      "time": 114.58647,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.966,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 943,
+      "time": 114.81203,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.971,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 944,
+      "time": 114.92481,
+      "midi": 63,
+      "rawMidi": 63.04,
+      "confidence": 0.949,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 946,
+      "time": 115.03759,
+      "midi": 65,
+      "rawMidi": 65.03,
+      "confidence": 0.905,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 77
+    },
+    {
+      "index": 947,
+      "time": 115.15038,
+      "midi": 66,
+      "rawMidi": 66.0,
+      "confidence": 0.955,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 950,
+      "time": 115.26316,
+      "midi": 68,
+      "rawMidi": 68.04,
+      "confidence": 0.883,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 951,
+      "time": 115.37594,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.956,
+      "rms": 0.0518,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 952,
+      "time": 115.48872,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.955,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 964,
+      "time": 117.5188,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.959,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 965,
+      "time": 117.63158,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.987,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 966,
+      "time": 117.74436,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.952,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 967,
+      "time": 117.96992,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.982,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 970,
+      "time": 118.19549,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.99,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 971,
+      "time": 118.42105,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.974,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 972,
+      "time": 118.64662,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.956,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 977,
+      "time": 118.87218,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.967,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 993,
+      "time": 121.12782,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.959,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 994,
+      "time": 121.2406,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.986,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 995,
+      "time": 121.35338,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.959,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 996,
+      "time": 121.46617,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.926,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 997,
+      "time": 121.57895,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.955,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1000,
+      "time": 121.69173,
+      "midi": 63,
+      "rawMidi": 63.04,
+      "confidence": 0.941,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1001,
+      "time": 121.80451,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.954,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1002,
+      "time": 121.91729,
+      "midi": 63,
+      "rawMidi": 63.04,
+      "confidence": 0.947,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1003,
+      "time": 122.03008,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.965,
+      "rms": 0.0567,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1006,
+      "time": 122.14286,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.982,
+      "rms": 0.0574,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1007,
+      "time": 122.25564,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.928,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1010,
+      "time": 122.36842,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.987,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1011,
+      "time": 122.4812,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.978,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1023,
+      "time": 124.73684,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.959,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1024,
+      "time": 124.84962,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.975,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1025,
+      "time": 124.96241,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.952,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1026,
+      "time": 125.18797,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.978,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1029,
+      "time": 125.41353,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.988,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1030,
+      "time": 125.6391,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1031,
+      "time": 125.86466,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.955,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1036,
+      "time": 126.09023,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.957,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1052,
+      "time": 128.34586,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.961,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1053,
+      "time": 128.45865,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.988,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1054,
+      "time": 128.57143,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.96,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1055,
+      "time": 128.68421,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.935,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1056,
+      "time": 128.79699,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.949,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1059,
+      "time": 128.90977,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.941,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1060,
+      "time": 129.02256,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.952,
+      "rms": 0.0522,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1061,
+      "time": 129.13534,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.941,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1062,
+      "time": 129.24812,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.965,
+      "rms": 0.0568,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1065,
+      "time": 129.3609,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.981,
+      "rms": 0.0567,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1066,
+      "time": 129.47368,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.923,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1069,
+      "time": 129.58647,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.978,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1070,
+      "time": 129.69925,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.969,
+      "rms": 0.0572,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1072,
+      "time": 129.92481,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.946,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1075,
+      "time": 130.6015,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.98,
+      "rms": 0.057,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1079,
+      "time": 131.05263,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.95,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1081,
+      "time": 131.2782,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.962,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1107,
+      "time": 137.14286,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.974,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1108,
+      "time": 137.25564,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.952,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1109,
+      "time": 137.36842,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.967,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1110,
+      "time": 137.4812,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.962,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1112,
+      "time": 137.59398,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.968,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1113,
+      "time": 137.70677,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.951,
+      "rms": 0.0516,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1114,
+      "time": 137.81955,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.965,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1118,
+      "time": 138.04511,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.967,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1119,
+      "time": 138.15789,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.951,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1120,
+      "time": 138.27068,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.956,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1122,
+      "time": 138.38346,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.963,
+      "rms": 0.0492,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1124,
+      "time": 138.49624,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.954,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1125,
+      "time": 138.60902,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.966,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1127,
+      "time": 138.7218,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.954,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1128,
+      "time": 138.94737,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.952,
+      "rms": 0.05,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1130,
+      "time": 139.06015,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.964,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1131,
+      "time": 139.17293,
+      "midi": 63,
+      "rawMidi": 63.04,
+      "confidence": 0.95,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1133,
+      "time": 139.28571,
+      "midi": 68,
+      "rawMidi": 68.05,
+      "confidence": 0.897,
+      "rms": 0.048,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1134,
+      "time": 139.3985,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.951,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1135,
+      "time": 139.51128,
+      "midi": 66,
+      "rawMidi": 66.02,
+      "confidence": 0.948,
+      "rms": 0.0497,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1136,
+      "time": 139.62406,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.95,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1139,
+      "time": 139.84962,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.951,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1141,
+      "time": 139.96241,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.962,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1143,
+      "time": 140.07519,
+      "midi": 68,
+      "rawMidi": 68.03,
+      "confidence": 0.888,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1144,
+      "time": 140.18797,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.947,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1146,
+      "time": 140.30075,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.943,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1147,
+      "time": 140.41353,
+      "midi": 68,
+      "rawMidi": 68.03,
+      "confidence": 0.883,
+      "rms": 0.0508,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1148,
+      "time": 140.52632,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.951,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1151,
+      "time": 140.75188,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.966,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1152,
+      "time": 140.86466,
+      "midi": 68,
+      "rawMidi": 68.03,
+      "confidence": 0.893,
+      "rms": 0.0512,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1153,
+      "time": 140.97744,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.96,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1154,
+      "time": 141.09023,
+      "midi": 70,
+      "rawMidi": 70.02,
+      "confidence": 0.923,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 82
+    },
+    {
+      "index": 1156,
+      "time": 141.20301,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.964,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1157,
+      "time": 141.31579,
+      "midi": 68,
+      "rawMidi": 68.04,
+      "confidence": 0.893,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1158,
+      "time": 141.42857,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.963,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1161,
+      "time": 141.65414,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.967,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1162,
+      "time": 141.76692,
+      "midi": 68,
+      "rawMidi": 68.04,
+      "confidence": 0.894,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1164,
+      "time": 141.8797,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.963,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1165,
+      "time": 141.99248,
+      "midi": 70,
+      "rawMidi": 70.01,
+      "confidence": 0.922,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 82
+    },
+    {
+      "index": 1167,
+      "time": 142.10526,
+      "midi": 64,
+      "rawMidi": 64.07,
+      "confidence": 0.898,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1168,
+      "time": 142.21805,
+      "midi": 68,
+      "rawMidi": 68.04,
+      "confidence": 0.874,
+      "rms": 0.0478,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1169,
+      "time": 142.33083,
+      "midi": 70,
+      "rawMidi": 70.01,
+      "confidence": 0.918,
+      "rms": 0.0474,
+      "review": false,
+      "violinMidi": 82
+    },
+    {
+      "index": 1171,
+      "time": 142.55639,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.945,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1173,
+      "time": 142.66917,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.953,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1174,
+      "time": 142.78195,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.949,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1176,
+      "time": 142.89474,
+      "midi": 68,
+      "rawMidi": 68.04,
+      "confidence": 0.899,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 80
+    },
+    {
+      "index": 1177,
+      "time": 143.00752,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.944,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1178,
+      "time": 143.1203,
+      "midi": 66,
+      "rawMidi": 66.0,
+      "confidence": 0.962,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1180,
+      "time": 143.23308,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.947,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1182,
+      "time": 143.45865,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.95,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1184,
+      "time": 143.57143,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.949,
+      "rms": 0.0511,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1186,
+      "time": 143.68421,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.95,
+      "rms": 0.0507,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1187,
+      "time": 143.79699,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.946,
+      "rms": 0.0502,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1188,
+      "time": 143.90977,
+      "midi": 64,
+      "rawMidi": 64.06,
+      "confidence": 0.947,
+      "rms": 0.0466,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1190,
+      "time": 144.02256,
+      "midi": 66,
+      "rawMidi": 66.0,
+      "confidence": 0.948,
+      "rms": 0.0486,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1192,
+      "time": 144.13534,
+      "midi": 64,
+      "rawMidi": 64.05,
+      "confidence": 0.946,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1193,
+      "time": 144.24812,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.955,
+      "rms": 0.0523,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1194,
+      "time": 144.3609,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.971,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1195,
+      "time": 144.58647,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.972,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1196,
+      "time": 144.69925,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.98,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1197,
+      "time": 144.81203,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.951,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1198,
+      "time": 145.03759,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.966,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1199,
+      "time": 145.15038,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.975,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1200,
+      "time": 145.26316,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.962,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1201,
+      "time": 145.37594,
+      "midi": 65,
+      "rawMidi": 65.03,
+      "confidence": 0.91,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 77
+    },
+    {
+      "index": 1202,
+      "time": 145.48872,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.93,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1203,
+      "time": 145.6015,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.941,
+      "rms": 0.0525,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1204,
+      "time": 145.71429,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.942,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1205,
+      "time": 145.82707,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.949,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1206,
+      "time": 145.93985,
+      "midi": 60,
+      "rawMidi": 60.04,
+      "confidence": 0.973,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 72
+    },
+    {
+      "index": 1207,
+      "time": 146.16541,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.933,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1208,
+      "time": 146.39098,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.981,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1209,
+      "time": 146.50376,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.991,
+      "rms": 0.0581,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1210,
+      "time": 146.72932,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.994,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1211,
+      "time": 146.95489,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.976,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1212,
+      "time": 147.06767,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.961,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1213,
+      "time": 147.29323,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.942,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1214,
+      "time": 147.40602,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.979,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1215,
+      "time": 147.5188,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.978,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1216,
+      "time": 147.74436,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.975,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1217,
+      "time": 147.96992,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.945,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1218,
+      "time": 148.19549,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.969,
+      "rms": 0.0566,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1219,
+      "time": 148.30827,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.961,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1220,
+      "time": 148.64662,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.96,
+      "rms": 0.0564,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1221,
+      "time": 148.7594,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.941,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1222,
+      "time": 148.87218,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.974,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1223,
+      "time": 149.09774,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.982,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1224,
+      "time": 149.21053,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.984,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1225,
+      "time": 149.32331,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.969,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1226,
+      "time": 149.54887,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.968,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1227,
+      "time": 149.66165,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.966,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1228,
+      "time": 149.77444,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.942,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1229,
+      "time": 150,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.975,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1230,
+      "time": 150.11278,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.978,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1231,
+      "time": 150.33835,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.99,
+      "rms": 0.0516,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1232,
+      "time": 150.45113,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.995,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1233,
+      "time": 150.56391,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.982,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1234,
+      "time": 150.67669,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.955,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1235,
+      "time": 150.90226,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.979,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1236,
+      "time": 151.12782,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.987,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1237,
+      "time": 151.35338,
+      "midi": 59,
+      "rawMidi": 59.03,
+      "confidence": 0.929,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1238,
+      "time": 151.57895,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.973,
+      "rms": 0.0587,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1239,
+      "time": 151.80451,
+      "midi": 63,
+      "rawMidi": 63.04,
+      "confidence": 0.946,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1240,
+      "time": 151.91729,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.977,
+      "rms": 0.058,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1241,
+      "time": 152.03008,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.982,
+      "rms": 0.057,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1242,
+      "time": 152.25564,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.923,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1243,
+      "time": 152.4812,
+      "midi": 49,
+      "rawMidi": 49.05,
+      "confidence": 0.955,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1244,
+      "time": 152.59398,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.967,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1245,
+      "time": 152.81955,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.985,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1246,
+      "time": 153.04511,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.984,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1247,
+      "time": 153.15789,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.987,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1248,
+      "time": 153.38346,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.954,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1249,
+      "time": 153.60902,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.983,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1250,
+      "time": 153.7218,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.988,
+      "rms": 0.0575,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1251,
+      "time": 153.94737,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.993,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1252,
+      "time": 154.17293,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.972,
+      "rms": 0.0564,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1253,
+      "time": 154.28571,
+      "midi": 61,
+      "rawMidi": 61.0,
+      "confidence": 0.94,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1254,
+      "time": 154.51128,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.94,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1255,
+      "time": 154.62406,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.981,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1256,
+      "time": 154.73684,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.976,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1257,
+      "time": 154.96241,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.966,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1258,
+      "time": 155.18797,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.94,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1259,
+      "time": 155.41353,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.969,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1260,
+      "time": 155.52632,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.956,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1261,
+      "time": 155.75188,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.933,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1262,
+      "time": 155.86466,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.971,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1263,
+      "time": 155.97744,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.945,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1264,
+      "time": 156.09023,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.969,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1265,
+      "time": 156.31579,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.983,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1266,
+      "time": 156.42857,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.985,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1267,
+      "time": 156.54135,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.964,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1268,
+      "time": 156.76692,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.967,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1269,
+      "time": 156.8797,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.971,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1270,
+      "time": 156.99248,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.948,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1271,
+      "time": 157.21805,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.949,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1272,
+      "time": 157.33083,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.979,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1273,
+      "time": 157.55639,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.97,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1274,
+      "time": 157.66917,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.989,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1275,
+      "time": 157.78195,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.979,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1276,
+      "time": 157.89474,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.927,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1277,
+      "time": 158.1203,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.98,
+      "rms": 0.0578,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1278,
+      "time": 158.34586,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.984,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1279,
+      "time": 158.57143,
+      "midi": 59,
+      "rawMidi": 59.03,
+      "confidence": 0.93,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1280,
+      "time": 158.79699,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.978,
+      "rms": 0.058,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1281,
+      "time": 159.02256,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.943,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1282,
+      "time": 159.13534,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.976,
+      "rms": 0.058,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1283,
+      "time": 159.24812,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.974,
+      "rms": 0.0567,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1284,
+      "time": 159.47368,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.925,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1285,
+      "time": 159.69925,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1286,
+      "time": 160.15038,
+      "midi": 48,
+      "rawMidi": 48.04,
+      "confidence": 0.991,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 60
+    },
+    {
+      "index": 1288,
+      "time": 160.82707,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1321,
+      "time": 167.81955,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.978,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1323,
+      "time": 168.04511,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.937,
+      "rms": 0.0494,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1324,
+      "time": 168.15789,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.956,
+      "rms": 0.0571,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1326,
+      "time": 168.27068,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.967,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1328,
+      "time": 168.49624,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.928,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1329,
+      "time": 168.60902,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.955,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1331,
+      "time": 168.7218,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1333,
+      "time": 168.94737,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.944,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1335,
+      "time": 169.17293,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.967,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1337,
+      "time": 169.3985,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.961,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1339,
+      "time": 169.62406,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.972,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1341,
+      "time": 169.84962,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.939,
+      "rms": 0.0492,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1342,
+      "time": 169.96241,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.96,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1344,
+      "time": 170.07519,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1346,
+      "time": 170.30075,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.939,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1347,
+      "time": 170.41353,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.951,
+      "rms": 0.0571,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1349,
+      "time": 170.52632,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.978,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1350,
+      "time": 170.6391,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.983,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1352,
+      "time": 170.75188,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.974,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1353,
+      "time": 170.86466,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.991,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1355,
+      "time": 170.97744,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.967,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1357,
+      "time": 171.20301,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.964,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1359,
+      "time": 171.42857,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.967,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1361,
+      "time": 171.65414,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.965,
+      "rms": 0.0511,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1362,
+      "time": 171.76692,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.982,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1364,
+      "time": 171.8797,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.972,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1366,
+      "time": 172.10526,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.956,
+      "rms": 0.0514,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1367,
+      "time": 172.21805,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.979,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1369,
+      "time": 172.33083,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.939,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1371,
+      "time": 172.55639,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.976,
+      "rms": 0.0575,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1373,
+      "time": 172.78195,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.96,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1375,
+      "time": 173.00752,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.952,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1377,
+      "time": 173.23308,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.959,
+      "rms": 0.0568,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1379,
+      "time": 173.45865,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.941,
+      "rms": 0.0517,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1380,
+      "time": 173.57143,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.975,
+      "rms": 0.0574,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1382,
+      "time": 173.68421,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.959,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1384,
+      "time": 173.90977,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.975,
+      "rms": 0.0522,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1385,
+      "time": 174.02256,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.982,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1387,
+      "time": 174.13534,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.981,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1389,
+      "time": 174.3609,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.965,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1390,
+      "time": 174.58647,
+      "midi": 46,
+      "rawMidi": 46.04,
+      "confidence": 0.94,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1392,
+      "time": 174.69925,
+      "midi": 47,
+      "rawMidi": 47.03,
+      "confidence": 0.985,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 59
+    },
+    {
+      "index": 1394,
+      "time": 174.81203,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.951,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1428,
+      "time": 182.25564,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1429,
+      "time": 182.4812,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.98,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1432,
+      "time": 182.81955,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.995,
+      "rms": 0.0521,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1433,
+      "time": 183.04511,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.977,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1436,
+      "time": 183.15789,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.945,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1437,
+      "time": 183.38346,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.982,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1440,
+      "time": 183.60902,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.984,
+      "rms": 0.0563,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1442,
+      "time": 183.83459,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.972,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1443,
+      "time": 184.06015,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.963,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1446,
+      "time": 184.28571,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.977,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1447,
+      "time": 184.3985,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.988,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1449,
+      "time": 184.51128,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.97,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1451,
+      "time": 184.73684,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.973,
+      "rms": 0.0518,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1453,
+      "time": 184.84962,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.956,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1454,
+      "time": 184.96241,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.967,
+      "rms": 0.052,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1457,
+      "time": 185.18797,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.975,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1459,
+      "time": 185.30075,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.963,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1461,
+      "time": 185.41353,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1463,
+      "time": 185.6391,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.971,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1465,
+      "time": 185.75188,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.972,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1467,
+      "time": 185.86466,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.965,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1468,
+      "time": 186.09023,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.976,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1471,
+      "time": 186.42857,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.994,
+      "rms": 0.0524,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1472,
+      "time": 186.65414,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.949,
+      "rms": 0.0562,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1475,
+      "time": 186.76692,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.948,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1476,
+      "time": 186.99248,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.978,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1479,
+      "time": 187.21805,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.982,
+      "rms": 0.0562,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1481,
+      "time": 187.44361,
+      "midi": 59,
+      "rawMidi": 59.03,
+      "confidence": 0.917,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1483,
+      "time": 187.66917,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.97,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1485,
+      "time": 188.1203,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.971,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1487,
+      "time": 188.34586,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.943,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1488,
+      "time": 188.57143,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.952,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1491,
+      "time": 189.02256,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.976,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1496,
+      "time": 191.50376,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.973,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1497,
+      "time": 191.95489,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.973,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1498,
+      "time": 192.40602,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.972,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1499,
+      "time": 192.85714,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.975,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1504,
+      "time": 195.11278,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.986,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1505,
+      "time": 195.56391,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.984,
+      "rms": 0.0569,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1506,
+      "time": 196.01504,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.985,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1507,
+      "time": 196.46617,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.986,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1512,
+      "time": 198.7218,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.973,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1513,
+      "time": 199.17293,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.973,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1514,
+      "time": 199.62406,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.968,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1515,
+      "time": 200.07519,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.972,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1520,
+      "time": 202.33083,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.96,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1521,
+      "time": 202.78195,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.96,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1522,
+      "time": 203.23308,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.958,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1523,
+      "time": 203.68421,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.961,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1528,
+      "time": 206.39098,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.96,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1529,
+      "time": 206.50376,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.985,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1530,
+      "time": 206.61654,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.968,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1531,
+      "time": 206.84211,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.956,
+      "rms": 0.0562,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1532,
+      "time": 206.95489,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.986,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1533,
+      "time": 207.06767,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.975,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1538,
+      "time": 210,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.959,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1539,
+      "time": 210.11278,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.975,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1542,
+      "time": 210.22556,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.965,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1543,
+      "time": 210.45113,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.957,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1544,
+      "time": 210.56391,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.98,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1545,
+      "time": 210.67669,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.967,
+      "rms": 0.0559,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1548,
+      "time": 211.12782,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.972,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1549,
+      "time": 211.46617,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.957,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1550,
+      "time": 211.80451,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.98,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1551,
+      "time": 212.70677,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.996,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1552,
+      "time": 212.93233,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.971,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1555,
+      "time": 213.27068,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.953,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1556,
+      "time": 213.60902,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.983,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1557,
+      "time": 214.51128,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.997,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1560,
+      "time": 214.73684,
+      "midi": 66,
+      "rawMidi": 66.03,
+      "confidence": 0.939,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1561,
+      "time": 215.07519,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.938,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1562,
+      "time": 215.41353,
+      "midi": 61,
+      "rawMidi": 61.01,
+      "confidence": 0.907,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1563,
+      "time": 216.09023,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.992,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1564,
+      "time": 216.31579,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.974,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1565,
+      "time": 216.54135,
+      "midi": 47,
+      "rawMidi": 47.03,
+      "confidence": 0.974,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 59
+    },
+    {
+      "index": 1570,
+      "time": 217.44361,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.969,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1584,
+      "time": 225.56391,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.958,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1585,
+      "time": 225.78947,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.966,
+      "rms": 0.0594,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1586,
+      "time": 226.2406,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.963,
+      "rms": 0.0576,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1587,
+      "time": 226.46617,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.057,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1589,
+      "time": 226.91729,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.969,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1590,
+      "time": 227.36842,
+      "midi": 58,
+      "rawMidi": 58.03,
+      "confidence": 0.92,
+      "rms": 0.0579,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1593,
+      "time": 228.04511,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.981,
+      "rms": 0.0572,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1595,
+      "time": 228.7218,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.968,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1596,
+      "time": 228.94737,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.98,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1598,
+      "time": 229.17293,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.936,
+      "rms": 0.0572,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1599,
+      "time": 230.30075,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.953,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1601,
+      "time": 230.52632,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.978,
+      "rms": 0.0523,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1602,
+      "time": 230.75188,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.986,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1604,
+      "time": 230.97744,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.984,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1605,
+      "time": 231.20301,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.971,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1606,
+      "time": 231.31579,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.98,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1608,
+      "time": 231.54135,
+      "midi": 52,
+      "rawMidi": 52.01,
+      "confidence": 0.982,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1609,
+      "time": 231.76692,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.952,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1611,
+      "time": 231.99248,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.984,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1612,
+      "time": 232.10526,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.977,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1613,
+      "time": 232.33083,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.988,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1615,
+      "time": 232.55639,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.973,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1617,
+      "time": 232.78195,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.969,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1618,
+      "time": 232.89474,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.976,
+      "rms": 0.0571,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1619,
+      "time": 233.1203,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.987,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1620,
+      "time": 233.23308,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.94,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1621,
+      "time": 233.45865,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.975,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1623,
+      "time": 233.68421,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.954,
+      "rms": 0.0571,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1624,
+      "time": 233.79699,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.964,
+      "rms": 0.0549,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1625,
+      "time": 234.02256,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.949,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1626,
+      "time": 234.13534,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.98,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1627,
+      "time": 234.3609,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.953,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1628,
+      "time": 234.58647,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.966,
+      "rms": 0.0546,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1629,
+      "time": 234.81203,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.973,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1630,
+      "time": 235.03759,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.979,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1635,
+      "time": 236.39098,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.986,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1636,
+      "time": 236.61654,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.979,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1637,
+      "time": 236.84211,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.943,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1638,
+      "time": 237.06767,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.961,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1642,
+      "time": 237.96992,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1644,
+      "time": 238.19549,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.973,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1646,
+      "time": 238.42105,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.98,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1647,
+      "time": 238.64662,
+      "midi": 52,
+      "rawMidi": 52.02,
+      "confidence": 0.978,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 64
+    },
+    {
+      "index": 1651,
+      "time": 239.77444,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.957,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1652,
+      "time": 239.88722,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.974,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1653,
+      "time": 240,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.951,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1654,
+      "time": 240.11278,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.974,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1655,
+      "time": 240.33835,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.946,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1656,
+      "time": 240.45113,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.979,
+      "rms": 0.0548,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1657,
+      "time": 240.67669,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.946,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1658,
+      "time": 240.78947,
+      "midi": 47,
+      "rawMidi": 47.04,
+      "confidence": 0.988,
+      "rms": 0.0558,
+      "review": false,
+      "violinMidi": 59
+    },
+    {
+      "index": 1663,
+      "time": 241.80451,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1664,
+      "time": 242.03008,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.975,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1667,
+      "time": 242.70677,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.985,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1668,
+      "time": 242.93233,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.949,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1671,
+      "time": 243.60902,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.96,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1672,
+      "time": 243.83459,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.964,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1675,
+      "time": 244.51128,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.974,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1678,
+      "time": 244.73684,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.945,
+      "rms": 0.053,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1681,
+      "time": 244.96241,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.98,
+      "rms": 0.056,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1686,
+      "time": 245.18797,
+      "midi": 56,
+      "rawMidi": 56.04,
+      "confidence": 0.985,
+      "rms": 0.0554,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1687,
+      "time": 245.41353,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.938,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1688,
+      "time": 245.6391,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.981,
+      "rms": 0.0518,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1691,
+      "time": 246.31579,
+      "midi": 56,
+      "rawMidi": 56.03,
+      "confidence": 0.997,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 68
+    },
+    {
+      "index": 1692,
+      "time": 246.54135,
+      "midi": 59,
+      "rawMidi": 59.03,
+      "confidence": 0.934,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1695,
+      "time": 247.21805,
+      "midi": 59,
+      "rawMidi": 59.02,
+      "confidence": 0.953,
+      "rms": 0.0532,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1696,
+      "time": 247.44361,
+      "midi": 63,
+      "rawMidi": 63.04,
+      "confidence": 0.948,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1699,
+      "time": 248.1203,
+      "midi": 66,
+      "rawMidi": 66.01,
+      "confidence": 0.971,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 78
+    },
+    {
+      "index": 1703,
+      "time": 248.23308,
+      "midi": 63,
+      "rawMidi": 63.05,
+      "confidence": 0.947,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1704,
+      "time": 248.34586,
+      "midi": 64,
+      "rawMidi": 64.04,
+      "confidence": 0.936,
+      "rms": 0.0539,
+      "review": false,
+      "violinMidi": 76
+    },
+    {
+      "index": 1705,
+      "time": 248.45865,
+      "midi": 63,
+      "rawMidi": 63.06,
+      "confidence": 0.955,
+      "rms": 0.0556,
+      "review": false,
+      "violinMidi": 75
+    },
+    {
+      "index": 1706,
+      "time": 248.57143,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.931,
+      "rms": 0.0538,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1707,
+      "time": 248.68421,
+      "midi": 59,
+      "rawMidi": 59.03,
+      "confidence": 0.929,
+      "rms": 0.0526,
+      "review": false,
+      "violinMidi": 71
+    },
+    {
+      "index": 1708,
+      "time": 248.79699,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.978,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1709,
+      "time": 249.02256,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.961,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1712,
+      "time": 249.13534,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.971,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1713,
+      "time": 249.3609,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.975,
+      "rms": 0.0536,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1715,
+      "time": 249.47368,
+      "midi": 49,
+      "rawMidi": 49.03,
+      "confidence": 0.974,
+      "rms": 0.0545,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1718,
+      "time": 249.69925,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1720,
+      "time": 249.81203,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1721,
+      "time": 250.03759,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.974,
+      "rms": 0.0533,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1724,
+      "time": 250.15038,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.976,
+      "rms": 0.0544,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1725,
+      "time": 250.37594,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.975,
+      "rms": 0.0525,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1728,
+      "time": 250.6015,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.977,
+      "rms": 0.0535,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1730,
+      "time": 250.82707,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.983,
+      "rms": 0.054,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1731,
+      "time": 250.93985,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.982,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1733,
+      "time": 251.16541,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.988,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1736,
+      "time": 251.2782,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.984,
+      "rms": 0.0547,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1737,
+      "time": 251.50376,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.985,
+      "rms": 0.0541,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1739,
+      "time": 251.61654,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.985,
+      "rms": 0.0552,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1742,
+      "time": 251.84211,
+      "midi": 51,
+      "rawMidi": 51.03,
+      "confidence": 0.987,
+      "rms": 0.0528,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1743,
+      "time": 251.95489,
+      "midi": 51,
+      "rawMidi": 51.01,
+      "confidence": 0.986,
+      "rms": 0.0543,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1747,
+      "time": 252.18045,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.986,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1749,
+      "time": 252.40602,
+      "midi": 51,
+      "rawMidi": 51.02,
+      "confidence": 0.986,
+      "rms": 0.0527,
+      "review": false,
+      "violinMidi": 63
+    },
+    {
+      "index": 1750,
+      "time": 252.63158,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.949,
+      "rms": 0.0542,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1754,
+      "time": 252.74436,
+      "midi": 54,
+      "rawMidi": 54.05,
+      "confidence": 0.964,
+      "rms": 0.0568,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1757,
+      "time": 252.96992,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.962,
+      "rms": 0.0586,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1758,
+      "time": 253.08271,
+      "midi": 54,
+      "rawMidi": 54.05,
+      "confidence": 0.966,
+      "rms": 0.0599,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1763,
+      "time": 253.30827,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.964,
+      "rms": 0.055,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1765,
+      "time": 253.42105,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.965,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1767,
+      "time": 253.64662,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.963,
+      "rms": 0.0592,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1771,
+      "time": 253.7594,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.965,
+      "rms": 0.0575,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1773,
+      "time": 253.98496,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.963,
+      "rms": 0.0531,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1779,
+      "time": 254.21053,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.963,
+      "rms": 0.0561,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1781,
+      "time": 254.43609,
+      "midi": 61,
+      "rawMidi": 61.02,
+      "confidence": 0.964,
+      "rms": 0.0534,
+      "review": false,
+      "violinMidi": 73
+    },
+    {
+      "index": 1784,
+      "time": 254.66165,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.984,
+      "rms": 0.0557,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1789,
+      "time": 254.88722,
+      "midi": 54,
+      "rawMidi": 54.04,
+      "confidence": 0.956,
+      "rms": 0.0529,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1792,
+      "time": 255.11278,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.968,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1797,
+      "time": 255.33835,
+      "midi": 58,
+      "rawMidi": 58.05,
+      "confidence": 0.983,
+      "rms": 0.0565,
+      "review": false,
+      "violinMidi": 70
+    },
+    {
+      "index": 1801,
+      "time": 255.56391,
+      "midi": 54,
+      "rawMidi": 54.03,
+      "confidence": 0.957,
+      "rms": 0.0555,
+      "review": false,
+      "violinMidi": 66
+    },
+    {
+      "index": 1805,
+      "time": 255.78947,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.971,
+      "rms": 0.0551,
+      "review": false,
+      "violinMidi": 61
+    },
+    {
+      "index": 1809,
+      "time": 256.01504,
+      "midi": 46,
+      "rawMidi": 46.03,
+      "confidence": 0.975,
+      "rms": 0.0553,
+      "review": false,
+      "violinMidi": 58
+    },
+    {
+      "index": 1812,
+      "time": 256.2406,
+      "midi": 49,
+      "rawMidi": 49.04,
+      "confidence": 0.973,
+      "rms": 0.0537,
+      "review": false,
+      "violinMidi": 61
+    }
+  ]
+}

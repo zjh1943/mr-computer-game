@@ -38,9 +38,9 @@ def drawsvg(file,top,bottom):
  drawing.scale(scale,scale);renderPDF.draw(drawing,c,(W-drawing.width*scale)/2,top-drawing.height*scale)
 for page in range(1,manifest['pages']+1):
  text('Colorful Bunch · 分级版小提琴谱',36,H-28,14)
- text('左侧对手保留原节奏；右侧我方简化为单音，以四分、八分音符为主。',36,H-46,9)
- text('两边有音才合奏，休止不演奏。音位 E4 / G4 / B4 / D5，非原调音高听写。',36,H-61,8)
+ text('左侧保留原节奏；右侧加回八分、十六分音符和长音延音线。',36,H-46,9)
+ text('右侧按人声自动估音并移高八度，? 待校听；左侧仍为四音位节奏谱。',36,H-61,8)
  c.setFont('Bravura',13);c.drawString(W-105,H-29,'\ueca5');text('= 133',W-90,H-27,10)
  drawsvg(ROOT/f'assets/violin-score-easy/page-{page}.svg',H-74,38)
- text(f'A4 竖向 · 4/4 · 简化节奏 · 第 {page} / {manifest["pages"]} 页',36,24,8);c.showPage()
+ text(f'A4 竖向 · 4/4 · 分级练习 · 第 {page} / {manifest["pages"]} 页',36,24,8);c.showPage()
 c.save();print(OUT)

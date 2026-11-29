@@ -1,25 +1,25 @@
-// Opponent keeps its source rhythm; player uses a monophonic eighth-note reduction.
 const fs=require('fs');
 const source=require('../dance-reference-data').tracks.find(t=>t.id==='reference-colorful-bunch');
 const {Q,BAR,buildNotation,toMusicXML}=require('./build-colorful-notation.cjs');
+const pitches=require('../output/music/colorful-player-pitches.json');
+const pitchByIndex=new Map(pitches.notes.map(n=>[n.index,n]));
+const pitchNames=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
 function buildEasy(track=source){
- const full=buildNotation(track),step=Q/2;
- for(const measure of full.measures){
-  const original=measure.parts[1],candidates=original.voices.flatMap(v=>v.events).filter(e=>!e.rest),events=[];
-  for(let start=measure.from;start<measure.from+BAR;start+=step){
-   const candidatesHere=candidates.filter(e=>e.start<start+step&&e.start+e.duration>start);
-   // Prefer a new attack; otherwise carry the selected long tone without rearticulating it.
-   const chosen=candidatesHere.sort((a,b)=>Number(b.attack)-Number(a.attack)||a.start-b.start)[0];
-   const head=chosen?.heads[0];events.push(head?{start,duration:step,type:'eighth',heads:[head],source:chosen.source,attack:true}:{start,duration:step,type:'eighth',rest:true});
-  }
-  const merged=[];
-  for(const event of events){const prev=merged.at(-1);if(prev&&prev.rest&&event.rest&&prev.start%Q===0&&prev.duration===step){prev.duration=Q;prev.type='quarter';}else if(prev&&!prev.rest&&!event.rest&&prev.heads[0].index===event.heads[0].index){prev.duration+=step;}else merged.push(event);}
-  const {split}=require('./build-colorful-notation.cjs');const final=[];
-  for(const e of merged){if(e.rest){final.push(e);continue;}for(const f of split(e.start,e.duration)){final.push({...e,...f,attack:f.start===e.start,tieIn:f.start>e.start,tieOut:f.start+f.duration<e.start+e.duration});}}
-  if(final.every(e=>e.rest))final.splice(0,final.length,{start:measure.from,duration:BAR,type:'whole',rest:true,fullRest:true});
-  measure.parts[1]={...original,voices:[{voice:1,events:final}]};
+ const full=buildNotation(track),beat=60/track.bpm,step=Q/4,chosen=new Map();
+ track.notes.forEach((n,index)=>{if(n.side!=='player')return;const tick=Math.round(n.time/beat*Q/step)*step;const old=chosen.get(tick);if(!old||(n.hold||0)>(old.hold||0))chosen.set(tick,{...n,originalIndex:index,time:tick/Q*beat,hold:n.hold?Math.max(step,Math.round(n.hold/beat*Q/step)*step)/Q*beat:0});});
+ const rightNotes=[...chosen.values()].sort((a,b)=>a.time-b.time);
+ const reduced=buildNotation({...track,notes:rightNotes});
+ for(let i=0;i<full.measures.length;i++){
+  const part=reduced.measures[i].parts[1];
+  for(const v of part.voices)for(const e of v.events)if(!e.rest){const head=e.heads[0],originalIndex=head.originalIndex,p=pitchByIndex.get(originalIndex);e.heads=[{...head,index:originalIndex,...(p?{pitch:pitchNames[p.violinMidi%12]+(Math.floor(p.violinMidi/12)-1),pitchReview:p.review}: {})}];}
+  // Suggested violin bowing: short connected runs within a beat, distinct from held-note ties.
+  for(const voice of part.voices){for(let beat=0;beat<4;beat++){
+   const start=full.measures[i].from+beat*Q,run=voice.events.filter(e=>e.start>=start&&e.start<start+Q);
+   if(run.length>=2&&run.length<=4&&run.every(e=>!e.rest&&e.attack&&!e.tieIn&&!e.tieOut)&&run.at(-1).start+run.at(-1).duration<=start+Q){run[0].slurStart=true;run.at(-1).slurStop=true;}
+  }}
+  full.measures[i].parts[1]=part;
  }
  return full;
 }
-if(require.main===module){const m=buildEasy();let xml=toMusicXML(m).replaceAll('Violin rhythm study - original chart positions','Opponent original rhythm / player simplified').replaceAll('Original chart rhythm / four-position practice mapping','Opponent original chart / player eighth-note reduction');xml=xml.replace(/<words>([^<]*)<\/words>/g,(_,label)=>{const labels=label.split(' / ');return '<words font-size="8">'+labels.slice(0,2).join(' / ')+(labels.length>2?' 等':'')+'</words>';});fs.writeFileSync('output/music/colorful-bunch-violin-easy.musicxml',xml);console.log('Opponent rhythm preserved; player eighth-note reduction.');}
+if(require.main===module){const model=buildEasy();let xml=toMusicXML(model).replaceAll('Violin rhythm study - original chart positions','Player melody study - automatic pitch draft').replaceAll('Original chart rhythm / four-position practice mapping','Player stem pitch estimate; opponent four-position rhythm study');xml=xml.replace(/<words>([^<]*)<\/words>/g,(_,label)=>{const labels=label.split(' / ');return '<words font-size="8">'+labels.slice(0,2).join(' / ')+(labels.length>2?' 等':'')+'</words>';});fs.writeFileSync('output/music/colorful-bunch-violin-easy.musicxml',xml);fs.writeFileSync('output/music/colorful-player-practice-notes.json',JSON.stringify(model.measures.flatMap(m=>m.parts[1].voices.flatMap(v=>v.events.filter(e=>!e.rest).map(e=>({time:e.start/Q*60/model.bpm,duration:e.duration/Q*60/model.bpm,pitch:e.heads[0].pitch,index:e.heads[0].index,tieIn:!!e.tieIn,tieOut:!!e.tieOut})))),null,2));console.log('Player melody draft with sixteenth-note detail, source holds and stem pitch estimates.');}
 module.exports={buildEasy};

@@ -9,9 +9,18 @@
  const needsOwnVoice=(track,hero,time)=>!!hero&&normalId(performerAt(track,time))!==hero;
  const duetPartners={oren:'raddy',raddy:'oren',clukr:'vineria',vineria:'clukr'};
  const partnerFor=hero=>duetPartners[normalId(hero)]||null;
- const selectedVoicesAt=(track,hero,time)=>hero?[hero,partnerFor(hero)].filter(Boolean):[];
+ function openingPairAt(track,hero,time){
+  const selected=normalId(hero);if(!['oren','raddy'].includes(selected))return null;
+  const initial=track.initial||{},pair=['oren','raddy'],roles=['dad','gf'];
+  if(!pair.every(id=>roles.some(role=>normalId(initial[role])===id)))return null;
+  const arrival=(track.events||[]).find(event=>roles.includes(event.side)&&event.character&&!pair.includes(normalId(event.character)));
+  if(time>=(arrival?.time??Infinity))return null;
+  return {partner:partnerFor(selected),ownRole:roles.find(role=>normalId(initial[role])===selected),until:arrival?.time??Infinity};
+ }
+ const selectedVoicesAt=(track,hero,time)=>hero?(openingPairAt(track,hero,time)?[hero]:[hero,partnerFor(hero)].filter(Boolean)):[];
  const replaceSourcePlayer=(track,hero,time)=>!!hero&&!selectedVoicesAt(track,hero,time).includes(normalId(performerAt(track,time)));
  function stageLayoutAt(track,hero,time){
+  const opening=openingPairAt(track,hero,time);if(opening)return {mode:'opening-pair',matching:[opening.ownRole],hidden:[opening.ownRole]};
   const roles=rolesAt(track,time),player=normalId(hero||roles.player||track.lead),team=hero?selectedVoicesAt(track,hero,time):[player],opponents=['dad','gf'].filter(role=>roles[role]),matching=opponents.filter(role=>team.includes(normalId(roles[role])));
   if(matching.length)return {mode:team.length>1?'same-pair':'same-solo',matching,hidden:opponents};
   const active=new Set((track.notes||[]).filter(n=>n.animate&&time>=n.time&&time<n.time+Math.max(.85,n.hold||0)).map(n=>n.side));
@@ -30,17 +39,17 @@
   for(const material of materials.values()){material.fallback=buffers.get(material.art.audio);material.voiceStart=audibleOffset(material.fallback);}
   return start=>{
    const gain=ctx.createGain(),sources=[],limiter=ctx.createDynamicsCompressor?.();if(limiter){limiter.threshold.value=-6;limiter.knee.value=12;limiter.ratio.value=4;limiter.attack.value=.006;limiter.release.value=.12;gain.connect(limiter).connect(ctx.destination);}else gain.connect(ctx.destination);const list=track.notes.filter(n=>n.side==='player'&&n.hit!==false);
-   for(let i=0;i<list.length;i++){const note=list[i];for(const id of selectedVoicesAt(track,hero,note.time)){
+   for(let i=0;i<list.length;i++){const note=list[i],activeVoices=selectedVoicesAt(track,hero,note.time);for(const id of activeVoices){
     if(!needsOwnVoice(track,id,note.time))continue;
     const {bank,fallback,voiceStart}=materials.get(id);let reference=bank[note.lane],buffer=reference?buffers.get(reference.audio):fallback;
     if(reference&&reference.offset+reference.duration>buffer.duration){reference=null;buffer=fallback;}
     const rate=reference?1:2**([-2,0,2,4][note.lane]/12),offset=reference?reference.offset:voiceStart,length=Math.min(Math.max(.18,note.hold||.32),Math.max(.08,(list[i+1]?.time??note.time+.5)-note.time-.015),reference?.duration??Infinity,(buffer.duration-offset)/rate);
-    const at=start+note.time,source=ctx.createBufferSource(),envelope=ctx.createGain();source.buffer=buffer;source.playbackRate.value=rate;source.connect(envelope).connect(gain);envelope.gain.setValueAtTime(0,at);envelope.gain.linearRampToValueAtTime(voices.length>1?1.05:1.4,at+.008);envelope.gain.setValueAtTime(voices.length>1?1.05:1.4,at+Math.max(.009,length-.025));envelope.gain.linearRampToValueAtTime(0,at+length);source.start(at,offset,length*rate);source.onended=()=>{source.disconnect();envelope.disconnect();};sources.push({source,envelope});
+    const at=start+note.time,source=ctx.createBufferSource(),envelope=ctx.createGain();source.buffer=buffer;source.playbackRate.value=rate;source.connect(envelope).connect(gain);envelope.gain.setValueAtTime(0,at);envelope.gain.linearRampToValueAtTime(activeVoices.length>1?1.05:1.4,at+.008);envelope.gain.setValueAtTime(activeVoices.length>1?1.05:1.4,at+Math.max(.009,length-.025));envelope.gain.linearRampToValueAtTime(0,at+length);source.start(at,offset,length*rate);source.onended=()=>{source.disconnect();envelope.disconnect();};sources.push({source,envelope});
    }}
    return {setVoice(enabled){gain.gain.setValueAtTime(enabled?1:0,ctx.currentTime);},stop(){for(const {source,envelope} of sources){source.onended=null;try{source.stop();}catch{}source.disconnect();envelope.disconnect();}gain.disconnect();limiter?.disconnect();}};
   };
  }
 
- const api={performerAt,performanceAt,facingScale,names,needsOwnVoice,prepareVoice,audibleOffset,rolesAt,stageLayoutAt,loadReferences,partnerFor,selectedVoicesAt,replaceSourcePlayer};
+ const api={openingPairAt,performerAt,performanceAt,facingScale,names,needsOwnVoice,prepareVoice,audibleOffset,rolesAt,stageLayoutAt,loadReferences,partnerFor,selectedVoicesAt,replaceSourcePlayer};
  if(typeof module!=='undefined')module.exports=api;else window.DanceCharacterChoice=api;
 })();

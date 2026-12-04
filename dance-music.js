@@ -8,6 +8,7 @@
   ];
   const cast=typeof module!=='undefined'?require('./dance-cast.js'):window.DanceCast;
   const reference=typeof module!=='undefined'?require('./dance-reference-data.js'):window.DanceReferenceData;
+  if(typeof module!=='undefined'){const horror=require('./dance-horror-data.js');Object.assign(reference.characters,horror.characters);reference.tracks.push(...horror.tracks);}
   const custom={...previousMixes[0],id:'mix-sunny',name:'原版 SPRUNKI 合奏',artist:'拖入角色 · 原版正常音色',cast:['oren','raddy'],duration:78.8,originalMix:true,captionLoop:9.6,captions:[{time:0,text:'HELLO!'},{time:.9,text:'WOULD YOU LIKE'},{time:2.2,text:'TO HAVE SOME FUN'},{time:3.2,text:'WITH US RIGHT NOW?'},{time:7.7,text:'COME AND SING!'}]};
   const order=[...previousMixes[0].mix.map(s=>s.id),...Object.keys(cast).filter(id=>!previousMixes[0].mix.some(s=>s.id===id)&&!cast[id].silent)];
   // Mr. Tree and Mr. Computer keep their untouched, single-phrase source clips.

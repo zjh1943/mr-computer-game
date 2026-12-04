@@ -2,6 +2,7 @@
 (()=>{
  const normalId=id=>id?.replace(/-(playable|angry)$/,'');
  const names={oren:'奥伦',raddy:'瑞迪',clukr:'克拉克',funbot:'机器人',vineria:'薇美利亚',gray:'格雷',brud:'布鲁德',garnold:'加诺德',lime:'奥瓦克斯',sky:'小天',mr_sun:'太阳先生',durple:'德普',mr_tree:'树先生',simon:'西蒙',tunner:'坦纳',computer:'电脑先生',wenda:'温达',pinki:'平琪',jevin:'杰文',black:'布莱克'};
+ Object.assign(names,{"grayscared": "惊恐格雷", "wendakiller": "凶化温达", "horrorcrowd": "恐怖合唱团", "simoned": "异变西蒙", "orened": "异变奥伦", "raddyed": "异变瑞迪", "blacked": "异变布莱克", "bruded": "异变布鲁德", "clukred": "异变克拉克", "computered": "异变电脑先生", "durpled": "异变德普", "funboted": "异变机器人", "garnoled": "异变加诺德", "grayed": "异变格雷", "jevined": "异变杰文", "limed": "异变奥瓦克斯", "mr suned": "异变太阳先生", "mr treed": "异变树先生", "pinkied": "异变平琪", "poloed": "异变小灰人", "skyed": "异变小天", "tunnered": "异变坦纳", "vineriaed": "异变薇美利亚", "wendaed": "异变温达"});
  function rolesAt(track,time){const roles={...track.initial};for(const event of track.events||[]){if(event.time>time)break;if('character' in event)roles[event.side]=event.character;}return roles;}
  function performerAt(track,time){return rolesAt(track,time).player||track.lead;}
  function performanceAt(track,hero,time){const original=performerAt(track,time),normal=normalId(original);return {original,special:!!hero&&(normal===hero||normal==='computer')};}

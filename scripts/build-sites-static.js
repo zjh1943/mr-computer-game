@@ -28,6 +28,7 @@ const includeFiles = [
   "dance-mobile.js",
   "dance-mobile.css",
   "dance-menu.js",
+  "dance-horror-data.js",
   "dance-menu.css",
   "dance-cast.js",
   "dance-reference.js",

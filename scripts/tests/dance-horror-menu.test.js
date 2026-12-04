@@ -1,0 +1,3 @@
+const test=require('node:test'),assert=require('node:assert/strict');
+const menu=require('../../dance-menu');
+test('horror selection cannot move into a song or load its preview before consent',()=>{const tracks=[{id:'normal'},{id:'horror',horror:true}];const state={page:'songs',index:0};assert.deepEqual(menu.selectionStep(state,'down',tracks),{state,warning:1});assert.deepEqual(menu.selectionStep({page:'songs',index:1},'confirm',tracks),{state:{page:'songs',index:1},warning:1});assert.equal(menu.selectionStep(state,'confirm',tracks).state.page,'play');assert.equal(menu.requiresHorrorConfirmation({friendLikeYou:true}),true);assert.equal(menu.requiresHorrorConfirmation(tracks[0]),false);});

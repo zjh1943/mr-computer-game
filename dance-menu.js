@@ -10,7 +10,7 @@
   return {page,index};
  }
  const requiresHorrorConfirmation=track=>!!(track?.horror||track?.friendLikeYou);
- function selectionStep(state,action,tracks){const next=step(state,action,tracks.length);if(state.page==='songs'&&['confirm','up','down','left','right'].includes(action)&&requiresHorrorConfirmation(tracks[next.index]))return {state,warning:next.index};return {state:next,warning:null};}
+ function selectionStep(state,action,tracks){const next=step(state,action,tracks.length);if(state.page==='songs'&&action==='confirm'&&requiresHorrorConfirmation(tracks[next.index]))return {state,warning:next.index};return {state:next,warning:null};}
  function mount(host,{getTracks,onStart,onStop,onDifficulty=()=>{},onMode=()=>{},isBusy=()=>false}){
   let state={page:'entry',index:0},tracks=[],disposed=false,enterTimer=0,entering=false;
   const backgroundMusic=new Audio('./assets/dance-menu/menu-music.ogg');backgroundMusic.loop=true;backgroundMusic.volume=.18;const playBackground=()=>backgroundMusic.play().catch(()=>{});
@@ -34,11 +34,11 @@
    overlay.hidden=state.page==='play';host.classList.toggle('dance-menu-open',state.page!=='play');entry.hidden=state.page!=='entry';picker.hidden=state.page!=='songs';
    if(state.page!=='play')result.hidden=true;
    if(state.page!=='songs')return;
-   list.replaceChildren();tracks.forEach((track,index)=>{const button=document.createElement('button');button.type='button';button.setAttribute('role','option');button.setAttribute('aria-selected',String(index===state.index));button.dataset.song=track.id;button.textContent=track.name;button.onclick=()=>{if(requiresHorrorConfirmation(track)){askHorror(index);return;}state.index=index;render();};button.ondblclick=()=>{if(!requiresHorrorConfirmation(track))dispatch('confirm');};list.append(button);});
+   list.replaceChildren();tracks.forEach((track,index)=>{const button=document.createElement('button');button.type='button';button.setAttribute('role','option');button.setAttribute('aria-selected',String(index===state.index));button.dataset.song=track.id;button.textContent=track.name;button.onclick=()=>{state.index=index;render();};button.ondblclick=()=>{if(!requiresHorrorConfirmation(track))dispatch('confirm');};list.append(button);});
    const selected=tracks[state.index];soundNote.textContent=character.value&&selected?.video?'此曲的视频暂不支持单独更换我方人声':'';characterLabel.title=selected?.video?'此曲由视频播放，角色外观可选，人声暂时保留原曲':'我方使用所选角色的原版音色，对手保持原声';overlay.querySelector('[data-count]').textContent=tracks.length?`${state.index+1} / ${tracks.length}`:'暂无曲目';overlay.querySelector('[data-title]').textContent=selected?.name||'暂无曲目';overlay.querySelector('[data-detail]').textContent=selected?`${selected.artist} · ${selected.bpm} BPM`:'';
    overlay.querySelector('[data-preview]').src=selected?.menuPreview||'./assets/dance-menu/sprunki-preview.png';
    const source=overlay.querySelector('[data-source]');source.hidden=!selected?.videoSource&&!selected?.video;source.href=selected?.videoSource||(selected?.video?'https://www.youtube.com/watch?v='+selected.video:'#');
-   cast.replaceChildren();const previewIds=character.value?[character.value,window.DanceCharacterChoice.partnerFor(character.value)]:[selected?.initial?.dad,selected?.initial?.player];for(const id of previewIds.filter(Boolean)){
+   cast.replaceChildren();const previewIds=requiresHorrorConfirmation(selected)?[]:character.value?[character.value,window.DanceCharacterChoice.partnerFor(character.value)]:[selected?.initial?.dad,selected?.initial?.player];for(const id of previewIds.filter(Boolean)){
     if(window.DanceReference?.has(id)){const canvas=document.createElement('canvas');canvas.setAttribute('aria-label',id);cast.append(canvas);window.DanceReference.prepare([id]).then(()=>{if(canvas.isConnected)window.DanceReference.draw(canvas,id,'idle',0);}).catch(()=>{});}
    }
    list.querySelector('[aria-selected="true"]')?.scrollIntoView({block:'nearest'});

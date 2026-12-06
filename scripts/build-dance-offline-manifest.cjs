@@ -1,0 +1,14 @@
+const fs=require('fs'),path=require('path');
+function build(root=path.resolve(__dirname,'..'),out=path.join(root,'public')){
+ const assets=new Set(['/games/sprunki.html','/game-player.js','/game-player.css','/computer-apps.css','/computer-apps.js','/game-runtime.js','/arcade-games.js','/dance-cast.js','/source-performance-data.js','/dance-reference-data.js','/dance-horror-data.js','/dance-reference.js','/dance-music.js','/dance-character-choice.js','/dance-menu.js','/dance-menu.css','/dance-mobile.js','/dance-mobile.css','/dance-offline.js','/dance-offline-worker.js']);
+ const add=value=>{if(typeof value==='string'&&value.startsWith('./assets/'))assets.add(value.slice(1));else if(Array.isArray(value))value.forEach(add);else if(value&&typeof value==='object')Object.values(value).forEach(add);};
+ const music=require(path.join(root,'dance-music.js')),cast=require(path.join(root,'dance-cast.js')),reference=require(path.join(root,'dance-reference-data.js'));add(music.tracks.filter(t=>!t.originalMix));add(reference.characters);add(JSON.parse(fs.readFileSync(path.join(root,'assets/dance-reference/direction-voices.json'),'utf8')));assets.add('/assets/dance-reference/direction-voices.json');
+ for(const art of Object.values(cast)){add(art);for(const f of [art.idle,...art.frames||[]])if(f)assets.add('/assets/sprunki-kiss-local/assets/'+f);}
+ function walk(rel){const base=path.join(root,rel);if(!fs.existsSync(base))return;for(const f of fs.readdirSync(base,{withFileTypes:true})){const file=rel+'/'+f.name;if(f.isDirectory())walk(file);else if(/\.(png|jpe?g|svg|json|ogg|wav|m4a|webp|woff2)$/.test(file))assets.add('/'+file);}}
+ for(const folder of ['assets/dance-menu','assets/dance-horror','assets/dance-reference/arrows','assets/dance-reference/rainbrawl','assets/friend-like-you'])walk(folder);
+ for(let i=1;i<=4;i++)assets.add('/assets/dance-reference/background-'+i+'.png');
+ for(const slug of ['colorful-bunch','colorful-bunch-(bf-mix)'])for(const stem of ['Inst','Voices-Player','Voices-Opponent'])assets.add('/assets/dance-reference/stems/'+slug+'/'+stem+'.ogg');
+ let bytes=0;for(const url of assets){const file=url.startsWith('/games/')?path.join(out,url.slice(1)):path.join(root,url.slice(1));if(!fs.existsSync(file))throw Error('Offline asset missing: '+url);bytes+=fs.statSync(file).size;}
+ const manifest={version:'20261206-v2',songs:music.tracks.filter(t=>!t.originalMix&&!t.tutorial).length,bytes,assets:[...assets].sort()};fs.writeFileSync(path.join(root,'dance-offline-manifest.json'),JSON.stringify(manifest,null,2));if(out!==root)fs.copyFileSync(path.join(root,'dance-offline-manifest.json'),path.join(out,'dance-offline-manifest.json'));console.log('Offline pack:',manifest.songs,'songs,',assets.size,'files,',Math.round(bytes/1024/1024),'MB');return manifest;
+}
+module.exports={build};if(require.main===module)build();

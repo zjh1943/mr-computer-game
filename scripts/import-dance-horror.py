@@ -73,7 +73,7 @@ for slug,j in charts.items():
  peak=np.max(np.abs(mix));mix*=min(1,.94/peak)
  with sf.SoundFile(out/(slug+'.ogg'),mode='w',samplerate=sr,channels=2,format='OGG',subtype='VORBIS') as target:
   for at in range(0,len(mix),8192):target.write(mix[at:at+8192])
- manifest['tracks'].append({'id':'horror-'+slug,'name':'Foredoomed' if slug=='foredoomed' else 'Colored Bunched','artist':'Just_Camilo · 恐怖主题','bpm':j['bpm'],'duration':len(mix)/sr,'reference':True,'horror':True,'menuPreview':'./assets/dance-menu/horror-preview.svg','chartFormat':j.get('format'),'audioFile':'./assets/dance-horror/'+slug+'.ogg','cast':[id for id in [initial['dad'],initial['gf']] if id],'lead':initial['player'],'initial':initial,'notes':notes,'events':sorted(events,key=lambda e:e['time']),'horrorBackground':'./assets/dance-horror/'+slug+'-stage.jpg','source':'https://gamebanana.com/mods/585004'})
+ manifest['tracks'].append({'id':'horror-'+slug,'name':'Foredoomed' if slug=='foredoomed' else 'Colored Bunched · 手绘版','artist':'Just_Camilo · '+('恐怖主题' if slug=='foredoomed' else '手绘版'),'bpm':j['bpm'],'duration':len(mix)/sr,'reference':True,'horror':slug=='foredoomed','menuPreview':'./assets/dance-horror/'+slug+'-cover.jpg','chartFormat':j.get('format'),'audioFile':'./assets/dance-horror/'+slug+'.ogg','cast':[id for id in [initial['dad'],initial['gf']] if id],'lead':initial['player'],'initial':initial,'notes':notes,'events':sorted(events,key=lambda e:e['time']),'horrorBackground':'./assets/dance-horror/'+slug+'-stage.jpg','source':'https://gamebanana.com/mods/585004'})
  print(slug,len(notes),'notes',len(mix)/sr,'seconds',flush=True)
 # Preserve source stage layers as a static background: no added flashes.
 scene=Image.new('RGBA',(2400,1600),'#0c090b')

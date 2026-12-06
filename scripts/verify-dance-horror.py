@@ -6,7 +6,7 @@ r=Path.cwd();z=zipfile.ZipFile('outputs/sprunki-reference.zip');base='(V2.1.0) Y
 data=json.loads(subprocess.check_output(['node','-e',"process.stdout.write(JSON.stringify(require('./dance-horror-data')))"]))
 assert len(data['tracks'])==2
 for t in data['tracks']:
- assert t['horror'] and t['reference'];slug=t['id'].removeprefix('horror-');j=json.loads(z.read(base+'data/'+slug+'/'+slug+'.json'));j=j['song'] if isinstance(j.get('song'),dict) else j
+ assert t['reference'];assert t['horror']==(t['id']=='horror-foredoomed');slug=t['id'].removeprefix('horror-');j=json.loads(z.read(base+'data/'+slug+'/'+slug+'.json'));j=j['song'] if isinstance(j.get('song'),dict) else j
  expected=[]
  for section in j['notes']:
   for n in section['sectionNotes']:

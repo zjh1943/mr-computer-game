@@ -17,3 +17,5 @@ if(!html.includes('<base'))html=html.replace('<head>','<head><base href="/">');
 fs.writeFileSync(path.join(out,'games',g.domain+'.html'),html);
 }
 console.log('Built lightweight home and '+games.length+' independent game entry documents.');
+
+require('./build-dance-offline-manifest.cjs').build(root,out);

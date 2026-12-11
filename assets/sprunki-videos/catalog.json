@@ -198,18 +198,7 @@
       "file": "/assets/sprunki-videos/h8sdPCgQlP4.mp4",
       "poster": "/assets/sprunki-videos/h8sdPCgQlP4.webp",
       "bytes": 10128758,
-      "horror": false
-    },
-    {
-      "id": "1K6jN4LSoO4",
-      "title": "SPRUNKI INCREDIBOX SONG from TOO EASY to IMPOSSIBLE!",
-      "author": "The Green Notes",
-      "duration": 89,
-      "source": "https://www.youtube.com/watch?v=1K6jN4LSoO4",
-      "file": "/assets/sprunki-videos/1K6jN4LSoO4.mp4",
-      "poster": "/assets/sprunki-videos/1K6jN4LSoO4.webp",
-      "bytes": 3582662,
-      "horror": false
+      "horror": true
     },
     {
       "id": "LdOH_VL9UH4",
@@ -242,7 +231,7 @@
       "file": "/assets/sprunki-videos/K83NfhYkLJc.mp4",
       "poster": "/assets/sprunki-videos/K83NfhYkLJc.webp",
       "bytes": 12149991,
-      "horror": true
+      "horror": false
     },
     {
       "id": "pZQ3GdaeLsE",
@@ -253,7 +242,7 @@
       "file": "/assets/sprunki-videos/pZQ3GdaeLsE.mp4",
       "poster": "/assets/sprunki-videos/pZQ3GdaeLsE.webp",
       "bytes": 8049771,
-      "horror": true
+      "horror": false
     },
     {
       "id": "DIHrLGoAx64",
@@ -352,7 +341,7 @@
       "file": "/assets/sprunki-videos/YlMggGrod38.mp4",
       "poster": "/assets/sprunki-videos/YlMggGrod38.webp",
       "bytes": 3570198,
-      "horror": false
+      "horror": true
     },
     {
       "id": "YtrApBkgbsE",
@@ -385,7 +374,7 @@
       "file": "/assets/sprunki-videos/Rl0rrnO-5uQ.mp4",
       "poster": "/assets/sprunki-videos/Rl0rrnO-5uQ.webp",
       "bytes": 12003171,
-      "horror": false
+      "horror": true
     },
     {
       "id": "y2XqQaQytOw",
@@ -408,6 +397,17 @@
       "poster": "/assets/sprunki-videos/VR9j3q_3y1k.webp",
       "bytes": 10091005,
       "horror": false
+    },
+    {
+      "id": "PuwxE6nXWnQ",
+      "title": "Yet Another Sprunki FNF Mod - Foredoomed",
+      "author": "Tinpot",
+      "duration": 196,
+      "source": "https://www.youtube.com/watch?v=PuwxE6nXWnQ",
+      "file": "/assets/sprunki-videos/PuwxE6nXWnQ.mp4",
+      "poster": "/assets/sprunki-videos/PuwxE6nXWnQ.webp",
+      "bytes": 5532497,
+      "horror": true
     }
   ]
 }

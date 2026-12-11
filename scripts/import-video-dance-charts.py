@@ -119,6 +119,12 @@ def main():
   track['sourceStart']=round(offset,4)
   if id in BACKGROUNDS:track['horrorBackground']='./assets/dance-video/'+BACKGROUNDS[id]+'-stage.png'
   tracks.append(track);print(id,len(notes),'notes',sum(n['side']=='player' for n in notes),'player',flush=True)
- (ROOT/'dance-video-data.js').write_text('/* Optical source-video charts; timing accuracy is limited by the 30 fps footage. */\n(()=>{const data='+json.dumps({'tracks':tracks},ensure_ascii=False,separators=(',',':'))+';if(typeof module!=="undefined")module.exports=data;else window.DanceVideoData=data;})();\n',encoding='utf8')
+ catalog_path=ROOT/'assets/dance-video/characters/catalog.json'
+ catalog=json.loads(catalog_path.read_text(encoding='utf8')) if catalog_path.exists() else {}
+ for t in tracks:
+  if t['sourceVideo'] in catalog.get('castByVideo',{}):
+   t['initial']=catalog['castByVideo'][t['sourceVideo']];t['lead']=t['initial']['player'];t['cast']=[t['initial']['dad']] if t['initial']['dad'] else []
+ payload={'tracks':tracks,'characters':catalog.get('characters',{})}
+ (ROOT/'dance-video-data.js').write_text('/* Optical source-video charts with independent authored character art. */\n(()=>{const data='+json.dumps(payload,ensure_ascii=False,separators=(',',':'))+';if(typeof module!=="undefined")module.exports=data;else{Object.assign(window.DanceReferenceData.characters,data.characters);window.DanceVideoData=data;}})();\n',encoding='utf8')
 
 if __name__=='__main__':main()

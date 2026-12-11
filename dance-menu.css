@@ -139,3 +139,13 @@
 .dance-video-solo-stage .dance-player-bank{position:absolute!important;inset:0!important;width:100%!important}
 .dance-optical-down:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-player-targets{top:auto!important;bottom:6%!important}
 .dance-video-adapted .dance-stage::before{display:none!important}
+.dance-video-solo-stage .dance-battle-opponent-icon{display:none!important}
+@media(min-width:769px){
+ .dance-video-adapted:not(.dance-tablet-mode) .dance-stage .dance-player,
+ .dance-video-adapted:not(.dance-tablet-mode) .dance-stage .dance-rival{position:absolute!important;grid-column:1/-1!important;height:65%!important;width:32%!important;margin:0!important;translate:0 0!important;bottom:7%!important}
+ .dance-video-adapted:not(.dance-tablet-mode) .dance-stage .dance-player{right:6%!important}
+ .dance-video-adapted:not(.dance-tablet-mode) .dance-stage .dance-rival{left:5%!important;display:block!important}
+ .dance-video-adapted:not(.dance-tablet-mode) .dance-stage .dance-rival>div{position:relative!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important}
+ .dance-video-adapted:not(.dance-tablet-mode) .dance-stage canvas.dance-original{width:100%!important;height:calc(100% - 24px)!important;max-height:100%!important;object-fit:contain!important;scale:1!important;transform:scaleX(var(--rain-source-flip,1))!important}
+ .dance-video-adapted.dance-video-solo-stage:not(.dance-tablet-mode) .dance-stage .dance-player{left:34%!important;right:auto!important}
+}

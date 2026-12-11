@@ -42,6 +42,7 @@
   for(const track of reference.tracks)if(menuPreviews[track.id])track.menuPreview='./assets/dance-menu/'+menuPreviews[track.id];
   friendLocal.menuPreview='./assets/dance-menu/friend-cover.jpg';
   const videoGames=typeof module!=='undefined'?require('./dance-video-data.js'):window.DanceVideoData;
+  Object.assign(reference.characters,videoGames?.characters||{});
   const tracks=[...reference.tracks,friendLocal,...(videoGames?.tracks||[]),custom];
   function parseLyrics(text){const cues=[];for(const line of text.split(/\r?\n/)){const words=line.replace(/\[\d+:\d+(?:\.\d+)?\]/g,'').trim();for(const match of line.matchAll(/\[(\d+):(\d+(?:\.\d+)?)\]/g))cues.push({time:Number(match[1])*60+Number(match[2]),text:words.slice(0,160)});}return cues.sort((a,b)=>a.time-b.time);}
   function captionAt(cues,time){let result='';for(const cue of cues||[]){if(cue.time>time)break;result=time-cue.time<6?cue.text:'';}return result;}

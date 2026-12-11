@@ -1,7 +1,7 @@
 {
-  "version": "20261206-v2",
+  "version": "20261211-v1",
   "songs": 7,
-  "bytes": 114588975,
+  "bytes": 114583750,
   "assets": [
     "/arcade-games.js",
     "/assets/dance-audio/normal/brud.wav",
@@ -132,6 +132,7 @@
     "/assets/dance-reference/funbot.png",
     "/assets/dance-reference/garnold-playable.png",
     "/assets/dance-reference/garnold.png",
+    "/assets/dance-reference/grass-extended.svg",
     "/assets/dance-reference/gray-playable.png",
     "/assets/dance-reference/gray.png",
     "/assets/dance-reference/health-icons/amy.png",

@@ -127,3 +127,8 @@
 .dance-source-variant.dance-mobile-mode .dance-stage .dance-rival{left:64vw!important;width:54vw!important}
 .dance-source-variant .dance-sky-sun{display:none!important}
 .dance-offline-controls a{color:#a1f4dd}
+
+/* Keep the source green hills continuous outside the original camera crop. */
+.dance-cinematic:not(.friend-safe-stage):not(.dance-source-variant) .dance-stage:not(.dance-rainbrawl-stage),.dance-cinematic:not(.friend-safe-stage):not(.dance-source-variant) .dance-mobile-world{background-image:url('./assets/dance-reference/grass-extended.svg'),url('./assets/dance-reference/background-3.png'),url('./assets/dance-reference/background-2.png'),url('./assets/dance-reference/background-1.png')!important;background-size:120% 45%,115% 48%,110% 48%,cover!important;background-position:center bottom,center 72%,center 48%,center!important;background-repeat:no-repeat!important}
+.dance-stage .dance-targets img{opacity:.66;filter:drop-shadow(0 0 3px #c3eeff66)!important}
+.dance-stage .dance-targets [data-feedback=hit] img,.dance-stage .dance-targets [data-feedback=holding] img{opacity:1;filter:brightness(1.25) drop-shadow(0 0 9px var(--arrow-color,#a9f3ff))!important}

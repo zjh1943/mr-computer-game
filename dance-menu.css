@@ -133,3 +133,9 @@
 .dance-stage .dance-targets img{opacity:.6;filter:drop-shadow(0 0 4px #c3eeff80)!important}
 .dance-stage .dance-targets [data-feedback=hit] img,.dance-stage .dance-targets [data-feedback=holding] img{opacity:1;filter:brightness(1.25) drop-shadow(0 0 9px var(--arrow-color,#a9f3ff))!important}
 .dance-stage .dance-targets button,.dance-stage .dance-targets span{box-shadow:none!important;background:transparent!important}
+.dance-video-solo-stage .dance-opponent-bank,.dance-video-solo-stage .dance-divider,.dance-video-solo-stage .dance-rival{display:none!important}
+.dance-video-solo-stage .dance-stage .dance-player{left:35%!important;right:auto!important;width:30%!important}
+.dance-video-solo-stage .dance-lanes{display:block!important;left:12%!important;right:12%!important}
+.dance-video-solo-stage .dance-player-bank{position:absolute!important;inset:0!important;width:100%!important}
+.dance-optical-down:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-player-targets{top:auto!important;bottom:6%!important}
+.dance-video-adapted .dance-stage::before{display:none!important}

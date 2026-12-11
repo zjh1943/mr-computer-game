@@ -7,3 +7,4 @@
 .computer-app-window.software-fullscreen .software-videos{height:100%;min-height:0;max-width:none}.software-videos .sprunki-video-grid{flex:1;min-height:140px}
 
 .software-videos{gap:3px!important}.software-videos>video{height:clamp(120px,28dvh,260px);max-height:28dvh}.software-videos>h2{font-size:18px}.software-videos>h3{font-size:13px;margin:4px 0 2px;-webkit-line-clamp:1}.software-videos>p{font-size:12px;margin:0 0 4px}.software-videos .sprunki-video-search{margin:5px 0}.software-videos .sprunki-video-save{margin:4px 0}
+.sprunki-original-videos>a.sprunki-video-game-link{align-self:flex-start;padding:5px 13px;border:1px solid #a2eacf;border-radius:7px;background:#285747;color:#e4fff2;font-weight:bold;text-decoration:none}

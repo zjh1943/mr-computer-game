@@ -1,5 +1,6 @@
 {
-  "version": "20261211-v1",
+  "version": "20261211-v2",
+  "budgetBytes": 536870912,
   "videos": [
     {
       "id": "_bwDYOzbkBY",
@@ -165,6 +166,248 @@
       "poster": "/assets/sprunki-videos/E21UVchYFag.webp",
       "bytes": 10760533,
       "horror": true
+    },
+    {
+      "id": "ezdLTJOTwY0",
+      "title": "Sprunki Animated Series Intro",
+      "author": "ツSeck",
+      "duration": 46,
+      "source": "https://www.youtube.com/watch?v=ezdLTJOTwY0",
+      "file": "/assets/sprunki-videos/ezdLTJOTwY0.mp4",
+      "poster": "/assets/sprunki-videos/ezdLTJOTwY0.webp",
+      "bytes": 3152557,
+      "horror": false
+    },
+    {
+      "id": "hPi17hUs5kw",
+      "title": "\"Yellow Time!\" - Sprunki Mustard Mix",
+      "author": "Bryan Marco Gamer",
+      "duration": 245,
+      "source": "https://www.youtube.com/watch?v=hPi17hUs5kw",
+      "file": "/assets/sprunki-videos/hPi17hUs5kw.mp4",
+      "poster": "/assets/sprunki-videos/hPi17hUs5kw.webp",
+      "bytes": 18455360,
+      "horror": false
+    },
+    {
+      "id": "h8sdPCgQlP4",
+      "title": "OREN TREE SUN in ALL Different DEFINITIVE Phases | Incredibox Sprunki!",
+      "author": "YourGame",
+      "duration": 184,
+      "source": "https://www.youtube.com/watch?v=h8sdPCgQlP4",
+      "file": "/assets/sprunki-videos/h8sdPCgQlP4.mp4",
+      "poster": "/assets/sprunki-videos/h8sdPCgQlP4.webp",
+      "bytes": 10128758,
+      "horror": false
+    },
+    {
+      "id": "1K6jN4LSoO4",
+      "title": "SPRUNKI INCREDIBOX SONG from TOO EASY to IMPOSSIBLE!",
+      "author": "The Green Notes",
+      "duration": 89,
+      "source": "https://www.youtube.com/watch?v=1K6jN4LSoO4",
+      "file": "/assets/sprunki-videos/1K6jN4LSoO4.mp4",
+      "poster": "/assets/sprunki-videos/1K6jN4LSoO4.webp",
+      "bytes": 3582662,
+      "horror": false
+    },
+    {
+      "id": "LdOH_VL9UH4",
+      "title": "Incredibox Sprunki 3D Edition - Normal vs Horror Mode (Game Mod)",
+      "author": "Austrian",
+      "duration": 120,
+      "source": "https://www.youtube.com/watch?v=LdOH_VL9UH4",
+      "file": "/assets/sprunki-videos/LdOH_VL9UH4.mp4",
+      "poster": "/assets/sprunki-videos/LdOH_VL9UH4.webp",
+      "bytes": 8451573,
+      "horror": true
+    },
+    {
+      "id": "z5YeaeTqJ_8",
+      "title": "Incredibox Sprunki Phase 6 Theme Song Animated Music Video",
+      "author": "BENJIxScarlett",
+      "duration": 127,
+      "source": "https://www.youtube.com/watch?v=z5YeaeTqJ_8",
+      "file": "/assets/sprunki-videos/z5YeaeTqJ_8.mp4",
+      "poster": "/assets/sprunki-videos/z5YeaeTqJ_8.webp",
+      "bytes": 5431360,
+      "horror": true
+    },
+    {
+      "id": "K83NfhYkLJc",
+      "title": "Sprunki Retake DELUXE - with All Characters",
+      "author": "Mel",
+      "duration": 181,
+      "source": "https://www.youtube.com/watch?v=K83NfhYkLJc",
+      "file": "/assets/sprunki-videos/K83NfhYkLJc.mp4",
+      "poster": "/assets/sprunki-videos/K83NfhYkLJc.webp",
+      "bytes": 12149991,
+      "horror": true
+    },
+    {
+      "id": "pZQ3GdaeLsE",
+      "title": "Sprunki meets Sprunki Retake NEW VERSION!",
+      "author": "IncrediSprunki",
+      "duration": 380,
+      "source": "https://www.youtube.com/watch?v=pZQ3GdaeLsE",
+      "file": "/assets/sprunki-videos/pZQ3GdaeLsE.mp4",
+      "poster": "/assets/sprunki-videos/pZQ3GdaeLsE.webp",
+      "bytes": 8049771,
+      "horror": true
+    },
+    {
+      "id": "DIHrLGoAx64",
+      "title": "Changes - Sprunki: Shifted Retake Mix",
+      "author": "Meepf",
+      "duration": 226,
+      "source": "https://www.youtube.com/watch?v=DIHrLGoAx64",
+      "file": "/assets/sprunki-videos/DIHrLGoAx64.mp4",
+      "poster": "/assets/sprunki-videos/DIHrLGoAx64.webp",
+      "bytes": 15846438,
+      "horror": true
+    },
+    {
+      "id": "mRnHQ92OChY",
+      "title": "[fnf/sprunki] \"Hellish iternity\" remastered (sprunki pyramixed phase2 full song)",
+      "author": "pylarpmix",
+      "duration": 293,
+      "source": "https://www.youtube.com/watch?v=mRnHQ92OChY",
+      "file": "/assets/sprunki-videos/mRnHQ92OChY.mp4",
+      "poster": "/assets/sprunki-videos/mRnHQ92OChY.webp",
+      "bytes": 8287094,
+      "horror": false
+    },
+    {
+      "id": "KRG00RzCsrs",
+      "title": "sprunki mix : sprunki mustard",
+      "author": "𝑵𝑨𝑶.絆𝄢",
+      "duration": 278,
+      "source": "https://www.youtube.com/watch?v=KRG00RzCsrs",
+      "file": "/assets/sprunki-videos/KRG00RzCsrs.mp4",
+      "poster": "/assets/sprunki-videos/KRG00RzCsrs.webp",
+      "bytes": 17604892,
+      "horror": false
+    },
+    {
+      "id": "22A3MGlepdw",
+      "title": "\"No escape\" - Sprunki Pyramixed 0.9 Mix (only horror)",
+      "author": "Meepf",
+      "duration": 383,
+      "source": "https://www.youtube.com/watch?v=22A3MGlepdw",
+      "file": "/assets/sprunki-videos/22A3MGlepdw.mp4",
+      "poster": "/assets/sprunki-videos/22A3MGlepdw.webp",
+      "bytes": 48715873,
+      "horror": true
+    },
+    {
+      "id": "6QD9l0baBWU",
+      "title": "Sprunki Mustard (mix)",
+      "author": "Max Sprunki Time!!!",
+      "duration": 265,
+      "source": "https://www.youtube.com/watch?v=6QD9l0baBWU",
+      "file": "/assets/sprunki-videos/6QD9l0baBWU.mp4",
+      "poster": "/assets/sprunki-videos/6QD9l0baBWU.webp",
+      "bytes": 22506571,
+      "horror": false
+    },
+    {
+      "id": "oJ95VPTrQ3k",
+      "title": "Incredibox sprunki￼ mustard ￼￼animated ￼intro￼",
+      "author": "Sprunki DAA official",
+      "duration": 46,
+      "source": "https://www.youtube.com/watch?v=oJ95VPTrQ3k",
+      "file": "/assets/sprunki-videos/oJ95VPTrQ3k.mp4",
+      "poster": "/assets/sprunki-videos/oJ95VPTrQ3k.webp",
+      "bytes": 3505047,
+      "horror": false
+    },
+    {
+      "id": "uzsjykoTDQY",
+      "title": "\"Musunki\" - Colorbox mustard with sprunki mix incredibox",
+      "author": "The Combat Dummy RXU",
+      "duration": 359,
+      "source": "https://www.youtube.com/watch?v=uzsjykoTDQY",
+      "file": "/assets/sprunki-videos/uzsjykoTDQY.mp4",
+      "poster": "/assets/sprunki-videos/uzsjykoTDQY.webp",
+      "bytes": 26245896,
+      "horror": false
+    },
+    {
+      "id": "L2TXA60RFBo",
+      "title": "FNF:-) Colorful Bunch Sprunki",
+      "author": "Taksotronik",
+      "duration": 261,
+      "source": "https://www.youtube.com/watch?v=L2TXA60RFBo",
+      "file": "/assets/sprunki-videos/L2TXA60RFBo.mp4",
+      "poster": "/assets/sprunki-videos/L2TXA60RFBo.webp",
+      "bytes": 20769634,
+      "horror": false
+    },
+    {
+      "id": "YlMggGrod38",
+      "title": "If Sprunki Incredibox had an Anime Opening",
+      "author": "Just Cosplay Sings",
+      "duration": 94,
+      "source": "https://www.youtube.com/watch?v=YlMggGrod38",
+      "file": "/assets/sprunki-videos/YlMggGrod38.mp4",
+      "poster": "/assets/sprunki-videos/YlMggGrod38.webp",
+      "bytes": 3570198,
+      "horror": false
+    },
+    {
+      "id": "YtrApBkgbsE",
+      "title": "COLORFUL BUNCH ERECT 96.83% NO MISSES【Yet Another SPRUNKI FNF MOD】",
+      "author": "SKY Channel",
+      "duration": 264,
+      "source": "https://www.youtube.com/watch?v=YtrApBkgbsE",
+      "file": "/assets/sprunki-videos/YtrApBkgbsE.mp4",
+      "poster": "/assets/sprunki-videos/YtrApBkgbsE.webp",
+      "bytes": 20913043,
+      "horror": false
+    },
+    {
+      "id": "MjXmdvo7pTM",
+      "title": "FNF Abandoned_Sprunki Mod (Gameplay)",
+      "author": "Prince Marbick",
+      "duration": 331,
+      "source": "https://www.youtube.com/watch?v=MjXmdvo7pTM",
+      "file": "/assets/sprunki-videos/MjXmdvo7pTM.mp4",
+      "poster": "/assets/sprunki-videos/MjXmdvo7pTM.webp",
+      "bytes": 13625656,
+      "horror": false
+    },
+    {
+      "id": "Rl0rrnO-5uQ",
+      "title": "Friday Night Sprunkin' - [a Sprunki FNF Mod]",
+      "author": "Speedz",
+      "duration": 236,
+      "source": "https://www.youtube.com/watch?v=Rl0rrnO-5uQ",
+      "file": "/assets/sprunki-videos/Rl0rrnO-5uQ.mp4",
+      "poster": "/assets/sprunki-videos/Rl0rrnO-5uQ.webp",
+      "bytes": 12003171,
+      "horror": false
+    },
+    {
+      "id": "y2XqQaQytOw",
+      "title": "Fun Time but Every Turn a Different Character Sings (FNF Incredibox Sprunki) - [UTAU Cover]",
+      "author": "Ander Universe :3",
+      "duration": 144,
+      "source": "https://www.youtube.com/watch?v=y2XqQaQytOw",
+      "file": "/assets/sprunki-videos/y2XqQaQytOw.mp4",
+      "poster": "/assets/sprunki-videos/y2XqQaQytOw.webp",
+      "bytes": 11491774,
+      "horror": false
+    },
+    {
+      "id": "VR9j3q_3y1k",
+      "title": "Sprunki Song Animated Music Video",
+      "author": "TheeOnlyJanessa",
+      "duration": 107,
+      "source": "https://www.youtube.com/watch?v=VR9j3q_3y1k",
+      "file": "/assets/sprunki-videos/VR9j3q_3y1k.mp4",
+      "poster": "/assets/sprunki-videos/VR9j3q_3y1k.webp",
+      "bytes": 10091005,
+      "horror": false
     }
   ]
 }

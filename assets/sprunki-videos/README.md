@@ -1,6 +1,8 @@
 # Original Sprunki video library
 
-Complete original videos, saved as H.264/AAC MP4 at up to 480p, without replacing audio or animation. Sources remain linked in the player. Offline storage starts automatically on opening the video app. Each file must finish saving before offline playback is reported ready. Some search results required sign-in and were skipped. Crossovers with unrelated franchises were excluded. This is a curated first batch, not all YouTube uploads.
+37 complete source videos with local source covers. Original picture and audio are retained; newly imported sources use up to 360p H.264/AAC, existing sources retain their previous resolution. The computer desktop Video app opens this library in its own expanded software window. All entries remain in one scrollable bottom library. Saving starts automatically and resumes from completed files.
+
+The media budget for this build is 512 MiB (currently 509.4 MiB). This is a project storage budget with room left for other games and updates, not a claim that the hosting service cannot hold more. Files blocked by sign-in or unavailable downloads are skipped. Off-theme crossovers and instrument-only recreations were excluded.
 
 - [Friday Night Funkin' Friend Like You | Incredibox Sprunki (FNF Mod / Remix)](https://www.youtube.com/watch?v=_bwDYOzbkBY) — Neonight
 - [ALL Sprunki Glitched VS Sprunki Normal 🎶 (FNF Blueballed but Sprunki Characters Sing It)](https://www.youtube.com/watch?v=oi3FTvGrsLA) — Neonight
@@ -17,3 +19,25 @@ Complete original videos, saved as H.264/AAC MP4 at up to 480p, without replacin
 - [Incredibox Sprunki 3D Edition - Guardians of Sound (Game Mod)](https://www.youtube.com/watch?v=SZUbybMcG1w) — Austrian
 - [Sprunki Phase 10 Original MIX (Incredibox)](https://www.youtube.com/watch?v=TIBJ4zASGWg) — SPRUNKI PHASE VIDEO MAKER
 - [Incredibox Sprunki - All character together (New Mod)](https://www.youtube.com/watch?v=E21UVchYFag) — Ahe Zame
+- [Sprunki Animated Series Intro](https://www.youtube.com/watch?v=ezdLTJOTwY0) — ツSeck
+- ["Yellow Time!" - Sprunki Mustard Mix](https://www.youtube.com/watch?v=hPi17hUs5kw) — Bryan Marco Gamer
+- [OREN TREE SUN in ALL Different DEFINITIVE Phases | Incredibox Sprunki!](https://www.youtube.com/watch?v=h8sdPCgQlP4) — YourGame
+- [SPRUNKI INCREDIBOX SONG from TOO EASY to IMPOSSIBLE!](https://www.youtube.com/watch?v=1K6jN4LSoO4) — The Green Notes
+- [Incredibox Sprunki 3D Edition - Normal vs Horror Mode (Game Mod)](https://www.youtube.com/watch?v=LdOH_VL9UH4) — Austrian
+- [Incredibox Sprunki Phase 6 Theme Song Animated Music Video](https://www.youtube.com/watch?v=z5YeaeTqJ_8) — BENJIxScarlett
+- [Sprunki Retake DELUXE - with All Characters](https://www.youtube.com/watch?v=K83NfhYkLJc) — Mel
+- [Sprunki meets Sprunki Retake NEW VERSION!](https://www.youtube.com/watch?v=pZQ3GdaeLsE) — IncrediSprunki
+- [Changes - Sprunki: Shifted Retake Mix](https://www.youtube.com/watch?v=DIHrLGoAx64) — Meepf
+- [[fnf/sprunki] "Hellish iternity" remastered (sprunki pyramixed phase2 full song)](https://www.youtube.com/watch?v=mRnHQ92OChY) — pylarpmix
+- [sprunki mix : sprunki mustard](https://www.youtube.com/watch?v=KRG00RzCsrs) — 𝑵𝑨𝑶.絆𝄢
+- ["No escape" - Sprunki Pyramixed 0.9 Mix (only horror)](https://www.youtube.com/watch?v=22A3MGlepdw) — Meepf
+- [Sprunki Mustard (mix)](https://www.youtube.com/watch?v=6QD9l0baBWU) — Max Sprunki Time!!!
+- [Incredibox sprunki￼ mustard ￼￼animated ￼intro￼](https://www.youtube.com/watch?v=oJ95VPTrQ3k) — Sprunki DAA official
+- ["Musunki" - Colorbox mustard with sprunki mix incredibox](https://www.youtube.com/watch?v=uzsjykoTDQY) — The Combat Dummy RXU
+- [FNF:-) Colorful Bunch Sprunki](https://www.youtube.com/watch?v=L2TXA60RFBo) — Taksotronik
+- [If Sprunki Incredibox had an Anime Opening](https://www.youtube.com/watch?v=YlMggGrod38) — Just Cosplay Sings
+- [COLORFUL BUNCH ERECT 96.83% NO MISSES【Yet Another SPRUNKI FNF MOD】](https://www.youtube.com/watch?v=YtrApBkgbsE) — SKY Channel
+- [FNF Abandoned_Sprunki Mod (Gameplay)](https://www.youtube.com/watch?v=MjXmdvo7pTM) — Prince Marbick
+- [Friday Night Sprunkin' - [a Sprunki FNF Mod]](https://www.youtube.com/watch?v=Rl0rrnO-5uQ) — Speedz
+- [Fun Time but Every Turn a Different Character Sings (FNF Incredibox Sprunki) - [UTAU Cover]](https://www.youtube.com/watch?v=y2XqQaQytOw) — Ander Universe :3
+- [Sprunki Song Animated Music Video](https://www.youtube.com/watch?v=VR9j3q_3y1k) — TheeOnlyJanessa

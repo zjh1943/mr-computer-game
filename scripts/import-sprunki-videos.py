@@ -49,7 +49,7 @@ def download(e):
         thumb=next((p for p in OUT.glob(ident+'.*') if p.suffix in ['.jpg','.webp','.png']),None)
         if not thumb:raise ValueError('No source cover')
         title=info['title']
-        horror=any(w in title.lower() for w in ['horror','phase 2','phase 3','phase 4','phase 5','phase 6','phase 7','phase 8','phase 9','phase 10','scary','evil','all phases','creepy','retake'])
+        horror=any(w in title.lower() for w in ['horror','phase 2','phase 3','phase 4','phase 5','phase 6','phase 7','phase 8','phase 9','phase 10','scary','evil','all phases','creepy','retake','hellish','nightmare','abandoned']) or ident in {'y2XqQaQytOw','MjXmdvo7pTM'}
         video={'id':ident,'title':title,'author':info.get('uploader','').strip(),'duration':info.get('duration',0),'source':'https://www.youtube.com/watch?v='+ident,'file':'/assets/sprunki-videos/'+file.name,'poster':'/assets/sprunki-videos/'+thumb.name,'bytes':file.stat().st_size,'horror':horror}
         with lock:
             if total+video['bytes']>MAX_BYTES:

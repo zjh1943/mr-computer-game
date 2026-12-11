@@ -2,7 +2,7 @@
 
 37 complete source videos with local source covers. Original picture and audio are retained; newly imported sources use up to 360p H.264/AAC, existing sources retain their previous resolution. The computer desktop Video app opens this library in its own expanded software window. All entries remain in one scrollable bottom library. Saving starts automatically and resumes from completed files.
 
-The media budget for this build is 512 MiB (currently 509.4 MiB). This is a project storage budget with room left for other games and updates, not a claim that the hosting service cannot hold more. Files blocked by sign-in or unavailable downloads are skipped. Off-theme crossovers and instrument-only recreations were excluded.
+The media budget for this build is 512 MiB (currently 511.2 MiB). This is a project storage budget with room left for other games and updates, not a claim that the hosting service cannot hold more. Files blocked by sign-in or unavailable downloads are skipped. Off-theme crossovers and instrument-only recreations were excluded.
 
 - [Friday Night Funkin' Friend Like You | Incredibox Sprunki (FNF Mod / Remix)](https://www.youtube.com/watch?v=_bwDYOzbkBY) — Neonight
 - [ALL Sprunki Glitched VS Sprunki Normal 🎶 (FNF Blueballed but Sprunki Characters Sing It)](https://www.youtube.com/watch?v=oi3FTvGrsLA) — Neonight
@@ -22,7 +22,6 @@ The media budget for this build is 512 MiB (currently 509.4 MiB). This is a proj
 - [Sprunki Animated Series Intro](https://www.youtube.com/watch?v=ezdLTJOTwY0) — ツSeck
 - ["Yellow Time!" - Sprunki Mustard Mix](https://www.youtube.com/watch?v=hPi17hUs5kw) — Bryan Marco Gamer
 - [OREN TREE SUN in ALL Different DEFINITIVE Phases | Incredibox Sprunki!](https://www.youtube.com/watch?v=h8sdPCgQlP4) — YourGame
-- [SPRUNKI INCREDIBOX SONG from TOO EASY to IMPOSSIBLE!](https://www.youtube.com/watch?v=1K6jN4LSoO4) — The Green Notes
 - [Incredibox Sprunki 3D Edition - Normal vs Horror Mode (Game Mod)](https://www.youtube.com/watch?v=LdOH_VL9UH4) — Austrian
 - [Incredibox Sprunki Phase 6 Theme Song Animated Music Video](https://www.youtube.com/watch?v=z5YeaeTqJ_8) — BENJIxScarlett
 - [Sprunki Retake DELUXE - with All Characters](https://www.youtube.com/watch?v=K83NfhYkLJc) — Mel
@@ -41,3 +40,4 @@ The media budget for this build is 512 MiB (currently 509.4 MiB). This is a proj
 - [Friday Night Sprunkin' - [a Sprunki FNF Mod]](https://www.youtube.com/watch?v=Rl0rrnO-5uQ) — Speedz
 - [Fun Time but Every Turn a Different Character Sings (FNF Incredibox Sprunki) - [UTAU Cover]](https://www.youtube.com/watch?v=y2XqQaQytOw) — Ander Universe :3
 - [Sprunki Song Animated Music Video](https://www.youtube.com/watch?v=VR9j3q_3y1k) — TheeOnlyJanessa
+- [Yet Another Sprunki FNF Mod - Foredoomed](https://www.youtube.com/watch?v=PuwxE6nXWnQ) — Tinpot

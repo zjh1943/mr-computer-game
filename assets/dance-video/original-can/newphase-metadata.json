@@ -1,7 +1,7 @@
 {
   "can-newphase-oren": {
     "name": "奥伦",
-    "image": "./assets/dance-video/original-can/can-newphase-oren.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-oren-9bc2807d8c.runtime.png",
     "cell": [
       320,
       400
@@ -89,6 +89,10 @@
             56,
             46
           ]
+        },
+        "geometry": {
+          "headX": 164.54736529234427,
+          "footX": 159.400871459695
         }
       },
       {
@@ -125,6 +129,10 @@
             5,
             36
           ]
+        },
+        "geometry": {
+          "headX": 118.11067449263828,
+          "footX": 155.39084507042253
         }
       },
       {
@@ -161,6 +169,10 @@
             65,
             62
           ]
+        },
+        "geometry": {
+          "headX": 186.1029445647666,
+          "footX": 160.1672131147541
         }
       },
       {
@@ -197,14 +209,18 @@
             38,
             12
           ]
+        },
+        "geometry": {
+          "headX": 160.85441877521086,
+          "footX": 160.0
         }
       },
       {
         "character": "oren",
         "pose": "right",
         "file": "oren-right.png",
-        "sourceSide": "player",
-        "sourceTime": 58,
+        "sourceSide": "dad",
+        "sourceTime": 6.7,
         "sourceVideo": "Xp0wclT7zaA",
         "lane": 3,
         "atlasRect": [
@@ -214,37 +230,45 @@
           400
         ],
         "productionReady": true,
-        "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+        "method": "Unobscured original RIGHT head pixels with source-traced torso through HUD.",
         "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
-        "outputOrientation": "player",
+        "outputOrientation": "dad",
         "preparedCell": false,
+        "sourceLane": 3,
+        "sourceFrame": 201,
+        "canonicalMirrored": false,
+        "repairRecord": "oren-right-source-review.json",
         "frame": 4,
         "frameDraw": {
           "scale": 1.024,
           "sourceSize": [
-            222,
-            355
+            234,
+            346
           ],
           "outputSize": [
-            227,
-            364
+            240,
+            354
           ],
           "destination": [
-            82,
-            32
+            80,
+            42
           ]
+        },
+        "geometry": {
+          "headX": 200.83192047633466,
+          "footX": 158.1512027491409
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-oren.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-oren-923606c81e.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-oren-player": {
     "name": "奥伦",
-    "image": "./assets/dance-video/original-can/can-newphase-oren.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-oren-9bc2807d8c.runtime.png",
     "cell": [
       320,
       400
@@ -332,6 +356,10 @@
             56,
             46
           ]
+        },
+        "geometry": {
+          "headX": 164.54736529234427,
+          "footX": 159.400871459695
         }
       },
       {
@@ -368,6 +396,10 @@
             5,
             36
           ]
+        },
+        "geometry": {
+          "headX": 118.11067449263828,
+          "footX": 155.39084507042253
         }
       },
       {
@@ -404,6 +436,10 @@
             65,
             62
           ]
+        },
+        "geometry": {
+          "headX": 186.1029445647666,
+          "footX": 160.1672131147541
         }
       },
       {
@@ -440,14 +476,18 @@
             38,
             12
           ]
+        },
+        "geometry": {
+          "headX": 160.85441877521086,
+          "footX": 160.0
         }
       },
       {
         "character": "oren",
         "pose": "right",
         "file": "oren-right.png",
-        "sourceSide": "player",
-        "sourceTime": 58,
+        "sourceSide": "dad",
+        "sourceTime": 6.7,
         "sourceVideo": "Xp0wclT7zaA",
         "lane": 3,
         "atlasRect": [
@@ -457,37 +497,45 @@
           400
         ],
         "productionReady": true,
-        "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+        "method": "Unobscured original RIGHT head pixels with source-traced torso through HUD.",
         "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
-        "outputOrientation": "player",
+        "outputOrientation": "dad",
         "preparedCell": false,
+        "sourceLane": 3,
+        "sourceFrame": 201,
+        "canonicalMirrored": false,
+        "repairRecord": "oren-right-source-review.json",
         "frame": 4,
         "frameDraw": {
           "scale": 1.024,
           "sourceSize": [
-            222,
-            355
+            234,
+            346
           ],
           "outputSize": [
-            227,
-            364
+            240,
+            354
           ],
           "destination": [
-            82,
-            32
+            80,
+            42
           ]
+        },
+        "geometry": {
+          "headX": 200.83192047633466,
+          "footX": 158.1512027491409
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-oren.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-oren-923606c81e.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-lime": {
     "name": "奥瓦克斯",
-    "image": "./assets/dance-video/original-can/can-newphase-lime.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-lime-c36d804d98.runtime.png",
     "cell": [
       320,
       400
@@ -575,6 +623,10 @@
             59,
             23
           ]
+        },
+        "geometry": {
+          "headX": 156.81609485368315,
+          "footX": 159.90271493212668
         }
       },
       {
@@ -611,6 +663,10 @@
             18,
             54
           ]
+        },
+        "geometry": {
+          "headX": 105.27664431445285,
+          "footX": 159.99771167048056
         }
       },
       {
@@ -647,6 +703,10 @@
             102,
             63
           ]
+        },
+        "geometry": {
+          "headX": 199.6131486836098,
+          "footX": 159.5
         }
       },
       {
@@ -683,14 +743,18 @@
             60,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.008152994464,
+          "footX": 160.0
         }
       },
       {
         "file": "lime-right.png",
-        "sourceTime": 70.7,
-        "sourceSide": "player",
-        "sourceLane": 0,
-        "canonicalMirrored": true,
+        "sourceTime": 12.62,
+        "sourceSide": "dad",
+        "sourceLane": 3,
+        "canonicalMirrored": false,
         "bounds": [
           203,
           139,
@@ -704,33 +768,42 @@
         "pose": "right",
         "outputOrientation": "dad",
         "preparedCell": false,
+        "lane": 3,
+        "sourceFrame": 379,
+        "sourceVideo": "Xp0wclT7zaA",
+        "repairRecord": "lime-right-source-review.json",
+        "method": "Clean observed LEFT head affine registered to actual RIGHT eye centers and highest hair apex. Source-visible RIGHT torso edges traced through HUD occlusion. No old assets, no pose label substitution.",
         "frame": 4,
         "frameDraw": {
           "scale": 1.0607734806629834,
           "sourceSize": [
-            172,
-            322
+            192,
+            344
           ],
           "outputSize": [
-            182,
-            342
+            204,
+            365
           ],
           "destination": [
-            36,
-            54
+            107,
+            31
           ]
+        },
+        "geometry": {
+          "headX": 221.6534059673147,
+          "footX": 159.0019342359768
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-lime.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-lime-a5be0a41b0.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-lime-player": {
     "name": "奥瓦克斯",
-    "image": "./assets/dance-video/original-can/can-newphase-lime.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-lime-c36d804d98.runtime.png",
     "cell": [
       320,
       400
@@ -818,6 +891,10 @@
             59,
             23
           ]
+        },
+        "geometry": {
+          "headX": 156.81609485368315,
+          "footX": 159.90271493212668
         }
       },
       {
@@ -854,6 +931,10 @@
             18,
             54
           ]
+        },
+        "geometry": {
+          "headX": 105.27664431445285,
+          "footX": 159.99771167048056
         }
       },
       {
@@ -890,6 +971,10 @@
             102,
             63
           ]
+        },
+        "geometry": {
+          "headX": 199.6131486836098,
+          "footX": 159.5
         }
       },
       {
@@ -926,14 +1011,18 @@
             60,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.008152994464,
+          "footX": 160.0
         }
       },
       {
         "file": "lime-right.png",
-        "sourceTime": 70.7,
-        "sourceSide": "player",
-        "sourceLane": 0,
-        "canonicalMirrored": true,
+        "sourceTime": 12.62,
+        "sourceSide": "dad",
+        "sourceLane": 3,
+        "canonicalMirrored": false,
         "bounds": [
           203,
           139,
@@ -947,33 +1036,42 @@
         "pose": "right",
         "outputOrientation": "dad",
         "preparedCell": false,
+        "lane": 3,
+        "sourceFrame": 379,
+        "sourceVideo": "Xp0wclT7zaA",
+        "repairRecord": "lime-right-source-review.json",
+        "method": "Clean observed LEFT head affine registered to actual RIGHT eye centers and highest hair apex. Source-visible RIGHT torso edges traced through HUD occlusion. No old assets, no pose label substitution.",
         "frame": 4,
         "frameDraw": {
           "scale": 1.0607734806629834,
           "sourceSize": [
-            172,
-            322
+            192,
+            344
           ],
           "outputSize": [
-            182,
-            342
+            204,
+            365
           ],
           "destination": [
-            36,
-            54
+            107,
+            31
           ]
+        },
+        "geometry": {
+          "headX": 221.6534059673147,
+          "footX": 159.0019342359768
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-lime.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-lime-a5be0a41b0.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-durple": {
     "name": "德普",
-    "image": "./assets/dance-video/original-can/can-newphase-durple.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-durple-4f3590d7cf.runtime.png",
     "cell": [
       320,
       400
@@ -1061,6 +1159,10 @@
             83,
             26
           ]
+        },
+        "geometry": {
+          "headX": 165.87905540811352,
+          "footX": 159.5
         }
       },
       {
@@ -1097,6 +1199,10 @@
             15,
             17
           ]
+        },
+        "geometry": {
+          "headX": 119.08122105472835,
+          "footX": 159.49784482758622
         }
       },
       {
@@ -1134,6 +1240,10 @@
             73,
             52
           ]
+        },
+        "geometry": {
+          "headX": 171.5699935029237,
+          "footX": 159.5
         }
       },
       {
@@ -1170,6 +1280,10 @@
             61,
             22
           ]
+        },
+        "geometry": {
+          "headX": 162.1318152819355,
+          "footX": 159.5
         }
       },
       {
@@ -1206,18 +1320,22 @@
             113,
             12
           ]
+        },
+        "geometry": {
+          "headX": 215.5693794823823,
+          "footX": 159.69957081545064
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-durple.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-durple-84570b70b5.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-durple-player": {
     "name": "德普",
-    "image": "./assets/dance-video/original-can/can-newphase-durple.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-durple-4f3590d7cf.runtime.png",
     "cell": [
       320,
       400
@@ -1305,6 +1423,10 @@
             83,
             26
           ]
+        },
+        "geometry": {
+          "headX": 165.87905540811352,
+          "footX": 159.5
         }
       },
       {
@@ -1341,6 +1463,10 @@
             15,
             17
           ]
+        },
+        "geometry": {
+          "headX": 119.08122105472835,
+          "footX": 159.49784482758622
         }
       },
       {
@@ -1378,6 +1504,10 @@
             73,
             52
           ]
+        },
+        "geometry": {
+          "headX": 171.5699935029237,
+          "footX": 159.5
         }
       },
       {
@@ -1414,6 +1544,10 @@
             61,
             22
           ]
+        },
+        "geometry": {
+          "headX": 162.1318152819355,
+          "footX": 159.5
         }
       },
       {
@@ -1450,18 +1584,22 @@
             113,
             12
           ]
+        },
+        "geometry": {
+          "headX": 215.5693794823823,
+          "footX": 159.69957081545064
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-durple.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-durple-84570b70b5.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-gray": {
     "name": "格雷",
-    "image": "./assets/dance-video/original-can/can-newphase-gray.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-gray-ce2c58864d.runtime.png",
     "cell": [
       320,
       400
@@ -1549,6 +1687,10 @@
             37,
             39
           ]
+        },
+        "geometry": {
+          "headX": 188.24944395484493,
+          "footX": 160.0
         }
       },
       {
@@ -1585,6 +1727,10 @@
             5,
             39
           ]
+        },
+        "geometry": {
+          "headX": 214.62552582505745,
+          "footX": 159.5996275605214
         }
       },
       {
@@ -1621,6 +1767,10 @@
             52,
             89
           ]
+        },
+        "geometry": {
+          "headX": 173.71358366935485,
+          "footX": 159.0
         }
       },
       {
@@ -1657,6 +1807,10 @@
             83,
             12
           ]
+        },
+        "geometry": {
+          "headX": 141.7242095754291,
+          "footX": 159.19769673704414
         }
       },
       {
@@ -1693,18 +1847,22 @@
             87,
             39
           ]
+        },
+        "geometry": {
+          "headX": 101.35662609583794,
+          "footX": 174.5
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-gray.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-gray-95053fa72c.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-gray-player": {
     "name": "格雷",
-    "image": "./assets/dance-video/original-can/can-newphase-gray.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-gray-ce2c58864d.runtime.png",
     "cell": [
       320,
       400
@@ -1792,6 +1950,10 @@
             37,
             39
           ]
+        },
+        "geometry": {
+          "headX": 188.24944395484493,
+          "footX": 160.0
         }
       },
       {
@@ -1828,6 +1990,10 @@
             5,
             39
           ]
+        },
+        "geometry": {
+          "headX": 214.62552582505745,
+          "footX": 159.5996275605214
         }
       },
       {
@@ -1864,6 +2030,10 @@
             52,
             89
           ]
+        },
+        "geometry": {
+          "headX": 173.71358366935485,
+          "footX": 159.0
         }
       },
       {
@@ -1900,6 +2070,10 @@
             83,
             12
           ]
+        },
+        "geometry": {
+          "headX": 141.7242095754291,
+          "footX": 159.19769673704414
         }
       },
       {
@@ -1936,18 +2110,22 @@
             87,
             39
           ]
+        },
+        "geometry": {
+          "headX": 101.35662609583794,
+          "footX": 174.5
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-gray.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-gray-95053fa72c.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-simon": {
     "name": "西蒙",
-    "image": "./assets/dance-video/original-can/can-newphase-simon.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-simon-13a4ef2419.runtime.png",
     "cell": [
       320,
       400
@@ -2040,6 +2218,10 @@
             14,
             31
           ]
+        },
+        "geometry": {
+          "headX": 177.11089129001166,
+          "footX": 159.3
         }
       },
       {
@@ -2081,6 +2263,10 @@
             50,
             20
           ]
+        },
+        "geometry": {
+          "headX": 147.5672154876063,
+          "footX": 159.1
         }
       },
       {
@@ -2122,6 +2308,10 @@
             0,
             78
           ]
+        },
+        "geometry": {
+          "headX": 188.04577319587628,
+          "footX": 146.59964093357272
         }
       },
       {
@@ -2163,6 +2353,10 @@
             32,
             12
           ]
+        },
+        "geometry": {
+          "headX": 157.5189966983689,
+          "footX": 159.5
         }
       },
       {
@@ -2204,18 +2398,22 @@
             0,
             22
           ]
+        },
+        "geometry": {
+          "headX": 188.90893936236716,
+          "footX": 150.89861751152074
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-simon.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-simon-311044486e.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-simon-player": {
     "name": "西蒙",
-    "image": "./assets/dance-video/original-can/can-newphase-simon.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-simon-13a4ef2419.runtime.png",
     "cell": [
       320,
       400
@@ -2308,6 +2506,10 @@
             14,
             31
           ]
+        },
+        "geometry": {
+          "headX": 177.11089129001166,
+          "footX": 159.3
         }
       },
       {
@@ -2349,6 +2551,10 @@
             50,
             20
           ]
+        },
+        "geometry": {
+          "headX": 147.5672154876063,
+          "footX": 159.1
         }
       },
       {
@@ -2390,6 +2596,10 @@
             0,
             78
           ]
+        },
+        "geometry": {
+          "headX": 188.04577319587628,
+          "footX": 146.59964093357272
         }
       },
       {
@@ -2431,6 +2641,10 @@
             32,
             12
           ]
+        },
+        "geometry": {
+          "headX": 157.5189966983689,
+          "footX": 159.5
         }
       },
       {
@@ -2472,18 +2686,22 @@
             0,
             22
           ]
+        },
+        "geometry": {
+          "headX": 188.90893936236716,
+          "footX": 150.89861751152074
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-simon.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-simon-311044486e.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-brud": {
     "name": "布鲁德",
-    "image": "./assets/dance-video/original-can/can-newphase-brud.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-brud-5ab28e1c78.runtime.png",
     "cell": [
       320,
       400
@@ -2570,6 +2788,10 @@
             75,
             44
           ]
+        },
+        "geometry": {
+          "headX": 145.00819124038782,
+          "footX": 160.19854721549638
         }
       },
       {
@@ -2605,6 +2827,10 @@
             115,
             35
           ]
+        },
+        "geometry": {
+          "headX": 91.10538282571912,
+          "footX": 159.50228310502283
         }
       },
       {
@@ -2640,6 +2866,10 @@
             77,
             59
           ]
+        },
+        "geometry": {
+          "headX": 139.74595192042,
+          "footX": 158.9
         }
       },
       {
@@ -2675,6 +2905,10 @@
             42,
             12
           ]
+        },
+        "geometry": {
+          "headX": 139.96097182734556,
+          "footX": 160.09895833333334
         }
       },
       {
@@ -2710,18 +2944,22 @@
             107,
             38
           ]
+        },
+        "geometry": {
+          "headX": 188.51876923076924,
+          "footX": 160.39821029082773
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-brud.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-brud-fb5c3fcbba.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-brud-player": {
     "name": "布鲁德",
-    "image": "./assets/dance-video/original-can/can-newphase-brud.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-brud-5ab28e1c78.runtime.png",
     "cell": [
       320,
       400
@@ -2808,6 +3046,10 @@
             75,
             44
           ]
+        },
+        "geometry": {
+          "headX": 145.00819124038782,
+          "footX": 160.19854721549638
         }
       },
       {
@@ -2843,6 +3085,10 @@
             115,
             35
           ]
+        },
+        "geometry": {
+          "headX": 91.10538282571912,
+          "footX": 159.50228310502283
         }
       },
       {
@@ -2878,6 +3124,10 @@
             77,
             59
           ]
+        },
+        "geometry": {
+          "headX": 139.74595192042,
+          "footX": 158.9
         }
       },
       {
@@ -2913,6 +3163,10 @@
             42,
             12
           ]
+        },
+        "geometry": {
+          "headX": 139.96097182734556,
+          "footX": 160.09895833333334
         }
       },
       {
@@ -2948,18 +3202,22 @@
             107,
             38
           ]
+        },
+        "geometry": {
+          "headX": 188.51876923076924,
+          "footX": 160.39821029082773
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-brud.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-brud-fb5c3fcbba.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-funbot": {
     "name": "机器人",
-    "image": "./assets/dance-video/original-can/can-newphase-funbot.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-funbot-19df312d81.runtime.png",
     "cell": [
       320,
       400
@@ -3040,6 +3298,10 @@
             36,
             12
           ]
+        },
+        "geometry": {
+          "headX": 171.9776093843651,
+          "footX": 159.165625
         }
       },
       {
@@ -3080,6 +3342,10 @@
             88,
             39
           ]
+        },
+        "geometry": {
+          "headX": 122.91799580272823,
+          "footX": 159.7991718426501
         }
       },
       {
@@ -3120,6 +3386,10 @@
             65,
             69
           ]
+        },
+        "geometry": {
+          "headX": 165.33255610609152,
+          "footX": 159.29638009049773
         }
       },
       {
@@ -3160,6 +3430,10 @@
             70,
             33
           ]
+        },
+        "geometry": {
+          "headX": 160.87455321683876,
+          "footX": 159.70361990950227
         }
       },
       {
@@ -3200,18 +3474,22 @@
             22,
             50
           ]
+        },
+        "geometry": {
+          "headX": 207.93586849852798,
+          "footX": 159.2037422037422
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-funbot.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-funbot-5c05089f5e.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-funbot-player": {
     "name": "机器人",
-    "image": "./assets/dance-video/original-can/can-newphase-funbot.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-funbot-19df312d81.runtime.png",
     "cell": [
       320,
       400
@@ -3292,6 +3570,10 @@
             36,
             12
           ]
+        },
+        "geometry": {
+          "headX": 171.9776093843651,
+          "footX": 159.165625
         }
       },
       {
@@ -3332,6 +3614,10 @@
             88,
             39
           ]
+        },
+        "geometry": {
+          "headX": 122.91799580272823,
+          "footX": 159.7991718426501
         }
       },
       {
@@ -3372,6 +3658,10 @@
             65,
             69
           ]
+        },
+        "geometry": {
+          "headX": 165.33255610609152,
+          "footX": 159.29638009049773
         }
       },
       {
@@ -3412,6 +3702,10 @@
             70,
             33
           ]
+        },
+        "geometry": {
+          "headX": 160.87455321683876,
+          "footX": 159.70361990950227
         }
       },
       {
@@ -3452,18 +3746,22 @@
             22,
             50
           ]
+        },
+        "geometry": {
+          "headX": 207.93586849852798,
+          "footX": 159.2037422037422
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-funbot.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-funbot-5c05089f5e.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-tunner": {
     "name": "坦纳",
-    "image": "./assets/dance-video/original-can/can-newphase-tunner.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-tunner-0816123d0e.runtime.png",
     "cell": [
       320,
       400
@@ -3550,6 +3848,10 @@
             42,
             38
           ]
+        },
+        "geometry": {
+          "headX": 169.20474988164747,
+          "footX": 159.8991769547325
         }
       },
       {
@@ -3585,6 +3887,10 @@
             84,
             41
           ]
+        },
+        "geometry": {
+          "headX": 108.05242733221732,
+          "footX": 176.00344234079174
         }
       },
       {
@@ -3620,6 +3926,10 @@
             18,
             71
           ]
+        },
+        "geometry": {
+          "headX": 188.29484512251503,
+          "footX": 159.0
         }
       },
       {
@@ -3655,6 +3965,10 @@
             85,
             12
           ]
+        },
+        "geometry": {
+          "headX": 128.16408244123585,
+          "footX": 159.90073529411765
         }
       },
       {
@@ -3690,18 +4004,22 @@
             0,
             51
           ]
+        },
+        "geometry": {
+          "headX": 211.12746470423548,
+          "footX": 127.39856373429085
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-tunner.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-tunner-e6b8903605.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-tunner-player": {
     "name": "坦纳",
-    "image": "./assets/dance-video/original-can/can-newphase-tunner.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-tunner-0816123d0e.runtime.png",
     "cell": [
       320,
       400
@@ -3788,6 +4106,10 @@
             42,
             38
           ]
+        },
+        "geometry": {
+          "headX": 169.20474988164747,
+          "footX": 159.8991769547325
         }
       },
       {
@@ -3823,6 +4145,10 @@
             84,
             41
           ]
+        },
+        "geometry": {
+          "headX": 108.05242733221732,
+          "footX": 176.00344234079174
         }
       },
       {
@@ -3858,6 +4184,10 @@
             18,
             71
           ]
+        },
+        "geometry": {
+          "headX": 188.29484512251503,
+          "footX": 159.0
         }
       },
       {
@@ -3893,6 +4223,10 @@
             85,
             12
           ]
+        },
+        "geometry": {
+          "headX": 128.16408244123585,
+          "footX": 159.90073529411765
         }
       },
       {
@@ -3928,18 +4262,22 @@
             0,
             51
           ]
+        },
+        "geometry": {
+          "headX": 211.12746470423548,
+          "footX": 127.39856373429085
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-tunner.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-tunner-e6b8903605.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-computer": {
     "name": "电脑先生",
-    "image": "./assets/dance-video/original-can/can-newphase-computer.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-computer-02c4fd5651.runtime.png",
     "cell": [
       320,
       400
@@ -4026,6 +4364,10 @@
             66,
             12
           ]
+        },
+        "geometry": {
+          "headX": 157.88736444790607,
+          "footX": 157.52941176470588
         }
       },
       {
@@ -4061,6 +4403,10 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.21252108941914,
+          "footX": 157.97058823529412
         }
       },
       {
@@ -4096,6 +4442,10 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.1098293971222,
+          "footX": 157.52941176470588
         }
       },
       {
@@ -4131,6 +4481,10 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.1098293971222,
+          "footX": 157.52941176470588
         }
       },
       {
@@ -4166,18 +4520,22 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.49369684540684,
+          "footX": 157.97058823529412
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-computer.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-computer-7ce7fd553b.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
   },
   "can-newphase-computer-player": {
     "name": "电脑先生",
-    "image": "./assets/dance-video/original-can/can-newphase-computer.runtime.png",
+    "image": "./assets/dance-video/original-can/can-newphase-computer-02c4fd5651.runtime.png",
     "cell": [
       320,
       400
@@ -4264,6 +4622,10 @@
             66,
             12
           ]
+        },
+        "geometry": {
+          "headX": 157.88736444790607,
+          "footX": 157.52941176470588
         }
       },
       {
@@ -4299,6 +4661,10 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.21252108941914,
+          "footX": 157.97058823529412
         }
       },
       {
@@ -4334,6 +4700,10 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.1098293971222,
+          "footX": 157.52941176470588
         }
       },
       {
@@ -4369,6 +4739,10 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.1098293971222,
+          "footX": 157.52941176470588
         }
       },
       {
@@ -4404,11 +4778,15 @@
             67,
             12
           ]
+        },
+        "geometry": {
+          "headX": 158.49369684540684,
+          "footX": 157.97058823529412
         }
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-computer.png",
+      "image": "./assets/dance-video/original-can/icon-can-newphase-computer-7ce7fd553b.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."

@@ -1,0 +1,78 @@
+{
+  "sourceFile": "assets/sprunki-videos/Xp0wclT7zaA.mp4",
+  "sourceSide": "dad",
+  "sourceLane": 3,
+  "sourceTime": 12.62,
+  "actualSourceFrame": "tmp/complete-root/lime-right-true.png",
+  "donorSource": "tmp/complete-lime-durple/lime-left-source.png",
+  "donorSourceSide": "dad",
+  "donorSourceLane": 0,
+  "donorTime": 13.18,
+  "horizontalMirror": false,
+  "method": "Clean observed LEFT head affine registered to actual RIGHT eye centers and highest hair apex. Source-visible RIGHT torso edges traced through HUD occlusion. No old assets, no pose label substitution.",
+  "donorLandmarks": [
+    [
+      167.8000030517578,
+      256.29998779296875
+    ],
+    [
+      228.5,
+      274.20001220703125
+    ],
+    [
+      237.0,
+      134.0
+    ]
+  ],
+  "targetLandmarks": [
+    [
+      273.0,
+      260.0
+    ],
+    [
+      338.05999755859375,
+      250.00999450683594
+    ],
+    [
+      293.0,
+      115.0
+    ]
+  ],
+  "affine": [
+    [
+      0.95988900114877,
+      0.3795937905466837,
+      14.64073879448591
+    ],
+    [
+      -0.4406780263041973,
+      0.9362640503155902,
+      93.98130949180566
+    ]
+  ],
+  "torsoTrace": [
+    [
+      271,
+      322
+    ],
+    [
+      325,
+      322
+    ],
+    [
+      285,
+      461
+    ],
+    [
+      190,
+      461
+    ]
+  ],
+  "bounds": [
+    189,
+    119,
+    381,
+    463
+  ],
+  "file": "tmp\\true-lime-right\\lime-right-cell.png"
+}

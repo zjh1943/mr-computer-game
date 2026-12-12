@@ -83,8 +83,8 @@
     "character": "oren",
     "pose": "right",
     "file": "oren-right.png",
-    "sourceSide": "player",
-    "sourceTime": 58,
+    "sourceSide": "dad",
+    "sourceTime": 6.7,
     "sourceVideo": "Xp0wclT7zaA",
     "lane": 3,
     "atlasRect": [
@@ -94,10 +94,14 @@
       400
     ],
     "productionReady": true,
-    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "method": "Unobscured original RIGHT head pixels with source-traced torso through HUD.",
     "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
-    "outputOrientation": "player",
-    "preparedCell": false
+    "outputOrientation": "dad",
+    "preparedCell": false,
+    "sourceLane": 3,
+    "sourceFrame": 201,
+    "canonicalMirrored": false,
+    "repairRecord": "oren-right-source-review.json"
   },
   {
     "character": "gray",
@@ -515,10 +519,10 @@
   },
   {
     "file": "lime-right.png",
-    "sourceTime": 70.7,
-    "sourceSide": "player",
-    "sourceLane": 0,
-    "canonicalMirrored": true,
+    "sourceTime": 12.62,
+    "sourceSide": "dad",
+    "sourceLane": 3,
+    "canonicalMirrored": false,
     "bounds": [
       203,
       139,
@@ -531,7 +535,12 @@
     "character": "lime",
     "pose": "right",
     "outputOrientation": "dad",
-    "preparedCell": false
+    "preparedCell": false,
+    "lane": 3,
+    "sourceFrame": 379,
+    "sourceVideo": "Xp0wclT7zaA",
+    "repairRecord": "lime-right-source-review.json",
+    "method": "Clean observed LEFT head affine registered to actual RIGHT eye centers and highest hair apex. Source-visible RIGHT torso edges traced through HUD occlusion. No old assets, no pose label substitution."
   },
   {
     "file": "durple-idle.png",

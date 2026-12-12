@@ -6,6 +6,7 @@ for(const [id,art]of Object.entries(source.characters)){const c={...art,name:art
 function resolve(e){let id=e.variant==='normal'?(source.characters['can-newphase-'+e.character]?'can-newphase-'+e.character:({wenda:'can-funki-wenda',jevin:'can-funky-jevin',vineria:'can-funky-vineria',computer:'can-funky-funtimecomputer'}[e.character]||'can-'+e.character)):e.variant==='horror'&&['jevin','vineria'].includes(e.character)?'can-funky-'+e.character+'-horror':null;if(e.side==='player'&&source.characters[id+'-player'])id+='-player';return source.characters[id]?id:null;}
 for(const video of ['Xp0wclT7zaA']){
  const t=data.tracks.find(t=>t.sourceVideo===video),timeline=timelines.tracks[video];t.sourceCastFallbackInitial||={...t.initial};const fallback=t.sourceCastFallbackInitial;
+ require('./import-can-source-chart.cjs').apply(t);
  const approval=approvals.videos[video],entries=timeline.events.map(e=>{const assetId=resolve(e);return {...e,assetId,verified:!!assetId&&approval.approvedSkins.includes(assetId)};});t.initial={...fallback};for(const e of entries.filter(e=>e.trackTime===0))if(e.assetId)t.initial[e.side]=e.assetId;
  t.events=entries.filter(e=>e.trackTime>0).map(e=>({time:e.trackTime,sourceFrame:e.sourceFrame,side:e.side,character:e.assetId||fallback[e.side],sourceVerified:e.verified,sourceCharacter:e.character,sourceVariant:e.variant}));
  t.cast=[t.initial.dad];t.lead=t.initial.player;t.horrorBackground=source.background;

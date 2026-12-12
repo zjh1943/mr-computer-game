@@ -6,7 +6,7 @@ test('New Phase replaces every mismatched skin with source-video five-pose artwo
  for(const name of ['oren','lime','durple','gray','simon','brud','funbot','tunner','computer']){
   const matched=[...ids].filter(id=>id==='can-newphase-'+name||id==='can-newphase-'+name+'-player');
   assert(matched.length,'missing replacement '+name);
-  for(const id of matched){const a=data.characters[id];assert(a.sourceVideoReconstruction);assert(!a.partialSourceRecovery);assert(fs.existsSync(a.image));
+  for(const id of matched){const a=data.characters[id];assert(a.sourceVideoReconstruction);assert(!a.partialSourceRecovery);assert(fs.existsSync(a.image));assert.match(a.image,/-[a-f0-9]{10}\.runtime\.png$/,'revised pixels need a fresh cache URL');
    for(const pose of ['idle','singLEFT','singDOWN','singUP','singRIGHT'])assert(a.animations[pose]?.frames.length,id+' '+pose);
    assert.equal(a.observedPoses.length,5);
   }

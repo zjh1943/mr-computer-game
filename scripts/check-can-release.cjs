@@ -5,6 +5,7 @@ function check(tracks,characters=require('../dance-video-data').characters){
  const c=t.sourceCastCoverage;
  if(!c||c.missing?.length!==0||c.limited?.length!==0||c.verifiedSegments!==22)pending.push('incomplete-source-coverage');
  if(!t.releaseReview?.ready||!t.releaseReview.castCutsFrameReviewed)pending.push('missing-frame-review');
+ if(t.bpm!==195||t.notes?.length!==569||!t.sourceChart||!t.sourceTempoMap?.some(e=>e.bpm===390))pending.push('missing-original-chart-and-tempo');
  const ids=[t.initial?.dad,t.initial?.player,...(t.events||[]).map(e=>e.character)];
  if((t.events||[]).length!==20)pending.push('incomplete-cast-timeline');
  for(const name of ['oren','lime','durple','gray','simon','brud','funbot','tunner','computer']){

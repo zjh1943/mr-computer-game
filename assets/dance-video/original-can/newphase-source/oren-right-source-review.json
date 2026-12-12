@@ -1,0 +1,447 @@
+{
+  "character": "oren",
+  "pose": "right",
+  "sourceSide": "dad",
+  "sourceLane": 3,
+  "sourceTime": 6.7,
+  "sourceFrame": 201,
+  "sourceFps": 30,
+  "sourceVideo": "Xp0wclT7zaA",
+  "sourceFile": "assets/sprunki-videos/Xp0wclT7zaA.mp4",
+  "file": "oren-right-full.png",
+  "outputOrientation": "dad",
+  "preparedCell": false,
+  "sourceFacing": "right",
+  "productionReady": true,
+  "headPixels": "Unchanged RGB from frame201; whole face/headphones/antennae visible without notes. Manual traced alpha only.",
+  "torsoRepair": {
+    "sourceFrames": [
+      200,
+      201
+    ],
+    "sourceTimes": [
+      6.65,
+      6.7
+    ],
+    "method": "Trace observed outline; fill original observed flat torso color sampled frame201 at249,366. HUD blocks inside/right edge, no invented pose.",
+    "polygon": [
+      [
+        229,
+        321
+      ],
+      [
+        282,
+        326
+      ],
+      [
+        276,
+        350
+      ],
+      [
+        271,
+        374
+      ],
+      [
+        265,
+        400
+      ],
+      [
+        260,
+        425
+      ],
+      [
+        256,
+        449
+      ],
+      [
+        239,
+        452
+      ],
+      [
+        218,
+        453
+      ],
+      [
+        196,
+        452
+      ],
+      [
+        177,
+        449
+      ],
+      [
+        159,
+        445
+      ],
+      [
+        175,
+        417
+      ],
+      [
+        192,
+        386
+      ],
+      [
+        209,
+        355
+      ]
+    ],
+    "samplePixel": [
+      249,
+      366
+    ],
+    "sampleRGBA": [
+      250,
+      107,
+      0,
+      255
+    ]
+  },
+  "headMask": {
+    "face": [
+      [
+        188,
+        238
+      ],
+      [
+        194,
+        219
+      ],
+      [
+        204,
+        204
+      ],
+      [
+        221,
+        194
+      ],
+      [
+        241,
+        188
+      ],
+      [
+        261,
+        188
+      ],
+      [
+        284,
+        191
+      ],
+      [
+        309,
+        201
+      ],
+      [
+        328,
+        217
+      ],
+      [
+        338,
+        237
+      ],
+      [
+        343,
+        261
+      ],
+      [
+        339,
+        281
+      ],
+      [
+        327,
+        304
+      ],
+      [
+        309,
+        321
+      ],
+      [
+        287,
+        330
+      ],
+      [
+        265,
+        333
+      ],
+      [
+        240,
+        329
+      ],
+      [
+        218,
+        318
+      ],
+      [
+        202,
+        302
+      ],
+      [
+        192,
+        281
+      ]
+    ],
+    "arch": [
+      [
+        181,
+        238
+      ],
+      [
+        184,
+        215
+      ],
+      [
+        192,
+        194
+      ],
+      [
+        206,
+        176
+      ],
+      [
+        226,
+        164
+      ],
+      [
+        246,
+        156
+      ],
+      [
+        266,
+        153
+      ],
+      [
+        289,
+        156
+      ],
+      [
+        312,
+        165
+      ],
+      [
+        328,
+        178
+      ],
+      [
+        341,
+        195
+      ],
+      [
+        349,
+        215
+      ],
+      [
+        339,
+        218
+      ],
+      [
+        333,
+        197
+      ],
+      [
+        320,
+        181
+      ],
+      [
+        303,
+        170
+      ],
+      [
+        284,
+        163
+      ],
+      [
+        266,
+        161
+      ],
+      [
+        247,
+        164
+      ],
+      [
+        232,
+        171
+      ],
+      [
+        218,
+        182
+      ],
+      [
+        206,
+        195
+      ],
+      [
+        197,
+        213
+      ],
+      [
+        192,
+        236
+      ]
+    ],
+    "leftpad": [
+      [
+        178,
+        239
+      ],
+      [
+        171,
+        243
+      ],
+      [
+        167,
+        252
+      ],
+      [
+        167,
+        266
+      ],
+      [
+        172,
+        279
+      ],
+      [
+        182,
+        287
+      ],
+      [
+        191,
+        289
+      ],
+      [
+        191,
+        270
+      ],
+      [
+        188,
+        250
+      ],
+      [
+        187,
+        238
+      ]
+    ],
+    "leftstrip": [
+      [
+        181,
+        236
+      ],
+      [
+        190,
+        234
+      ],
+      [
+        202,
+        290
+      ],
+      [
+        191,
+        294
+      ]
+    ],
+    "rightpad": [
+      [
+        340,
+        211
+      ],
+      [
+        353,
+        206
+      ],
+      [
+        361,
+        208
+      ],
+      [
+        367,
+        217
+      ],
+      [
+        371,
+        233
+      ],
+      [
+        368,
+        247
+      ],
+      [
+        357,
+        258
+      ],
+      [
+        345,
+        261
+      ]
+    ],
+    "rightstrip": [
+      [
+        335,
+        210
+      ],
+      [
+        345,
+        208
+      ],
+      [
+        355,
+        259
+      ],
+      [
+        344,
+        262
+      ]
+    ],
+    "antennaCircles": [
+      [
+        165,
+        167,
+        22
+      ],
+      [
+        313,
+        135,
+        22
+      ]
+    ],
+    "stalkSegments": [
+      [
+        [
+          176,
+          185
+        ],
+        [
+          190,
+          204
+        ]
+      ],
+      [
+        [
+          307,
+          155
+        ],
+        [
+          303,
+          169
+        ]
+      ]
+    ]
+  },
+  "bounds": [
+    140,
+    110,
+    374,
+    456
+  ],
+  "directionEvidence": "Head center x266 > foot center approx208 (head to the right, feet to the left); correct dad RIGHT, unlike rejected player58.0 LEFT.",
+  "limitations": "Source-reference traced alpha and HUD-covered flat torso. Not original engine sprite alpha; no generated/new pose pixels.",
+  "exteriorBackgroundPixelsRemoved": 314,
+  "verification": {
+    "size": [
+      854,
+      480
+    ],
+    "componentsOver20px": 1,
+    "headCenterX": 266,
+    "footCenterX": 208,
+    "correctRightLean": true
+  }
+}

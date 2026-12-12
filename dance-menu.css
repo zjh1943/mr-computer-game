@@ -137,7 +137,13 @@
 .dance-video-solo-stage .dance-stage .dance-player{left:35%!important;right:auto!important;width:30%!important}
 .dance-video-solo-stage .dance-lanes{display:block!important;left:12%!important;right:12%!important}
 .dance-video-solo-stage .dance-player-bank{position:absolute!important;inset:0!important;width:100%!important}
+.dance-stage>canvas:is(.dance-sprunkin-source-canvas,.dance-or-die-source-canvas,.dance-abandoned-source-canvas,.dance-temu-source-canvas){grid-area:1/1/-1/-1;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;align-self:auto}
+.dance-cinematic:is(.dance-sprunkin-original-stage,.dance-or-die-original-stage,.dance-abandoned-original-stage,.dance-temu-original-stage) .dance-mobile-world{display:none!important}
 .dance-optical-down:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-player-targets{top:auto!important;bottom:6%!important}
+.dance-cinematic.dance-video-adapted:is(.dance-sprunkin-original-stage,.dance-or-die-original-stage,.dance-abandoned-original-stage,.dance-temu-original-stage) .dance-stage :is(.dance-player,.dance-rival),
+.dance-cinematic.dance-video-adapted:is(.dance-sprunkin-original-stage,.dance-or-die-original-stage,.dance-abandoned-original-stage,.dance-temu-original-stage) .dance-stage :is(.dance-player,.dance-rival) *{visibility:hidden!important;pointer-events:none!important}
+/* These two source scripts explicitly hide their in-song health/score HUD. Results remain available after the round. */
+.dance-cinematic:is(.dance-or-die-original-stage,.dance-abandoned-original-stage)>.dance-battle{display:none!important}
 .dance-video-adapted .dance-stage::before{display:none!important}
 .dance-video-solo-stage .dance-battle-opponent-icon{display:none!important}
 @media(min-width:769px){

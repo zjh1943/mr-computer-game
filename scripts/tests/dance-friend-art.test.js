@@ -7,8 +7,8 @@ test('Black solo animates the visible singer while input remains on the player b
 });
 test('Friend arrows have a full-size song profile',()=>{const v=danceVisualProfile({friendLikeYou:true});assert(v.maxArrowSize>=88);assert(v.arrowScale>=.8);});
 test('Friend player poses follow the arrow direction',()=>{
- const apps=fs.readFileSync(path.join(__dirname,'../../computer-apps.js'),'utf8');
- assert.match(apps,/orientedLane\(figure\.dataset\.side,lane,selected\?\.friendLikeYou\|\|selected\?\.videoAdapted\|\|selected\?\.id==='reference-rainbrawl'\)/);
+ const {orientedLane}=require('../../computer-apps');
+ for(let lane=0;lane<4;lane++)assert.equal(orientedLane('player',lane,true,-1),lane);
 });
 test('Friend solo arrows end before the finale starts',()=>{
  const friend=require('../../dance-music').tracks.find(track=>track.friendLikeYou);

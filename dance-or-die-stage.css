@@ -1,0 +1,13 @@
+.dance-or-die-source-surface{position:relative;isolation:isolate;overflow:hidden}
+.dance-or-die-source-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.dance-or-die-source-canvas[hidden]{display:none}
+.dance-or-die-original-stage .dance-player,
+.dance-or-die-original-stage .dance-rival{visibility:hidden!important}
+.dance-or-die-original-stage .dance-lanes,
+.dance-or-die-original-stage .dance-note-field,
+.dance-or-die-original-stage .dance-player-targets,
+.dance-or-die-original-stage .dance-opponent-targets{z-index:3;visibility:visible!important}
+/* source/scripts/notes dancing.lua hides all opponent receptors and notes.
+   Keep the original right-hand player bank position, and keep Pinki's actor. */
+.dance-or-die-original-stage .dance-opponent-bank,
+.dance-or-die-original-stage .dance-opponent-bank *{visibility:hidden!important;pointer-events:none!important}

@@ -1,5 +1,6 @@
 /* Most playable songs use local audio. Friend Like You uses its saved original audio for offline play. */
 (() => {
+  async function loadLocalAudio(path,environment=globalThis){try{const response=await environment.fetch(path);if(!response.ok)throw Error('本机歌曲文件读取失败：'+response.status);return response;}catch(error){const saved=await environment.caches?.match(path,{ignoreSearch:true});if(saved?.ok)return saved;throw error;}}
   const previousMixes = [
 {"id":"mix-sunny","name":"SPRUNKI · 草地派对","artist":"电脑先生编曲 · 多角色混音","bpm":100,"duration":78.8,"cast":["oren","raddy","clukr","simon","pinki"],"mix":[{"id":"oren","audio":"./assets/sprunki-kiss-local/assets/2ff9e556ae0b3cb4f9e4750dbe9b17d4.wav","beats":8,"gain":0.19},{"id":"raddy","audio":"./assets/sprunki-kiss-local/assets/ae111f7b2abb4ffe113d49e85cadcf7c.wav","beats":8,"gain":0.19},{"id":"clukr","audio":"./assets/sprunki-kiss-local/assets/70a511bac6487b9dfb4b9420ad7e86f6.wav","beats":8,"gain":0.19},{"id":"simon","audio":"./assets/sprunki-kiss-local/assets/5a09fb11b6441a49fc732a93b3b86b00.wav","beats":8,"gain":0.19},{"id":"pinki","audio":"./assets/sprunki-kiss-local/assets/be1cb011ce50969caf9511048105f167.wav","beats":16,"gain":0.19},{"id":"computer","audio":"./assets/sprunki-kiss-local/assets/cc85f2be1b1764358cd1ab84455d00a0.wav","beats":8,"gain":0.23}]},
 {"id":"mix-forest","name":"SPRUNKI · 森林回声","artist":"电脑先生编曲 · 多角色混音","bpm":100,"duration":78.8,"cast":["oren","vineria","brud","durple","wenda"],"mix":[{"id":"oren","audio":"./assets/sprunki-kiss-local/assets/2ff9e556ae0b3cb4f9e4750dbe9b17d4.wav","beats":8,"gain":0.19},{"id":"vineria","audio":"./assets/sprunki-kiss-local/assets/7f08e76918d14fdfa46c4c61728808fc.wav","beats":8,"gain":0.19},{"id":"brud","audio":"./assets/sprunki-kiss-local/assets/ef3c0e50f5c2ac26bfc5700fce42db63.wav","beats":8,"gain":0.19},{"id":"durple","audio":"./assets/sprunki-kiss-local/assets/a61d4acb6949d64706ec7246eefc7e96.wav","beats":8,"gain":0.19},{"id":"wenda","audio":"./assets/sprunki-kiss-local/assets/d3412e9a60ca1e4fb3db49587687ec28.wav","beats":8,"gain":0.19},{"id":"computer","audio":"./assets/sprunki-kiss-local/assets/cc85f2be1b1764358cd1ab84455d00a0.wav","beats":8,"gain":0.23}]},
@@ -89,12 +90,12 @@
   const sections=[{from:0,to:16,voices:[0,3],name:'开场'},{from:16,to:48,voices:[0,1,2,3,4,5],name:'合奏'},{from:48,to:64,voices:[2,4],name:'间奏'},{from:64,to:112,voices:[0,1,2,3,4,5],name:'合唱'},{from:112,to:128,voices:[0,3,4],name:'尾声'}];
   const decodedSounds=new Map();
   async function prepareMix(ctx,track){
-    const buffers=await Promise.all(track.mix.map(async stem=>{let pending=decodedSounds.get(stem.audio);if(!pending){pending=(async()=>{const response=await fetch(stem.audio);if(!response.ok)throw Error('合奏声音读取失败');return ctx.decodeAudioData(await response.arrayBuffer());})();decodedSounds.set(stem.audio,pending);pending.catch(()=>decodedSounds.delete(stem.audio));}return pending;}));
+    const buffers=await Promise.all(track.mix.map(async stem=>{let pending=decodedSounds.get(stem.audio);if(!pending){pending=(async()=>{const response=await loadLocalAudio(stem.audio);if(!response.ok)throw Error('合奏声音读取失败');return ctx.decodeAudioData(await response.arrayBuffer());})();decodedSounds.set(stem.audio,pending);pending.catch(()=>decodedSounds.delete(stem.audio));}return pending;}));
     return start=>{const beat=60/track.bpm;for(const part of sections)for(const i of part.voices){const stem=track.mix[i],source=ctx.createBufferSource(),gain=ctx.createGain(),at=start+2+part.from*beat,end=start+2+part.to*beat;source.buffer=buffers[i];source.loop=true;source.playbackRate.value=buffers[i].duration/(stem.beats*beat);source.connect(gain).connect(ctx.destination);gain.gain.setValueAtTime(0,at);gain.gain.linearRampToValueAtTime(stem.gain,at+.025);gain.gain.setValueAtTime(stem.gain,end-.06);gain.gain.linearRampToValueAtTime(0,end);source.start(at);source.stop(end);source.onended=()=>{source.disconnect();gain.disconnect();};}};
   }
   // Every stem runs on one clock. Drag changes are quantized to a whole phrase.
   async function prepareLiveMix(ctx,track){
-    const buffers=await Promise.all(track.mix.map(async stem=>{const response=await fetch(stem.audio);if(!response.ok)throw Error('角色声音读取失败');return ctx.decodeAudioData(await response.arrayBuffer());}));
+    const buffers=await Promise.all(track.mix.map(async stem=>{const response=await loadLocalAudio(stem.audio);if(!response.ok)throw Error('角色声音读取失败');return ctx.decodeAudioData(await response.arrayBuffer());}));
     return start=>{
       const beat=60/track.bpm,origin=start+2,end=origin+128*beat,overrides=new Map();const master=ctx.createDynamicsCompressor?ctx.createDynamicsCompressor():null;if(master){master.threshold.value=-8;master.knee.value=12;master.ratio.value=6;master.attack.value=.003;master.release.value=.15;master.connect(ctx.destination);}
       const channels=track.mix.map((stem,i)=>{const source=ctx.createBufferSource(),gain=ctx.createGain();source.buffer=buffers[i];source.loop=true;source.playbackRate.value=buffers[i].duration/(stem.beats*beat);source.connect(gain).connect(master||ctx.destination);gain.gain.setValueAtTime(0,start);
@@ -111,7 +112,7 @@
   async function prepareStems(ctx,track,hero=null){
     const choice=typeof module!=='undefined'?require('./dance-character-choice'):window.DanceCharacterChoice;const voiceSchedule=hero?await choice.prepareVoice(ctx,track,hero,cast,hero==='computer'?null:await choice.loadReferences()):null;
     const buffers=await Promise.all(track.audioStems.map(async path=>{
-      const response=await fetch(path);if(!response.ok)throw Error('歌曲分轨读取失败');
+      const response=await loadLocalAudio(path);
       return ctx.decodeAudioData(await response.arrayBuffer());
     }));
     return start=>{
@@ -131,6 +132,6 @@
       return playback;
     };
   }
-  if(typeof module!=='undefined')module.exports={tracks,sections,prepareStems,prepareMix,prepareLiveMix,parseLyrics,captionAt,captionForTrack};
-  else window.DanceMusic={tracks,open,sections,prepareStems,prepareMix,prepareLiveMix,parseLyrics,captionAt,captionForTrack};
+  if(typeof module!=='undefined')module.exports={loadLocalAudio,tracks,sections,prepareStems,prepareMix,prepareLiveMix,parseLyrics,captionAt,captionForTrack};
+  else window.DanceMusic={loadLocalAudio,tracks,open,sections,prepareStems,prepareMix,prepareLiveMix,parseLyrics,captionAt,captionForTrack};
 })();

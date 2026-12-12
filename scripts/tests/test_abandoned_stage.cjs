@@ -1,0 +1,52 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const api=require('../../dance-abandoned-stage.js');
+const m=JSON.parse(fs.readFileSync('assets/dance-video/original-abandoned/metadata.json','utf8'));
+const eps=1e-6;
+assert.equal(api.sceneAt(0,m).phase,'grayBG');
+assert.equal(api.sceneAt(688*60/165/4-eps,m).phase,'grayBG');
+assert.equal(api.sceneAt(688*60/165/4+eps,m).phase,'cuteBG');
+assert.equal(api.sceneAt(2176*60/165/4+eps,m).phase,'grayBG2');
+assert.equal(api.sceneAt(2960*60/165/4+eps,m).phase,'Black');
+let state=api.sceneAt(70.4090909090909,m);
+assert.ok(Math.abs(state.overlays.find(x=>x.key==='flashback').alpha-.5)<1e-6,'source7-secondtitlefade');
+assert.equal(api.sceneAt(60,m).overlays.find(x=>x.key==='black').alpha,1);
+assert.equal(api.sceneAt(80,m).overlays.find(x=>x.key==='black').alpha,0);
+assert.ok(Math.abs(api.sceneAt(175.136363636364,m).overlays.find(x=>x.key==='black').alpha-.5)<1e-6,'source7-secondbrokenflashbackreveal');
+assert.equal(api.characterAt('dad',0,m),'abandoned-gray-intro');
+assert.equal(api.characterAt('dad',110,m),'abandoned-gray');
+assert.equal(api.characterAt('player',268.1,m),'abandoned-bf-sprunki-silhouette');
+assert.equal(api.actorAnimationAt('Sky_GT',173,m).animation,'Gametoons');
+assert.equal(api.actorAnimationAt('MrTree',112,m).animation,'treehappyidle');
+const conf=m.characters['abandoned-gray-worried'],base=[-200,100],rect=api.spriteRect(conf,base);
+assert.equal(rect.x,base[0]+conf.sourcePosition[0]-conf.registration.originCell[0]*conf.registration.sourceUnitsPerCellPixel*conf.sourceScale);
+assert.equal(rect.y,base[1]+conf.sourcePosition[1]-conf.registration.originCell[1]*conf.registration.sourceUnitsPerCellPixel*conf.sourceScale);
+assert.equal(api.actorFlip(false,true),true);assert.equal(api.actorFlip(true,true),false);
+const idleFigure={dataset:{pose:'-1',poseStart:'0'}};
+const note=m.track.notes.find(n=>n.side==='player');
+assert.equal(api.figureAnimation(idleFigure,conf,note.time,m,'player').name,'idle','unhitplayernoteMUSTNOTdrivepose');
+const hitFigure={dataset:{pose:'2',poseStart:String(note.time),sourceAnimation:'singUP'}};
+assert.equal(api.figureAnimation(hitFigure,conf,note.time+.05,m,'player').name,'singUP');
+assert.ok(Math.abs(api.figureAnimation(hitFigure,conf,note.time+.05,m,'player').elapsed-.05)<1e-8);
+assert.equal(api.figureAnimation(idleFigure,m.characters['abandoned-gray-worried'],63,m,'dad').name,'fakeidle','explicitoriginalscriptanimationdoesnotdependonnotehit');
+const cam=api.sceneAt(77,m).camera;assert.equal(cam.x,650);assert.equal(cam.y,400);
+assert.notEqual(api.cameraTarget(12,m,'dad').x,650,'empty source camera event releases previous forced position');
+assert.equal(api.sceneAt(60,m).zoom<.5,true);
+const singing=m.characters['abandoned-gray-intro'];
+assert.equal(api.animationFrame(singing,'singDOWN',999).frame,singing.animations.singDOWN.frames.at(-1));
+async function offline(){
+ const cached={ok:true,blob:async()=>new Blob(['cached'])};
+ assert.equal(await api.loadImageResponse('source.png',{fetch:async()=>{throw Error('offline')},caches:{match:async()=>cached}}),cached);
+ const fromHelper={ok:true};assert.equal(await api.loadImageResponse('source.png',{DanceMusic:{loadLocalAudio:async()=>fromHelper}}),fromHelper);
+ // Inert DOM/canvas doubles: opening phase must not request the entire cast.
+ const requested=[],saved={document:global.document,fetch:global.fetch,Image:global.Image,DanceVideoData:global.DanceVideoData};
+ const ctx=new Proxy({},{get:(o,k)=>o[k]||(()=>{})}),classes={add(){},remove(){},toggle(){}},figure={dataset:{pose:'-1'}};
+ global.document={createElement:()=>({className:'',hidden:false,setAttribute(){},getContext:()=>ctx,remove(){}})};
+ global.Image=class{set src(value){queueMicrotask(()=>this.onload?.());}get naturalWidth(){return 1280;}get naturalHeight(){return 720;}};
+ global.fetch=async path=>{requested.push(path);return {ok:true,blob:async()=>new Blob(['test'])};};global.DanceVideoData={originalAbandoned:m};
+ try{const host={classList:classes,dataset:{},querySelector:()=>figure},stage={append(){},classList:classes,clientWidth:1280,clientHeight:720},renderer=api.mount({host,stage});renderer.sync({...m.track,originalAbandoned:true},1);await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(!requested.includes(m.characters['abandoned-sky'].image),'opening must lazily exclude flashback atlas');
+  assert.ok(!requested.includes(m.characters['abandoned-bf-sprunki-silhouette'].image),'opening must lazily exclude ending atlas');renderer.dispose();
+ }finally{Object.assign(global,saved);}
+}
+offline().then(()=>console.log('Abandoned source scene, registration, cast, controls and offline loading passed')).catch(e=>{console.error(e);process.exitCode=1});

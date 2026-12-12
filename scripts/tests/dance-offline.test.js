@@ -1,5 +1,18 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const {cacheKey,rangeResponse}=require('../../dance-offline-worker');
+test('offline workers control exact dance and Computer entries without taking over unrelated pages',()=>{
+ const {registrationScopes}=require('../../dance-offline');
+ assert.deepEqual(registrationScopes('/games/computer.html'),['/games/computer.html','/computer.html','/games/sprunki.html']);
+ assert.deepEqual(registrationScopes('/computer.html'),['/computer.html','/games/computer.html','/games/sprunki.html']);
+ assert.deepEqual(registrationScopes('/games/sprunki.html'),['/games/sprunki.html']);
+});
+test('an installed offline pack stays ready when checking for a worker update has no network',async()=>{
+ const vm=require('node:vm'),fs=require('node:fs');class Channel{constructor(){this.port1={close(){}};this.port2={postMessage:data=>queueMicrotask(()=>this.port1.onmessage({data}))};}}
+ const registration={active:{postMessage(message,ports){ports[0].postMessage({type:'complete',songs:15});}},async update(){throw Error('offline');}};
+ const element=()=>({children:[],setAttribute(){},append(...items){this.children.push(...items);},querySelector(){return null;},remove(){}}),parent=element();
+ const sandbox={module:{exports:{}},document:{createElement:element},location:{pathname:'/games/sprunki.html',hostname:'example.test'},navigator:{serviceWorker:{register:async()=>registration}},MessageChannel:Channel};
+ vm.runInNewContext(fs.readFileSync('dance-offline.js','utf8'),sandbox);sandbox.module.exports.mount(parent);await new Promise(setImmediate);assert.equal(parent.children[0].children[0].textContent,'已保存，可离线玩 15 首歌曲');
+});
 
 test('offline controls wait for the installing worker instead of reporting an old pack as ready',async()=>{
  const vm=require('node:vm'),fs=require('node:fs');class MockChannel{constructor(){this.port1={onmessage:null,close(){}};this.port2={postMessage:data=>queueMicrotask(()=>this.port1.onmessage?.({data}))};}}let installed,oldCalls=0,done;const completed=new Promise(resolve=>done=resolve);

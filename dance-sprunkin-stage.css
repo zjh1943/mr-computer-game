@@ -1,0 +1,9 @@
+.dance-sprunkin-source-surface{position:relative;isolation:isolate;overflow:hidden}
+.dance-sprunkin-source-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.dance-sprunkin-source-canvas[hidden]{display:none}
+.dance-sprunkin-original-stage .dance-player,
+.dance-sprunkin-original-stage .dance-rival{visibility:hidden!important}
+.dance-sprunkin-original-stage .dance-lanes,
+.dance-sprunkin-original-stage .dance-note-field,
+.dance-sprunkin-original-stage .dance-player-targets,
+.dance-sprunkin-original-stage .dance-opponent-targets{z-index:3;visibility:visible!important}

@@ -1,0 +1,12 @@
+.dance-abandoned-source-surface{position:relative;isolation:isolate;overflow:hidden}
+.dance-abandoned-source-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.dance-abandoned-source-canvas[hidden]{display:none}
+.dance-abandoned-original-stage .dance-player,
+.dance-abandoned-original-stage .dance-rival{visibility:hidden!important}
+.dance-abandoned-original-stage .dance-lanes,
+.dance-abandoned-original-stage .dance-note-field,
+.dance-abandoned-original-stage .dance-player-targets{z-index:3;visibility:visible!important}
+/* Original hidenotes.lua keeps opponent receptor/note alpha at zero. */
+.dance-abandoned-original-stage .dance-opponent-targets,
+.dance-abandoned-original-stage .dance-opponent-lanes,
+.dance-abandoned-original-stage .dance-opponent-bank{visibility:hidden!important}

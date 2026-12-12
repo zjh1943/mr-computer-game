@@ -1,0 +1,6 @@
+.dance-temu-source-surface{position:relative;isolation:isolate;overflow:hidden}
+.dance-temu-source-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.dance-temu-source-canvas[hidden]{display:none}
+.dance-temu-original-stage .dance-player,.dance-temu-original-stage .dance-rival,.dance-temu-original-stage .dance-background-chorus,.dance-temu-original-stage .dance-sun,.dance-temu-original-stage .dance-cloud{visibility:hidden!important}
+.dance-temu-original-stage .dance-lanes,.dance-temu-original-stage .dance-note-field,.dance-temu-original-stage .dance-player-targets,.dance-temu-original-stage .dance-opponent-targets{z-index:3;visibility:visible!important}
+.dance-temu-original-stage .dance-lanes{rotate:var(--temu-hud-angle,0deg)}

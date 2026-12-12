@@ -1,6 +1,6 @@
 /* Each standalone HTML declares just one game; engines load after entering that page. */
 (async()=>{
-const revision='20261211-games7';
+const revision='20261212-source3';
 const host=document.querySelector('#standalone-game'),id=document.body.dataset.game;
 const load=src=>new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='/'+src+'?v='+revision;s.onload=resolve;s.onerror=()=>{s.remove();reject(Error('文件加载失败：'+src));};document.head.append(s);});
 window.ComputerExperience={fullscreen:()=>host.requestFullscreen?.(),isDamaged:()=>false};
@@ -12,7 +12,7 @@ window.VoxelWorld.mount(host);
 
 }else{
 await load('game-runtime.js');await load('arcade-games.js');
-if(id==='dance'){const menuStyle=document.createElement('link');menuStyle.rel='stylesheet';menuStyle.href='/dance-menu.css?v='+revision;document.head.append(menuStyle);await new Promise((resolve,reject)=>{const style=document.createElement('link');style.rel='stylesheet';style.href='/dance-mobile.css?v='+revision;style.onload=resolve;style.onerror=()=>reject(Error('手机样式加载失败'));document.head.append(style);});for(const file of ['dance-cast.js','source-performance-data.js','dance-reference-data.js','dance-horror-data.js','dance-video-data.js','dance-reference.js','dance-music.js','dance-mobile.js','dance-character-choice.js','dance-offline.js','dance-menu.js'])await load(file);}
+if(id==='dance'){for(const file of ['dance-or-die-stage.css','dance-abandoned-stage.css','dance-temu-stage.css']){const style=document.createElement('link');style.rel='stylesheet';style.href='/'+file+'?v='+revision;document.head.append(style);}const sourceStyle=document.createElement('link');sourceStyle.rel='stylesheet';sourceStyle.href='/dance-sprunkin-stage.css?v='+revision;document.head.append(sourceStyle);const menuStyle=document.createElement('link');menuStyle.rel='stylesheet';menuStyle.href='/dance-menu.css?v='+revision;document.head.append(menuStyle);await new Promise((resolve,reject)=>{const style=document.createElement('link');style.rel='stylesheet';style.href='/dance-mobile.css?v='+revision;style.onload=resolve;style.onerror=()=>reject(Error('手机样式加载失败'));document.head.append(style);});for(const file of ['dance-cast.js','source-performance-data.js','dance-reference-data.js','dance-horror-data.js','dance-video-data.js','dance-reference.js','dance-music.js','dance-sprunkin-stage.js','dance-or-die-stage.js','dance-abandoned-stage.js','dance-temu-stage.js','dance-mobile.js','dance-character-choice.js','dance-offline.js','dance-menu.js'])await load(file);}
 await load('computer-apps.js');window.ComputerApps.mount(id,host);
 }
 document.querySelector('#entry-loading').remove();

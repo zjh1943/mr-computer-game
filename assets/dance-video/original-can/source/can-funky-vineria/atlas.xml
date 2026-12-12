@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Green.png">
+<SubTexture name="Green Idle0000" x="0" y="0" width="1090" height="1919" frameX="-438" frameY="-63" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Idle0001" x="1090" y="0" width="1087" height="1923" frameX="-449" frameY="-59" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Idle0002" x="2177" y="0" width="1089" height="1919" frameX="-455" frameY="-63" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Idle0003" x="3266" y="0" width="1089" height="1891" frameX="-467" frameY="-92" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Idle0004" x="4355" y="0" width="1085" height="1902" frameX="-465" frameY="-80" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Idle0005" x="0" y="1923" width="1090" height="1913" frameX="-459" frameY="-68" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Down0000" x="1090" y="1923" width="1063" height="1802" frameX="-508" frameY="-183" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Down0001" x="2153" y="1923" width="1069" height="1817" frameX="-494" frameY="-166" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Down0002" x="3222" y="1923" width="1068" height="1837" frameX="-497" frameY="-145" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Left0000" x="4290" y="1923" width="1048" height="1892" frameX="-414" frameY="-90" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Left0001" x="0" y="3836" width="1052" height="1898" frameX="-419" frameY="-84" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Left0002" x="1052" y="3836" width="1056" height="1904" frameX="-426" frameY="-78" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Right0000" x="2108" y="3836" width="1118" height="1890" frameX="-544" frameY="-93" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Right0001" x="3226" y="3836" width="1092" height="1890" frameX="-545" frameY="-92" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Right0002" x="4318" y="3836" width="1080" height="1892" frameX="-533" frameY="-89" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Up0000" x="0" y="5740" width="1087" height="1971" frameX="-474" frameY="-10" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Up0001" x="1087" y="5740" width="1081" height="1970" frameX="-477" frameY="-11" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Green Up0002" x="2168" y="5740" width="1084" height="1956" frameX="-470" frameY="-25" frameWidth="2000" frameHeight="2000" />
+</TextureAtlas>

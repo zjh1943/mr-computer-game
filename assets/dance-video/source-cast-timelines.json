@@ -1,0 +1,713 @@
+{
+  "version": 1,
+  "policy": "Original creator game pixels only; no generated replacement assets. unavailable and partial-original-match entries require additional source asset discovery before exact rendering.",
+  "sourcePages": [
+    "https://gamebanana.com/mods/556060",
+    "https://gamebanana.com/mods/556586",
+    "https://gamebanana.com/mods/585004",
+    "https://gamaverse.com/c/f/g/fnf-funki-incredibox-sprunki-1752071456/",
+    "https://gamebanana.com/mods/434694"
+  ],
+  "verificationEvidence": [
+    "tmp/timeline-review/original-funki-funky-poses.jpg",
+    "tmp/timeline-review/reference-can-candidates.jpg",
+    "tmp/timeline-review/horror-can-candidates.jpg"
+  ],
+  "tracks": {
+    "Xp0wclT7zaA": {
+      "sourceStart": 0,
+      "sourceFile": "/assets/sprunki-videos/Xp0wclT7zaA.mp4",
+      "events": [
+        {
+          "sourceTime": 0,
+          "trackTime": 0,
+          "side": "dad",
+          "character": "oren",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "oren",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 0,
+          "trackTime": 0,
+          "side": "player",
+          "character": "wenda",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funki-wenda",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 11.1333,
+          "trackTime": 11.1333,
+          "side": "dad",
+          "character": "lime",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "lime-playable",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 13.6,
+          "trackTime": 13.6,
+          "side": "player",
+          "character": "simon",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "simon",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 20.9333,
+          "trackTime": 20.9333,
+          "side": "dad",
+          "character": "durple",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "durple",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 22.1333,
+          "trackTime": 22.1333,
+          "side": "player",
+          "character": "brud",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "brud",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 29.9333,
+          "trackTime": 29.9333,
+          "side": "dad",
+          "character": "computer",
+          "variant": "normal",
+          "status": "partial-original-match",
+          "assetId": "funky-funtimecomputer",
+          "reason": "Original Funky computer has correct screen/table body, but config exposes syllable animations, no four-direction singing. Existing Yet Another computer includes a tower absent from source."
+        },
+        {
+          "sourceTime": 34,
+          "trackTime": 34,
+          "side": "player",
+          "character": "funbot",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "funbot",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 39.7333,
+          "trackTime": 39.7333,
+          "side": "dad",
+          "character": "gray",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "gray",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 43.8667,
+          "trackTime": 43.8667,
+          "side": "player",
+          "character": "tunner",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "tunner",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 49.8667,
+          "trackTime": 49.8667,
+          "side": "dad",
+          "character": "jevin",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funky-jevin",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 52.3333,
+          "trackTime": 52.3333,
+          "side": "player",
+          "character": "vineria",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funky-vineria",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 57.2667,
+          "trackTime": 57.2667,
+          "side": "dad",
+          "character": "wenda",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funki-wenda",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 57.8667,
+          "trackTime": 57.8667,
+          "side": "player",
+          "character": "oren",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "oren",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 63.4,
+          "trackTime": 63.4,
+          "side": "dad",
+          "character": "brud",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "brud",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 67.2667,
+          "trackTime": 67.2667,
+          "side": "player",
+          "character": "lime",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "lime-playable",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 72.9333,
+          "trackTime": 72.9333,
+          "side": "dad",
+          "character": "simon",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "simon",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 77.0667,
+          "trackTime": 77.0667,
+          "side": "player",
+          "character": "computer",
+          "variant": "normal",
+          "status": "partial-original-match",
+          "assetId": "funky-funtimecomputer",
+          "reason": "Original Funky computer has correct screen/table body, but config exposes syllable animations, no four-direction singing. Existing Yet Another computer includes a tower absent from source."
+        },
+        {
+          "sourceTime": 82.1333,
+          "trackTime": 82.1333,
+          "side": "dad",
+          "character": "funbot",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "funbot",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 84.6,
+          "trackTime": 84.6,
+          "side": "player",
+          "character": "gray",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "gray",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 86.9333,
+          "trackTime": 86.9333,
+          "side": "dad",
+          "character": "tunner",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "tunner",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 89.4,
+          "trackTime": 89.4,
+          "side": "player",
+          "character": "jevin",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funky-jevin",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        }
+      ],
+      "evidenceSheet": "tmp/timeline-review/Xp0wclT7zaA-4s.jpg",
+      "timingMethod": "Role-switch timestamps from frame measurement in measured-cuts.json; character order manually checked against source contact sheet."
+    },
+    "CWK0QuJANsk": {
+      "sourceStart": 0,
+      "sourceFile": "/assets/sprunki-videos/CWK0QuJANsk.mp4",
+      "events": [
+        {
+          "sourceTime": 0,
+          "trackTime": 0,
+          "side": "dad",
+          "character": "wenda",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funki-wenda",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 0,
+          "trackTime": 0,
+          "side": "player",
+          "character": "gray",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 11.0667,
+          "trackTime": 11.0667,
+          "side": "dad",
+          "character": "simon",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "simon",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 13.6,
+          "trackTime": 13.6,
+          "side": "player",
+          "character": "simon",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 20.9333,
+          "trackTime": 20.9333,
+          "side": "dad",
+          "character": "oren",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "oren",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 22.2667,
+          "trackTime": 22.2667,
+          "side": "player",
+          "character": "oren",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 29.9333,
+          "trackTime": 29.9333,
+          "side": "dad",
+          "character": "brud",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "brud",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 34,
+          "trackTime": 34,
+          "side": "player",
+          "character": "brud",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 39.7333,
+          "trackTime": 39.7333,
+          "side": "dad",
+          "character": "tunner",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "tunner",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 44,
+          "trackTime": 44,
+          "side": "player",
+          "character": "tunner",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 49.8,
+          "trackTime": 49.8,
+          "side": "dad",
+          "character": "durple",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "durple",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 52.2667,
+          "trackTime": 52.2667,
+          "side": "player",
+          "character": "durple",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 57.2,
+          "trackTime": 57.2,
+          "side": "dad",
+          "character": "gray",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "gray",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 57.8,
+          "trackTime": 57.8,
+          "side": "player",
+          "character": "gray",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 63.3333,
+          "trackTime": 63.3333,
+          "side": "dad",
+          "character": "jevin",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funky-jevin",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 67.2,
+          "trackTime": 67.2,
+          "side": "player",
+          "character": "jevin",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 72.9333,
+          "trackTime": 72.9333,
+          "side": "dad",
+          "character": "sky",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "sky",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 77.0667,
+          "trackTime": 77.0667,
+          "side": "player",
+          "character": "sky",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 82.1333,
+          "trackTime": 82.1333,
+          "side": "dad",
+          "character": "vineria",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funky-vineria",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        },
+        {
+          "sourceTime": 84.6,
+          "trackTime": 84.6,
+          "side": "player",
+          "character": "vineria",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        },
+        {
+          "sourceTime": 86.9333,
+          "trackTime": 86.9333,
+          "side": "dad",
+          "character": "simon",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "simon",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 89.3333,
+          "trackTime": 89.3333,
+          "side": "player",
+          "character": "simon",
+          "variant": "horror",
+          "status": "unavailable",
+          "reason": "Existing dance-horror-data ed sprites visually differ from source Can Can horror forms."
+        }
+      ],
+      "evidenceSheet": "tmp/timeline-review/CWK0QuJANsk-4s.jpg",
+      "timingMethod": "Role-switch timestamps from frame measurement in measured-cuts.json; character order manually checked against source contact sheet."
+    },
+    "viyK3zCJzkM": {
+      "sourceStart": 0,
+      "sourceFile": "/assets/sprunki-videos/viyK3zCJzkM.mp4",
+      "events": [
+        {
+          "sourceTime": 0,
+          "trackTime": 0,
+          "side": "dad",
+          "character": "oren",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 0,
+          "trackTime": 0,
+          "side": "player",
+          "character": "oren",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "oren",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 11.1333,
+          "trackTime": 11.1333,
+          "side": "dad",
+          "character": "raddy",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 13.5333,
+          "trackTime": 13.5333,
+          "side": "player",
+          "character": "raddy",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "raddy",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 20.9333,
+          "trackTime": 20.9333,
+          "side": "dad",
+          "character": "funbot",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 22.2,
+          "trackTime": 22.2,
+          "side": "player",
+          "character": "funbot",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "funbot",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 29.9333,
+          "trackTime": 29.9333,
+          "side": "dad",
+          "character": "gray",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 34,
+          "trackTime": 34,
+          "side": "player",
+          "character": "gray",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "gray",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 39.7333,
+          "trackTime": 39.7333,
+          "side": "dad",
+          "character": "simon",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 43.8667,
+          "trackTime": 43.8667,
+          "side": "player",
+          "character": "simon",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "simon",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 49.8667,
+          "trackTime": 49.8667,
+          "side": "dad",
+          "character": "brud",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 52.3333,
+          "trackTime": 52.3333,
+          "side": "player",
+          "character": "brud",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "brud",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 57.2667,
+          "trackTime": 57.2667,
+          "side": "dad",
+          "character": "clukr",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 57.8667,
+          "trackTime": 57.8667,
+          "side": "player",
+          "character": "clukr",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "clukr",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 63.4667,
+          "trackTime": 63.4667,
+          "side": "dad",
+          "character": "sky",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 67.2667,
+          "trackTime": 67.2667,
+          "side": "player",
+          "character": "sky",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "sky",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 72.9333,
+          "trackTime": 72.9333,
+          "side": "dad",
+          "character": "durple",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 77.1333,
+          "trackTime": 77.1333,
+          "side": "player",
+          "character": "durple",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "durple",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 82.2,
+          "trackTime": 82.2,
+          "side": "dad",
+          "character": "tunner",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 84.6667,
+          "trackTime": 84.6667,
+          "side": "player",
+          "character": "tunner",
+          "variant": "normal",
+          "status": "original-visual-match",
+          "assetId": "tunner",
+          "source": "https://gamebanana.com/mods/585004",
+          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+        },
+        {
+          "sourceTime": 87,
+          "trackTime": 87,
+          "side": "dad",
+          "character": "wenda",
+          "variant": "tv",
+          "status": "unavailable",
+          "reason": "No verified creator TV-variant atlas located. Normal character art cannot substitute for television-body variant."
+        },
+        {
+          "sourceTime": 89.4,
+          "trackTime": 89.4,
+          "side": "player",
+          "character": "wenda",
+          "variant": "normal",
+          "status": "verified-original-atlas",
+          "assetId": "funki-wenda",
+          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+        }
+      ],
+      "evidenceSheet": "tmp/timeline-review/viyK3zCJzkM-4s.jpg",
+      "timingMethod": "Role-switch timestamps from frame measurement in measured-cuts.json; character order manually checked against source contact sheet."
+    }
+  }
+}

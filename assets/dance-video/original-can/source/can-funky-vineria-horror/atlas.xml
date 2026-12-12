@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Vineria.png">
+<SubTexture name="Vineria Idle0000" x="0" y="0" width="1243" height="1772" frameX="-538" frameY="-211" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Idle0001" x="1243" y="0" width="1209" height="1780" frameX="-502" frameY="-203" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Idle0002" x="2452" y="0" width="1185" height="1781" frameX="-490" frameY="-202" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Right0000" x="3637" y="0" width="1354" height="1724" frameX="-633" frameY="-261" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Right0001" x="0" y="1781" width="1355" height="1734" frameX="-615" frameY="-250" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Right0002" x="1355" y="1781" width="1347" height="1728" frameX="-583" frameY="-255" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Up0000" x="2702" y="1781" width="1185" height="1951" frameX="-406" frameY="-32" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Up0001" x="3887" y="1781" width="1189" height="1947" frameX="-407" frameY="-37" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Up0002" x="0" y="3732" width="1188" height="1930" frameX="-408" frameY="-54" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Left0000" x="1188" y="3732" width="1156" height="1973" frameX="-69" frameY="-15" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Left0001" x="2344" y="3732" width="1117" height="1957" frameX="-108" frameY="-30" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Left0002" x="3461" y="3732" width="1093" height="1955" frameX="-132" frameY="-32" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Down0000" x="0" y="5705" width="1501" height="1466" frameX="-481" frameY="-525" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Down0001" x="1501" y="5705" width="1496" height="1496" frameX="-481" frameY="-491" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Vineria Down0002" x="2997" y="5705" width="1490" height="1524" frameX="-480" frameY="-460" frameWidth="2000" frameHeight="2000" />
+</TextureAtlas>

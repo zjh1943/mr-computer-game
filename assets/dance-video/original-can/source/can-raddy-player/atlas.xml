@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="raddy.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="raddy0000" x="0" y="490" width="304" height="490"/>
+	<SubTexture name="raddy0001" x="304" y="490" width="304" height="490"/>
+	<SubTexture name="raddy0002" x="608" y="490" width="304" height="490"/>
+	<SubTexture name="raddy0003" x="0" y="0" width="304" height="490"/>
+	<SubTexture name="raddy0004" x="0" y="0" width="304" height="490"/>
+	<SubTexture name="anim10000" x="304" y="0" width="304" height="490"/>
+	<SubTexture name="anim10001" x="608" y="0" width="304" height="490"/>
+	<SubTexture name="anim10002" x="912" y="0" width="304" height="490"/>
+	<SubTexture name="anim20000" x="912" y="490" width="304" height="490"/>
+	<SubTexture name="anim20001" x="0" y="980" width="304" height="490"/>
+	<SubTexture name="anim20002" x="304" y="980" width="304" height="490"/>
+	<SubTexture name="out0000" x="608" y="980" width="304" height="490"/>
+	<SubTexture name="out0001" x="912" y="980" width="304" height="490"/>
+	<SubTexture name="out0002" x="0" y="1470" width="304" height="490"/>
+	<SubTexture name="out0003" x="0" y="1470" width="304" height="490"/>
+	<SubTexture name="out0004" x="0" y="1470" width="304" height="490"/>
+	<SubTexture name="out0005" x="0" y="1470" width="304" height="490"/>
+	<SubTexture name="in0000" x="0" y="1470" width="304" height="490"/>
+	<SubTexture name="in0001" x="304" y="1470" width="304" height="490"/>
+	<SubTexture name="in0002" x="608" y="1470" width="304" height="490"/>
+	<SubTexture name="in0003" x="0" y="0" width="304" height="490"/>
+	<SubTexture name="miss10000" x="304" y="0" width="304" height="490"/>
+	<SubTexture name="miss10001" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10002" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10003" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10004" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10005" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10006" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10007" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10008" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10009" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10010" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss10011" x="912" y="1470" width="304" height="490"/>
+	<SubTexture name="miss20000" x="912" y="490" width="304" height="490"/>
+	<SubTexture name="miss20001" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20002" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20003" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20004" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20005" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20006" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20007" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20008" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20009" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20010" x="0" y="1960" width="304" height="490"/>
+	<SubTexture name="miss20011" x="0" y="1960" width="304" height="490"/>
+</TextureAtlas>

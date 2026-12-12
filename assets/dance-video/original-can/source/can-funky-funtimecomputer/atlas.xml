@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="TV.png">
+<SubTexture name="TV Hello0000" x="0" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Like0000" x="210" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Fun0000" x="420" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Music0000" x="630" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Smile0000" x="840" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Cum0000" x="0" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Futime0000" x="210" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Res0000" x="420" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Res0001" x="630" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Res0002" x="840" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Hey0000" x="1050" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Hey0001" x="1050" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Hey0002" x="1260" y="0" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+<SubTexture name="TV Idle0000" x="1260" y="499" width="210" height="499" frameX="0" frameY="0" frameWidth="210" frameHeight="499" />
+</TextureAtlas>

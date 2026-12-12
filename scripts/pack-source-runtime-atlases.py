@@ -22,4 +22,4 @@ def pack(folder):
   art.update(originalPackedImage=original,sourceAnimations=animations,animations=mapped,image=runtime,sourceFrameCount=max(mapping)+1,uniqueFrameCount=len(set(mapping.values())),runtimeFrameMap=mapping)
  path.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')),encoding='utf8');print(folder,'decoded atlas bytes',round(before/1048576,1),'->',round(after/1048576,1),'MiB',flush=True)
 if __name__=='__main__':
- for folder in ['original-sprunkin','original-dance-or-die','original-abandoned','original-temu']:pack(folder)
+ for folder in ['original-sprunkin','original-dance-or-die','original-abandoned','original-temu','original-can']:pack(folder)

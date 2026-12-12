@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="oren.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="oren0000" x="0" y="509" width="306" height="509"/>
+	<SubTexture name="oren0001" x="306" y="509" width="306" height="509"/>
+	<SubTexture name="oren0002" x="612" y="509" width="306" height="509"/>
+	<SubTexture name="oren0003" x="0" y="0" width="306" height="509"/>
+	<SubTexture name="oren0004" x="0" y="0" width="306" height="509"/>
+	<SubTexture name="anim0000" x="306" y="0" width="306" height="509"/>
+	<SubTexture name="anim0001" x="609" y="0" width="306" height="509"/>
+	<SubTexture name="anim0002" x="912" y="0" width="306" height="509"/>
+	<SubTexture name="anim0003" x="1218" y="0" width="306" height="509"/>
+	<SubTexture name="out0000" x="912" y="509" width="306" height="509"/>
+	<SubTexture name="out0001" x="1218" y="509" width="306" height="509"/>
+	<SubTexture name="out0002" x="0" y="1018" width="306" height="509"/>
+	<SubTexture name="out0003" x="0" y="1018" width="306" height="509"/>
+	<SubTexture name="out0004" x="0" y="1018" width="306" height="509"/>
+	<SubTexture name="out0005" x="0" y="1018" width="306" height="509"/>
+	<SubTexture name="in0000" x="0" y="1018" width="306" height="509"/>
+	<SubTexture name="in0001" x="306" y="1018" width="306" height="509"/>
+	<SubTexture name="in0002" x="612" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0000" x="306" y="0" width="306" height="509"/>
+	<SubTexture name="miss0001" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0002" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0003" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0004" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0005" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0006" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0007" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0008" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0009" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0010" x="912" y="1018" width="306" height="509"/>
+	<SubTexture name="miss0011" x="912" y="1018" width="306" height="509"/>
+</TextureAtlas>

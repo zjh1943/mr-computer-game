@@ -1,5 +1,5 @@
 /* Complete, dedicated offline storage for the Sprunki dance entry. */
-const PACK_CACHE='sprunki-dance-offline-20261212-source3',READY_PATH='/__dance_offline_ready';
+const PACK_CACHE='sprunki-dance-offline-20261212-can1',READY_PATH='/__dance_offline_ready';
 function cacheKey(value){return new URL(value,'https://offline.invalid').pathname;}
 async function rangeResponse(response,header){const match=/^bytes=(\d*)-(\d*)$/.exec(header||'');if(!match)return response;const bytes=await response.arrayBuffer(),size=bytes.byteLength;let start=match[1]?Number(match[1]):Math.max(0,size-Number(match[2])),end=match[1]?(match[2]?Number(match[2]):size-1):size-1;if(start>=size||start>end)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+size}});end=Math.min(end,size-1);const headers=new Headers(response.headers);headers.delete('Content-Encoding');headers.set('Content-Range',`bytes ${start}-${end}/${size}`);headers.set('Content-Length',String(end-start+1));headers.set('Accept-Ranges','bytes');return new Response(bytes.slice(start,end+1),{status:206,headers});}
 if(typeof module!=='undefined')module.exports={cacheKey,rangeResponse};

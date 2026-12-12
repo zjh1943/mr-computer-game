@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="durple.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="durple idle0000" x="0" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0001" x="378" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0002" x="756" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0003" x="1134" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0004" x="1134" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0005" x="1134" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0006" x="1134" y="0" width="378" height="662"/>
+	<SubTexture name="durple idle0007" x="1134" y="0" width="378" height="662"/>
+	<SubTexture name="durple down0000" x="1512" y="0" width="378" height="662"/>
+	<SubTexture name="durple down0001" x="1888" y="0" width="378" height="662"/>
+	<SubTexture name="durple left0000" x="0" y="662" width="378" height="662"/>
+	<SubTexture name="durple left0001" x="378" y="662" width="378" height="662"/>
+	<SubTexture name="durple right0000" x="756" y="662" width="378" height="662"/>
+	<SubTexture name="durple right0001" x="1134" y="662" width="378" height="662"/>
+	<SubTexture name="durple up0000" x="1512" y="662" width="378" height="662"/>
+	<SubTexture name="durple up0001" x="1888" y="662" width="378" height="662"/>
+	<SubTexture name="out0000" x="0" y="1324" width="378" height="662"/>
+	<SubTexture name="out0001" x="378" y="1324" width="378" height="662"/>
+	<SubTexture name="out0002" x="756" y="1324" width="378" height="662"/>
+	<SubTexture name="out0003" x="756" y="1324" width="378" height="662"/>
+	<SubTexture name="in0000" x="756" y="1324" width="378" height="662"/>
+	<SubTexture name="in0001" x="1134" y="1324" width="378" height="662"/>
+	<SubTexture name="in0002" x="1512" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0000" x="1512" y="0" width="378" height="662"/>
+	<SubTexture name="downmiss0001" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0002" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0003" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0004" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0005" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0006" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0007" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0008" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0009" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0010" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="downmiss0011" x="1888" y="1324" width="378" height="662"/>
+	<SubTexture name="leftmiss0000" x="0" y="662" width="378" height="662"/>
+	<SubTexture name="leftmiss0001" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0002" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0003" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0004" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0005" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0006" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0007" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0008" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0009" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0010" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="leftmiss0011" x="0" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0000" x="756" y="662" width="378" height="662"/>
+	<SubTexture name="rightmiss0001" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0002" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0003" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0004" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0005" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0006" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0007" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0008" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0009" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0010" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="rightmiss0011" x="378" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0000" x="1512" y="662" width="378" height="662"/>
+	<SubTexture name="upmiss0001" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0002" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0003" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0004" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0005" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0006" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0007" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0008" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0009" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0010" x="756" y="1996" width="378" height="662"/>
+	<SubTexture name="upmiss0011" x="756" y="1996" width="378" height="662"/>
+</TextureAtlas>

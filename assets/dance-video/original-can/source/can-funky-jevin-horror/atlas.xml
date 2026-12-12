@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Jevin.png">
+<SubTexture name="Jevin Idle0000" x="0" y="0" width="918" height="1717" frameX="-554" frameY="-264" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Idle0001" x="918" y="0" width="917" height="1724" frameX="-568" frameY="-257" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Idle0002" x="1835" y="0" width="916" height="1730" frameX="-575" frameY="-251" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Down0000" x="2751" y="0" width="932" height="1527" frameX="-480" frameY="-459" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Down0001" x="3683" y="0" width="932" height="1549" frameX="-482" frameY="-436" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Down0002" x="0" y="1730" width="930" height="1579" frameX="-485" frameY="-406" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Left0000" x="930" y="1730" width="931" height="1732" frameX="-447" frameY="-250" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Left0001" x="1861" y="1730" width="922" height="1740" frameX="-486" frameY="-241" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Left0002" x="2783" y="1730" width="917" height="1744" frameX="-504" frameY="-237" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Up0000" x="3700" y="1730" width="916" height="1917" frameX="-508" frameY="-65" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Up0001" x="0" y="3647" width="917" height="1896" frameX="-507" frameY="-86" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Up0002" x="917" y="3647" width="917" height="1883" frameX="-503" frameY="-99" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Right0000" x="1834" y="3647" width="1036" height="1827" frameX="-699" frameY="-156" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Right0001" x="2870" y="3647" width="998" height="1834" frameX="-699" frameY="-149" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Right0002" x="3868" y="3647" width="978" height="1839" frameX="-699" frameY="-143" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Miss0000" x="0" y="5543" width="916" height="1730" frameX="-575" frameY="-251" frameWidth="2000" frameHeight="2000" />
+<SubTexture name="Jevin Jevin0000" x="916" y="5543" width="1083" height="1917" frameX="-415" frameY="-81" frameWidth="2000" frameHeight="2000" />
+</TextureAtlas>

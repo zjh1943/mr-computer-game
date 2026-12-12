@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="OWAKCX.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="lime idle0000" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0001" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0002" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0003" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0004" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0005" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0006" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0007" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0008" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0009" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0010" x="897" y="569" width="299" height="569"/>
+	<SubTexture name="lime idle0011" x="1196" y="569" width="299" height="569"/>
+	<SubTexture name="lime idle0012" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0013" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0014" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0015" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0016" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="lime idle0017" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="crash0000" x="299" y="0" width="299" height="569"/>
+	<SubTexture name="crash0001" x="598" y="0" width="299" height="569"/>
+	<SubTexture name="crash0002" x="897" y="0" width="299" height="569"/>
+	<SubTexture name="crash0003" x="897" y="0" width="299" height="569"/>
+	<SubTexture name="crash0004" x="897" y="0" width="299" height="569"/>
+	<SubTexture name="crash0005" x="897" y="0" width="299" height="569"/>
+	<SubTexture name="crash0006" x="1196" y="0" width="299" height="569"/>
+	<SubTexture name="crash0007" x="1495" y="0" width="299" height="569"/>
+	<SubTexture name="rise0000" x="0" y="569" width="299" height="569"/>
+	<SubTexture name="rise0001" x="299" y="569" width="299" height="569"/>
+	<SubTexture name="rise0002" x="598" y="569" width="299" height="569"/>
+	<SubTexture name="rise0003" x="598" y="569" width="299" height="569"/>
+	<SubTexture name="rise0004" x="598" y="569" width="299" height="569"/>
+	<SubTexture name="rise0005" x="598" y="569" width="299" height="569"/>
+	<SubTexture name="rise0006" x="598" y="569" width="299" height="569"/>
+	<SubTexture name="rise0007" x="598" y="569" width="299" height="569"/>
+	<SubTexture name="out0000" x="1495" y="569" width="299" height="569"/>
+	<SubTexture name="out0001" x="0" y="1138" width="299" height="569"/>
+	<SubTexture name="out0002" x="299" y="1138" width="299" height="569"/>
+	<SubTexture name="out0003" x="299" y="1138" width="299" height="569"/>
+	<SubTexture name="in0000" x="299" y="1138" width="299" height="569"/>
+	<SubTexture name="in0001" x="598" y="1138" width="299" height="569"/>
+	<SubTexture name="in0002" x="897" y="1138" width="299" height="569"/>
+	<SubTexture name="in0003" x="0" y="0" width="299" height="569"/>
+	<SubTexture name="miss0000" x="1196" y="1138" width="299" height="569"/>
+	<SubTexture name="miss0001" x="1495" y="1138" width="299" height="569"/>
+</TextureAtlas>

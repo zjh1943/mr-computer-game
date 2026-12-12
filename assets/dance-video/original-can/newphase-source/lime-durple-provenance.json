@@ -1,0 +1,307 @@
+{
+  "source": "assets/sprunki-videos/Xp0wclT7zaA.mp4",
+  "sourceTimes": {
+    "lime": [
+      14.8,
+      13.18,
+      19.13,
+      11.8,
+      70.7
+    ],
+    "durple": [
+      26.8,
+      21.897,
+      21.65,
+      21.48,
+      23.55
+    ]
+  },
+  "limitation": "Torso pixels under HUD use source-observed silhouette tracing. Reconstructed Durple RIGHT head registered from clean LEFT source; this is source-derived geometry, not direct unobscured RIGHT pixels.",
+  "poses": [
+    {
+      "character": "lime",
+      "pose": "idle",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          96,
+          310
+        ],
+        [
+          147,
+          310
+        ],
+        [
+          168,
+          461
+        ],
+        [
+          88,
+          461
+        ]
+      ],
+      "headROI": [
+        20,
+        60,
+        240,
+        320
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "lime",
+      "pose": "left",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          157,
+          325
+        ],
+        [
+          206,
+          326
+        ],
+        [
+          287,
+          459
+        ],
+        [
+          207,
+          459
+        ]
+      ],
+      "headROI": [
+        100,
+        70,
+        300,
+        336
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "lime",
+      "pose": "down",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          173,
+          342
+        ],
+        [
+          222,
+          348
+        ],
+        [
+          233,
+          461
+        ],
+        [
+          161,
+          461
+        ]
+      ],
+      "headROI": [
+        130,
+        85,
+        327,
+        357
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "lime",
+      "pose": "up",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          185,
+          296
+        ],
+        [
+          236,
+          294
+        ],
+        [
+          257,
+          459
+        ],
+        [
+          177,
+          459
+        ]
+      ],
+      "headROI": [
+        100,
+        45,
+        322,
+        305
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "lime",
+      "pose": "right",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          554,
+          331
+        ],
+        [
+          613,
+          324
+        ],
+        [
+          576,
+          459
+        ],
+        [
+          490,
+          459
+        ]
+      ],
+      "headROI": [
+        470,
+        110,
+        660,
+        341
+      ],
+      "horizontalFlip": true,
+      "repair": null
+    },
+    {
+      "character": "durple",
+      "pose": "idle",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          109,
+          300
+        ],
+        [
+          160,
+          300
+        ],
+        [
+          177,
+          459
+        ],
+        [
+          93,
+          459
+        ]
+      ],
+      "headROI": [
+        65,
+        100,
+        235,
+        313
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "durple",
+      "pose": "left",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          159,
+          301
+        ],
+        [
+          208,
+          298
+        ],
+        [
+          256,
+          459
+        ],
+        [
+          173,
+          459
+        ]
+      ],
+      "headROI": [
+        70,
+        90,
+        280,
+        314
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "durple",
+      "pose": "down",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          202,
+          338
+        ],
+        [
+          250,
+          337
+        ],
+        [
+          260,
+          459
+        ],
+        [
+          188,
+          459
+        ]
+      ],
+      "headROI": [
+        145,
+        110,
+        330,
+        351
+      ],
+      "horizontalFlip": false,
+      "repair": null
+    },
+    {
+      "character": "durple",
+      "pose": "up",
+      "method": "Source RGB head with hue-seeded silhouette; source-traced torso polygon under HUD",
+      "torsoTrace": [
+        [
+          196,
+          301
+        ],
+        [
+          246,
+          301
+        ],
+        [
+          257,
+          459
+        ],
+        [
+          179,
+          459
+        ]
+      ],
+      "headROI": [
+        120,
+        95,
+        321,
+        314
+      ],
+      "horizontalFlip": false,
+      "repair": "translated source-visible horn trace"
+    },
+    {
+      "character": "durple",
+      "pose": "right",
+      "method": "Affine registered clean LEFT donor head using actual RIGHT eye and mouth landmarks; NO mirror. See right-transform.json and durple-right-comparison.png"
+    }
+  ],
+  "refinement": "White-eye contour ellipse restores pupil alpha; right cheek source-edge clipping removes scene fragments; disconnected specks removed. UP horn single source donor contour."
+}

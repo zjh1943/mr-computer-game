@@ -1,0 +1,922 @@
+[
+  {
+    "character": "oren",
+    "pose": "idle",
+    "file": "oren-idle.png",
+    "sourceSide": "dad",
+    "sourceTime": 10,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": null,
+    "atlasRect": [
+      0,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "oren",
+    "pose": "left",
+    "file": "oren-left.png",
+    "sourceSide": "dad",
+    "sourceTime": 1.3,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 0,
+    "atlasRect": [
+      320,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "oren",
+    "pose": "down",
+    "file": "oren-down.png",
+    "sourceSide": "dad",
+    "sourceTime": 7.28,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 1,
+    "atlasRect": [
+      640,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "oren",
+    "pose": "up",
+    "file": "oren-up.png",
+    "sourceSide": "dad",
+    "sourceTime": 21.5,
+    "sourceVideo": "CWK0QuJANsk",
+    "lane": 2,
+    "atlasRect": [
+      960,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "oren",
+    "pose": "right",
+    "file": "oren-right.png",
+    "sourceSide": "player",
+    "sourceTime": 58,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 3,
+    "atlasRect": [
+      1280,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "gray",
+    "pose": "idle",
+    "file": "gray-idle.png",
+    "sourceSide": "player",
+    "sourceTime": 87.7,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": null,
+    "atlasRect": [
+      0,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "gray",
+    "pose": "left",
+    "file": "gray-left.png",
+    "sourceSide": "player",
+    "sourceTime": 84.8,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 0,
+    "atlasRect": [
+      320,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "gray",
+    "pose": "down",
+    "file": "gray-down.png",
+    "sourceSide": "player",
+    "sourceTime": 84.95,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 1,
+    "atlasRect": [
+      640,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "gray",
+    "pose": "up",
+    "file": "gray-up.png",
+    "sourceSide": "player",
+    "sourceTime": 85.25,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 2,
+    "atlasRect": [
+      960,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "gray",
+    "pose": "right",
+    "file": "gray-right.png",
+    "sourceSide": "player",
+    "sourceTime": 85.6,
+    "sourceVideo": "Xp0wclT7zaA",
+    "lane": 3,
+    "atlasRect": [
+      1280,
+      0,
+      320,
+      400
+    ],
+    "productionReady": true,
+    "method": "Source-reference silhouette tracing and observed source pixel interior; source palette repairs. See repairs.json for all coordinates/donors.",
+    "limitation": "Manually traced video reconstruction, not original source alpha. Still pose geometry follows observed source frame.",
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "funbot",
+    "pose": "left",
+    "file": "funbot-left.png",
+    "crop": [
+      468,
+      125,
+      661,
+      465
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 36.2,
+    "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+    "tracedRegions": [
+      "torso",
+      "right left-antenna orb when applicable"
+    ],
+    "sourceSide": "player",
+    "lane": 0,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "funbot",
+    "pose": "up",
+    "file": "funbot-up.png",
+    "crop": [
+      444,
+      119,
+      624,
+      465
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 36.3,
+    "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+    "tracedRegions": [
+      "torso",
+      "right left-antenna orb when applicable"
+    ],
+    "sourceSide": "player",
+    "lane": 2,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "funbot",
+    "pose": "down",
+    "file": "funbot-down.png",
+    "crop": [
+      437,
+      153,
+      612,
+      465
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 35.2,
+    "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+    "tracedRegions": [
+      "torso",
+      "right left-antenna orb when applicable"
+    ],
+    "sourceSide": "player",
+    "lane": 1,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "funbot",
+    "pose": "right",
+    "file": "funbot-right.png",
+    "crop": [
+      383,
+      135,
+      564,
+      465
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 38.95,
+    "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+    "tracedRegions": [
+      "torso",
+      "right left-antenna orb when applicable"
+    ],
+    "sourceSide": "player",
+    "lane": 3,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "funbot",
+    "pose": "idle",
+    "file": "funbot-idle.png",
+    "source": "viyK3zCJzkM + Xp0wclT7zaA",
+    "time": 33.5,
+    "method": "Existing observed-source composite; provenance copied.",
+    "sourceSide": "player",
+    "lane": null,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "simon",
+    "pose": "idle",
+    "file": "simon-idle.png",
+    "crop": [
+      450,
+      115,
+      696,
+      464
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 16.3,
+    "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+    "mirrored": false,
+    "tracedRegions": [
+      "torso",
+      "antenna or cheek/hair flat regions where source HUD overlaps"
+    ],
+    "sourceSide": "player",
+    "lane": null,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "simon",
+    "pose": "down",
+    "file": "simon-down.png",
+    "crop": [
+      425,
+      161,
+      672,
+      465
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 13.8,
+    "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+    "mirrored": false,
+    "tracedRegions": [
+      "torso",
+      "antenna or cheek/hair flat regions where source HUD overlaps"
+    ],
+    "sourceSide": "player",
+    "lane": 1,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "simon",
+    "pose": "left",
+    "file": "simon-left.png",
+    "crop": [
+      446,
+      105,
+      677,
+      464
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 14.3,
+    "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+    "mirrored": false,
+    "tracedRegions": [
+      "torso",
+      "antenna or cheek/hair flat regions where source HUD overlaps"
+    ],
+    "sourceSide": "player",
+    "lane": 0,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "simon",
+    "pose": "right",
+    "file": "simon-right.png",
+    "crop": [
+      367,
+      107,
+      611,
+      464
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 14.8,
+    "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+    "mirrored": false,
+    "tracedRegions": [
+      "torso",
+      "antenna or cheek/hair flat regions where source HUD overlaps"
+    ],
+    "sourceSide": "player",
+    "lane": 3,
+    "outputMirroredFromSource": false,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "simon",
+    "pose": "up",
+    "file": "simon-up.png",
+    "crop": [
+      488,
+      98,
+      735,
+      465
+    ],
+    "baseline": 462,
+    "source": "Xp0wclT7zaA",
+    "time": 75.1,
+    "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+    "mirrored": true,
+    "tracedRegions": [
+      "torso",
+      "antenna or cheek/hair flat regions where source HUD overlaps"
+    ],
+    "sourceSide": "dad",
+    "lane": 2,
+    "outputMirroredFromSource": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "file": "lime-idle.png",
+    "sourceTime": 14.8,
+    "sourceSide": "dad",
+    "sourceLane": null,
+    "canonicalMirrored": false,
+    "bounds": [
+      33,
+      111,
+      211,
+      463
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed source RGB",
+    "readyForIntegration": true,
+    "character": "lime",
+    "pose": "idle",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "lime-left.png",
+    "sourceTime": 13.18,
+    "sourceSide": "dad",
+    "sourceLane": 0,
+    "canonicalMirrored": false,
+    "bounds": [
+      113,
+      139,
+      289,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed source RGB",
+    "readyForIntegration": true,
+    "character": "lime",
+    "pose": "left",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "lime-down.png",
+    "sourceTime": 19.13,
+    "sourceSide": "dad",
+    "sourceLane": 1,
+    "canonicalMirrored": false,
+    "bounds": [
+      143,
+      149,
+      319,
+      463
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed source RGB",
+    "readyForIntegration": true,
+    "character": "lime",
+    "pose": "down",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "lime-up.png",
+    "sourceTime": 11.8,
+    "sourceSide": "dad",
+    "sourceLane": 2,
+    "canonicalMirrored": false,
+    "bounds": [
+      123,
+      99,
+      297,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed source RGB",
+    "readyForIntegration": true,
+    "character": "lime",
+    "pose": "up",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "lime-right.png",
+    "sourceTime": 70.7,
+    "sourceSide": "player",
+    "sourceLane": 0,
+    "canonicalMirrored": true,
+    "bounds": [
+      203,
+      139,
+      375,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed source RGB",
+    "readyForIntegration": true,
+    "character": "lime",
+    "pose": "right",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "durple-idle.png",
+    "sourceTime": 26.8,
+    "sourceSide": "dad",
+    "sourceLane": null,
+    "canonicalMirrored": false,
+    "bounds": [
+      64,
+      119,
+      229,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed RGB; Durple RIGHT clean LEFT head mirrored and translated; UP horn source trace repair",
+    "readyForIntegration": true,
+    "character": "durple",
+    "pose": "idle",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "durple-left.png",
+    "sourceTime": 21.897,
+    "sourceSide": "dad",
+    "sourceLane": 0,
+    "canonicalMirrored": false,
+    "bounds": [
+      81,
+      111,
+      273,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed RGB; Durple RIGHT clean LEFT head mirrored and translated; UP horn source trace repair",
+    "readyForIntegration": true,
+    "character": "durple",
+    "pose": "left",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "durple-down.png",
+    "sourceTime": 21.65,
+    "sourceSide": "dad",
+    "sourceLane": 1,
+    "canonicalMirrored": false,
+    "bounds": [
+      144,
+      143,
+      329,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "observed RGB; Durple RIGHT clean LEFT head mirrored and translated; UP horn source trace repair",
+    "readyForIntegration": true,
+    "verification": "Actual21.65, 0.1333sec after21.5167 DOWN. Same sleepy face as idle but head lower and torso shorter (see actual-pose-evidence.jpg).",
+    "character": "durple",
+    "pose": "down",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "durple-up.png",
+    "sourceTime": 21.48,
+    "sourceSide": "dad",
+    "sourceLane": 2,
+    "canonicalMirrored": false,
+    "bounds": [
+      127,
+      115,
+      315,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "Actual UP source head; occluded first horn replaced by same source LEFT horn translated +33,+4, single contour",
+    "readyForIntegration": true,
+    "character": "durple",
+    "pose": "up",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "file": "durple-right.png",
+    "sourceTime": 23.49,
+    "sourceSide": "dad",
+    "sourceLane": 3,
+    "canonicalMirrored": false,
+    "bounds": [
+      114,
+      106,
+      300,
+      461
+    ],
+    "bodyMethod": "source-observed silhouette tracing removes occluding bottom HUD",
+    "headMethod": "Affine registered clean LEFT donor head using actual RIGHT eye and mouth landmarks; NO mirror. See right-transform.json and durple-right-comparison.png",
+    "readyForIntegration": true,
+    "character": "durple",
+    "pose": "right",
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "brud",
+    "pose": "idle",
+    "file": "brud-idle.png",
+    "sourceFile": "brud-player--1-993.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 993,
+    "bounds": [
+      545,
+      80,
+      747,
+      460
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "brud",
+    "pose": "left",
+    "file": "brud-left.png",
+    "sourceFile": "brud-player-0-693.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 693,
+    "bounds": [
+      497,
+      70,
+      697,
+      459
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "brud",
+    "pose": "down",
+    "file": "brud-down.png",
+    "sourceFile": "brud-player-1-804.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 804,
+    "bounds": [
+      423,
+      98,
+      629,
+      461
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "brud",
+    "pose": "up",
+    "file": "brud-up.png",
+    "sourceFile": "brud-dad-2-2008.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 2008,
+    "bounds": [
+      107,
+      46,
+      329,
+      460
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "brud",
+    "pose": "right",
+    "file": "brud-right.png",
+    "sourceFile": "brud-dad-3-1980.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 1980,
+    "bounds": [
+      196,
+      75,
+      394,
+      461
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "tunner",
+    "pose": "idle",
+    "file": "tunner-idle.png",
+    "sourceFile": "tunner-player--1-1542.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 1542,
+    "bounds": [
+      530,
+      144,
+      727,
+      460
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "tunner",
+    "pose": "left",
+    "file": "tunner-left.png",
+    "sourceFile": "tunner-player-0-1478.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 1478,
+    "bounds": [
+      487,
+      149,
+      695,
+      462
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "tunner",
+    "pose": "down",
+    "file": "tunner-down.png",
+    "sourceFile": "tunner-player-1-1349.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 1349,
+    "bounds": [
+      417,
+      174,
+      617,
+      461
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "tunner",
+    "pose": "up",
+    "file": "tunner-up.png",
+    "sourceFile": "tunner-player-2-1385.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 1385,
+    "bounds": [
+      466,
+      123,
+      665,
+      462
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "tunner",
+    "pose": "right",
+    "file": "tunner-right.png",
+    "sourceFile": "tunner-player-3-1464.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "player",
+    "sourceFrame": 1464,
+    "bounds": [
+      355,
+      157,
+      575,
+      462
+    ],
+    "method": "Observed source face pixels; flat torso and hat/bucket contours traced from this pose to remove HUD/notes; no legacy sprites.",
+    "reviewRequired": true,
+    "outputOrientation": "player",
+    "preparedCell": false
+  },
+  {
+    "character": "computer",
+    "pose": "idle",
+    "file": "computer-idle.png",
+    "sourceFile": "computer-dad--1-1164.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 1164,
+    "bounds": [
+      35,
+      93,
+      219,
+      468
+    ],
+    "method": "Source monitor pixels and clean cap donor; table/cable silhouette traced from source around HUD.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "computer",
+    "pose": "left",
+    "file": "computer-left.png",
+    "sourceFile": "computer-dad-0-1018.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 1018,
+    "bounds": [
+      133,
+      93,
+      316,
+      468
+    ],
+    "method": "Source monitor pixels and clean cap donor; table/cable silhouette traced from source around HUD.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "computer",
+    "pose": "down",
+    "file": "computer-down.png",
+    "sourceFile": "computer-dad-1-1012.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 1012,
+    "bounds": [
+      157,
+      93,
+      339,
+      468
+    ],
+    "method": "Source monitor pixels and clean cap donor; table/cable silhouette traced from source around HUD.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "computer",
+    "pose": "up",
+    "file": "computer-up.png",
+    "sourceFile": "computer-dad-2-974.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 974,
+    "bounds": [
+      157,
+      93,
+      339,
+      468
+    ],
+    "method": "Source monitor pixels and clean cap donor; table/cable silhouette traced from source around HUD.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  },
+  {
+    "character": "computer",
+    "pose": "right",
+    "file": "computer-right.png",
+    "sourceFile": "computer-dad-3-928.png",
+    "sourceVideo": "Xp0wclT7zaA",
+    "sourceSide": "dad",
+    "sourceFrame": 928,
+    "bounds": [
+      140,
+      93,
+      323,
+      468
+    ],
+    "method": "Source monitor pixels and clean cap donor; table/cable silhouette traced from source around HUD.",
+    "reviewRequired": true,
+    "outputOrientation": "dad",
+    "preparedCell": false
+  }
+]

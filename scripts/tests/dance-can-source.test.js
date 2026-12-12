@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 const data=require('../../dance-video-data');
 test('Can Can uses original registered pixels and preserves measured cast switches',()=>{
  const t=data.tracks.find(t=>t.sourceVideo==='Xp0wclT7zaA');assert(t.sourceCastCoverage);
- assert.equal(t.initial.player,'can-funki-wenda');assert.equal(t.initial.dad,'can-oren');
+ assert.equal(t.initial.player,'can-funki-wenda');assert.equal(t.initial.dad,'can-newphase-oren');
  for(const id of ['can-funki-wenda','can-funky-jevin','can-funky-vineria','can-gray','can-simon']){
   const c=data.characters[id];assert(c.originalSourceFrames);assert(c.registration.offsetsBaked);assert(!c.authoredFrames);assert(fs.existsSync(c.image));
   for(const lane of ['LEFT','DOWN','UP','RIGHT']){assert(c.animations['sing'+lane]?.sourcePrefix);assert(c.animations['sing'+lane].fps>0);}

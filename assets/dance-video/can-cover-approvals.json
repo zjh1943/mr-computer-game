@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "policy": "A matching name or a valid old game atlas is not proof of the exact cover skin. Unapproved legacy reuse remains missing; keep the next release on hold until all new skins and source-frame switch boundaries are reviewed.",
+  "videos": {
+    "Xp0wclT7zaA": {
+      "approvedSkins": [
+        "can-funki-wenda",
+        "can-funky-jevin",
+        "can-funky-vineria",
+        "can-newphase-oren",
+        "can-newphase-oren-player",
+        "can-newphase-lime",
+        "can-newphase-lime-player",
+        "can-newphase-durple",
+        "can-newphase-durple-player",
+        "can-newphase-gray",
+        "can-newphase-gray-player",
+        "can-newphase-simon",
+        "can-newphase-simon-player",
+        "can-newphase-brud",
+        "can-newphase-brud-player",
+        "can-newphase-funbot",
+        "can-newphase-funbot-player",
+        "can-newphase-tunner",
+        "can-newphase-tunner-player",
+        "can-newphase-computer",
+        "can-newphase-computer-player"
+      ],
+      "castCutsFrameReviewed": true,
+      "reviewEvidence": "assets/dance-video/original-can/newphase-pose-review.jpg; newphase-source/manifest.json and source-specific repair records. Source-video reconstructions with traced occluded outlines, not original engine atlases."
+    },
+    "CWK0QuJANsk": {
+      "approvedSkins": [
+        "can-funki-wenda",
+        "can-funky-jevin",
+        "can-funky-vineria",
+        "can-funky-jevin-horror",
+        "can-funky-vineria-horror"
+      ],
+      "castCutsFrameReviewed": false
+    },
+    "viyK3zCJzkM": {
+      "approvedSkins": [
+        "can-funki-wenda"
+      ],
+      "castCutsFrameReviewed": false
+    }
+  },
+  "releaseScope": [
+    "Xp0wclT7zaA"
+  ]
+}

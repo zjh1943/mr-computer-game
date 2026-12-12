@@ -1,0 +1,746 @@
+[
+  {
+    "character": "gray",
+    "pose": "idle",
+    "repair": "head alpha contour / ears",
+    "source": "gi.png",
+    "faceEllipse": [
+      619,
+      249,
+      76,
+      72
+    ],
+    "earPolygons": [
+      [
+        [
+          545,
+          153
+        ],
+        [
+          585,
+          180
+        ],
+        [
+          554,
+          208
+        ]
+      ],
+      [
+        [
+          658,
+          186
+        ],
+        [
+          721,
+          168
+        ],
+        [
+          694,
+          228
+        ]
+      ]
+    ],
+    "method": "Source-reference silhouette tracing; original interior pixels retained; original sampled gray fills occluded exterior."
+  },
+  {
+    "character": "gray",
+    "pose": "left",
+    "repair": "head alpha contour / ears",
+    "source": "ga.png",
+    "faceEllipse": [
+      502,
+      248,
+      76,
+      72
+    ],
+    "earPolygons": [
+      [
+        [
+          420,
+          149
+        ],
+        [
+          462,
+          181
+        ],
+        [
+          433,
+          206
+        ]
+      ],
+      [
+        [
+          558,
+          190
+        ],
+        [
+          604,
+          169
+        ],
+        [
+          575,
+          228
+        ]
+      ]
+    ],
+    "method": "Source-reference silhouette tracing; original interior pixels retained; original sampled gray fills occluded exterior."
+  },
+  {
+    "character": "gray",
+    "pose": "down",
+    "repair": "head alpha contour / ears",
+    "source": "gd.png",
+    "faceEllipse": [
+      540,
+      290,
+      76,
+      73
+    ],
+    "earPolygons": [
+      [
+        [
+          464,
+          192
+        ],
+        [
+          509,
+          222
+        ],
+        [
+          471,
+          253
+        ]
+      ],
+      [
+        [
+          583,
+          228
+        ],
+        [
+          640,
+          210
+        ],
+        [
+          614,
+          268
+        ]
+      ]
+    ],
+    "method": "Source-reference silhouette tracing; original interior pixels retained; original sampled gray fills occluded exterior."
+  },
+  {
+    "character": "gray",
+    "pose": "up",
+    "repair": "head alpha contour / ears",
+    "source": "gu.png",
+    "faceEllipse": [
+      562,
+      234,
+      76,
+      73
+    ],
+    "earPolygons": [
+      [
+        [
+          502,
+          125
+        ],
+        [
+          541,
+          163
+        ],
+        [
+          503,
+          184
+        ]
+      ],
+      [
+        [
+          600,
+          174
+        ],
+        [
+          677,
+          167
+        ],
+        [
+          636,
+          213
+        ]
+      ]
+    ],
+    "method": "Source-reference silhouette tracing; original interior pixels retained; original sampled gray fills occluded exterior."
+  },
+  {
+    "character": "gray",
+    "pose": "right",
+    "repair": "right cheek and note fringe",
+    "source": "Xp0wclT7zaA 84.8s LEFT same-actor eye donor",
+    "donorRect": [
+      542,
+      211,
+      579,
+      287
+    ],
+    "destination": [
+      637,
+      211
+    ],
+    "cheekTrace": [
+      [
+        654,
+        217
+      ],
+      [
+        671,
+        217
+      ],
+      [
+        672,
+        273
+      ],
+      [
+        656,
+        286
+      ],
+      [
+        649,
+        264
+      ]
+    ],
+    "samplePaletteAt": [
+      599,
+      208
+    ]
+  },
+  {
+    "character": "gray",
+    "pose": "right",
+    "repair": "head alpha contour / ears",
+    "source": "gl.png",
+    "faceEllipse": [
+      599,
+      248,
+      77,
+      72
+    ],
+    "earPolygons": [
+      [
+        [
+          507,
+          165
+        ],
+        [
+          551,
+          185
+        ],
+        [
+          524,
+          214
+        ]
+      ],
+      [
+        [
+          640,
+          177
+        ],
+        [
+          685,
+          149
+        ],
+        [
+          673,
+          214
+        ]
+      ]
+    ],
+    "method": "Source-reference silhouette tracing; original interior pixels retained; original sampled gray fills occluded exterior."
+  },
+  {
+    "character": "oren",
+    "pose": "left",
+    "repair": "headset exterior and antenna receiver occlusion",
+    "source": "ol13.png",
+    "faceEllipse": [
+      193,
+      261,
+      78,
+      72
+    ],
+    "headsetEllipse": [
+      193,
+      253,
+      88,
+      96
+    ],
+    "antennaCircles": [
+      [
+        139,
+        133,
+        21
+      ],
+      [
+        285,
+        168,
+        21
+      ]
+    ],
+    "earpads": [
+      [
+        103,
+        231
+      ],
+      [
+        285,
+        273
+      ]
+    ],
+    "method": "Source-reference tracing with source sampled orange and observed headset peach. No new pose geometry."
+  },
+  {
+    "character": "oren",
+    "pose": "down",
+    "repair": "mouth and right contour",
+    "source": "Xp0wclT7zaA 7.21s DOWN",
+    "donorRect": [
+      259,
+      306,
+      289,
+      343
+    ],
+    "destination": [
+      259,
+      306
+    ],
+    "rightCheekRect": [
+      288,
+      307,
+      345,
+      350
+    ],
+    "headDonor": "CWK0QuJANsk 21.5s UP, translation60,47; DOWN mouth retained",
+    "method": "Original observed mouth pixels plus source-palette silhouette tracing."
+  },
+  {
+    "character": "oren",
+    "pose": "down",
+    "repair": "headset exterior and antenna receiver occlusion",
+    "source": "down-registered-head.png",
+    "faceEllipse": [
+      265,
+      278,
+      79,
+      73
+    ],
+    "headsetEllipse": [
+      265,
+      276,
+      88,
+      96
+    ],
+    "antennaCircles": [
+      [
+        162,
+        190,
+        21
+      ],
+      [
+        310,
+        157,
+        21
+      ]
+    ],
+    "earpads": [
+      [
+        168,
+        282
+      ],
+      [
+        350,
+        270
+      ]
+    ],
+    "method": "Source-reference tracing with source sampled orange and observed headset peach. No new pose geometry."
+  },
+  {
+    "character": "oren",
+    "pose": "up",
+    "repair": "headset exterior and antenna receiver occlusion",
+    "source": "ou215.png",
+    "faceEllipse": [
+      205,
+      231,
+      79,
+      73
+    ],
+    "headsetEllipse": [
+      205,
+      229,
+      88,
+      96
+    ],
+    "antennaCircles": [
+      [
+        102,
+        144,
+        21
+      ],
+      [
+        251,
+        110,
+        21
+      ]
+    ],
+    "earpads": [
+      [
+        111,
+        238
+      ],
+      [
+        295,
+        224
+      ]
+    ],
+    "method": "Source-reference tracing with source sampled orange and observed headset peach. No new pose geometry."
+  },
+  {
+    "character": "oren",
+    "pose": "right",
+    "repair": "headset exterior and antenna receiver occlusion",
+    "source": "or58.png",
+    "faceEllipse": [
+      685,
+      267,
+      79,
+      73
+    ],
+    "headsetEllipse": [
+      685,
+      265,
+      88,
+      96
+    ],
+    "antennaCircles": [
+      [
+        591,
+        174,
+        21
+      ],
+      [
+        737,
+        136,
+        21
+      ]
+    ],
+    "earpads": [
+      [
+        591,
+        281
+      ],
+      [
+        771,
+        242
+      ]
+    ],
+    "method": "Source-reference tracing with source sampled orange and observed headset peach. No new pose geometry."
+  },
+  {
+    "repair": "neck attachment: body recomposited behind source head",
+    "bodyPolygons": {
+      "gray": {
+        "idle": [
+          [
+            627,
+            317
+          ],
+          [
+            672,
+            318
+          ],
+          [
+            682,
+            458
+          ],
+          [
+            613,
+            458
+          ]
+        ],
+        "left": [
+          [
+            480,
+            309
+          ],
+          [
+            531,
+            308
+          ],
+          [
+            597,
+            454
+          ],
+          [
+            507,
+            454
+          ]
+        ],
+        "down": [
+          [
+            535,
+            356
+          ],
+          [
+            588,
+            350
+          ],
+          [
+            607,
+            394
+          ],
+          [
+            611,
+            420
+          ],
+          [
+            600,
+            453
+          ],
+          [
+            510,
+            453
+          ],
+          [
+            524,
+            420
+          ],
+          [
+            531,
+            391
+          ]
+        ],
+        "up": [
+          [
+            531,
+            298
+          ],
+          [
+            581,
+            300
+          ],
+          [
+            579,
+            378
+          ],
+          [
+            584,
+            419
+          ],
+          [
+            594,
+            454
+          ],
+          [
+            507,
+            454
+          ],
+          [
+            509,
+            398
+          ]
+        ],
+        "right": [
+          [
+            573,
+            308
+          ],
+          [
+            629,
+            308
+          ],
+          [
+            580,
+            454
+          ],
+          [
+            489,
+            454
+          ]
+        ]
+      },
+      "oren": {
+        "left": [
+          [
+            159,
+            321
+          ],
+          [
+            210,
+            315
+          ],
+          [
+            293,
+            448
+          ],
+          [
+            271,
+            452
+          ],
+          [
+            224,
+            455
+          ],
+          [
+            196,
+            452
+          ]
+        ],
+        "down": [
+          [
+            194,
+            332
+          ],
+          [
+            260,
+            340
+          ],
+          [
+            265,
+            393
+          ],
+          [
+            277,
+            430
+          ],
+          [
+            287,
+            447
+          ],
+          [
+            246,
+            453
+          ],
+          [
+            187,
+            450
+          ],
+          [
+            174,
+            420
+          ],
+          [
+            170,
+            396
+          ],
+          [
+            172,
+            370
+          ]
+        ],
+        "up": [
+          [
+            170,
+            300
+          ],
+          [
+            221,
+            300
+          ],
+          [
+            234,
+            455
+          ],
+          [
+            160,
+            455
+          ]
+        ],
+        "right": [
+          [
+            644,
+            332
+          ],
+          [
+            709,
+            333
+          ],
+          [
+            678,
+            456
+          ],
+          [
+            645,
+            461
+          ],
+          [
+            583,
+            453
+          ]
+        ]
+      }
+    },
+    "method": "Exact same manually traced body coordinates retained; source palette sampled from original flat fills."
+  },
+  {
+    "character": "oren",
+    "pose": "down",
+    "repair": "antenna stalk arc attachment",
+    "line": [
+      [
+        162,
+        207
+      ],
+      [
+        190,
+        233
+      ]
+    ],
+    "source": "registered source headset curve"
+  },
+  {
+    "character": "oren",
+    "pose": "up",
+    "repair": "antenna stalk arc attachment",
+    "line": [
+      [
+        102,
+        161
+      ],
+      [
+        130,
+        186
+      ]
+    ],
+    "source": "registered source headset curve"
+  },
+  {
+    "character": "oren",
+    "pose": "right",
+    "repair": "antenna stalk arc attachment",
+    "line": [
+      [
+        591,
+        191
+      ],
+      [
+        610,
+        222
+      ]
+    ],
+    "source": "registered source headset curve"
+  },
+  {
+    "character": "oren",
+    "pose": "down",
+    "repair": "registered mouth remnant final palette match",
+    "rect": [
+      289,
+      306,
+      307,
+      322
+    ],
+    "samplePixel": [
+      310,
+      318
+    ]
+  }
+]

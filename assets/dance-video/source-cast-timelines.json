@@ -24,10 +24,11 @@
           "side": "dad",
           "character": "oren",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "oren",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-oren",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 0
         },
         {
           "sourceTime": 0,
@@ -37,61 +38,68 @@
           "variant": "normal",
           "status": "verified-original-atlas",
           "assetId": "funki-wenda",
-          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+          "evidence": "tmp/newphase-cuts/original-overview-labeled.jpg; directly inspected opening frame",
+          "sourceFrame": 0
         },
         {
-          "sourceTime": 11.1333,
-          "trackTime": 11.1333,
+          "sourceTime": 11.1,
+          "trackTime": 11.1,
           "side": "dad",
           "character": "lime",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "lime-playable",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-lime",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 333
         },
         {
-          "sourceTime": 13.6,
-          "trackTime": 13.6,
+          "sourceTime": 13.566666666666666,
+          "trackTime": 13.566666666666666,
           "side": "player",
           "character": "simon",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "simon",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-simon-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 407
         },
         {
-          "sourceTime": 20.9333,
-          "trackTime": 20.9333,
+          "sourceTime": 20.933333333333334,
+          "trackTime": 20.933333333333334,
           "side": "dad",
           "character": "durple",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "durple",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-durple",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 628
         },
         {
-          "sourceTime": 22.1333,
-          "trackTime": 22.1333,
+          "sourceTime": 22.133333333333333,
+          "trackTime": 22.133333333333333,
           "side": "player",
           "character": "brud",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "brud",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-brud-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 664
         },
         {
-          "sourceTime": 29.9333,
-          "trackTime": 29.9333,
+          "sourceTime": 29.933333333333334,
+          "trackTime": 29.933333333333334,
           "side": "dad",
           "character": "computer",
           "variant": "normal",
-          "status": "partial-original-match",
-          "assetId": "funky-funtimecomputer",
-          "reason": "Original Funky computer has correct screen/table body, but config exposes syllable animations, no four-direction singing. Existing Yet Another computer includes a tower absent from source."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-computer",
+          "sourceFrame": 898,
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA"
         },
         {
           "sourceTime": 34,
@@ -99,73 +107,80 @@
           "side": "player",
           "character": "funbot",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "funbot",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-funbot-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 1020
         },
         {
-          "sourceTime": 39.7333,
-          "trackTime": 39.7333,
+          "sourceTime": 39.7,
+          "trackTime": 39.7,
           "side": "dad",
           "character": "gray",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "gray",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-gray",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 1191
         },
         {
-          "sourceTime": 43.8667,
-          "trackTime": 43.8667,
+          "sourceTime": 43.833333333333336,
+          "trackTime": 43.833333333333336,
           "side": "player",
           "character": "tunner",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "tunner",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-tunner-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 1315
         },
         {
-          "sourceTime": 49.8667,
-          "trackTime": 49.8667,
+          "sourceTime": 49.86666666666667,
+          "trackTime": 49.86666666666667,
           "side": "dad",
           "character": "jevin",
           "variant": "normal",
           "status": "verified-original-atlas",
           "assetId": "funky-jevin",
-          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+          "evidence": "tmp/newphase-cuts/dad-exact-before-after.jpg; directly inspected first new frame 1496 and preceding old-character frame",
+          "sourceFrame": 1496
         },
         {
-          "sourceTime": 52.3333,
-          "trackTime": 52.3333,
+          "sourceTime": 52.3,
+          "trackTime": 52.3,
           "side": "player",
           "character": "vineria",
           "variant": "normal",
           "status": "verified-original-atlas",
           "assetId": "funky-vineria",
-          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+          "evidence": "tmp/newphase-cuts/player-exact-before-after.jpg; directly inspected first new frame 1569 and preceding old-character frame",
+          "sourceFrame": 1569
         },
         {
-          "sourceTime": 57.2667,
-          "trackTime": 57.2667,
+          "sourceTime": 57.266666666666666,
+          "trackTime": 57.266666666666666,
           "side": "dad",
           "character": "wenda",
           "variant": "normal",
           "status": "verified-original-atlas",
           "assetId": "funki-wenda",
-          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+          "evidence": "tmp/newphase-cuts/dad-exact-before-after.jpg; directly inspected first new frame 1718 and preceding old-character frame",
+          "sourceFrame": 1718
         },
         {
-          "sourceTime": 57.8667,
-          "trackTime": 57.8667,
+          "sourceTime": 57.833333333333336,
+          "trackTime": 57.833333333333336,
           "side": "player",
           "character": "oren",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "oren",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-oren-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 1735
         },
         {
           "sourceTime": 63.4,
@@ -173,53 +188,59 @@
           "side": "dad",
           "character": "brud",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "brud",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-brud",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 1902
         },
         {
-          "sourceTime": 67.2667,
-          "trackTime": 67.2667,
+          "sourceTime": 67.23333333333333,
+          "trackTime": 67.23333333333333,
           "side": "player",
           "character": "lime",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "lime-playable",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-lime-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 2017
         },
         {
-          "sourceTime": 72.9333,
-          "trackTime": 72.9333,
+          "sourceTime": 72.93333333333334,
+          "trackTime": 72.93333333333334,
           "side": "dad",
           "character": "simon",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "simon",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-simon",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 2188
         },
         {
-          "sourceTime": 77.0667,
-          "trackTime": 77.0667,
+          "sourceTime": 77.06666666666666,
+          "trackTime": 77.06666666666666,
           "side": "player",
           "character": "computer",
           "variant": "normal",
-          "status": "partial-original-match",
-          "assetId": "funky-funtimecomputer",
-          "reason": "Original Funky computer has correct screen/table body, but config exposes syllable animations, no four-direction singing. Existing Yet Another computer includes a tower absent from source."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-computer-player",
+          "sourceFrame": 2312,
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA"
         },
         {
-          "sourceTime": 82.1333,
-          "trackTime": 82.1333,
+          "sourceTime": 82.13333333333334,
+          "trackTime": 82.13333333333334,
           "side": "dad",
           "character": "funbot",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "funbot",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-funbot",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 2464
         },
         {
           "sourceTime": 84.6,
@@ -227,21 +248,23 @@
           "side": "player",
           "character": "gray",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "gray",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-gray-player",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 2538
         },
         {
-          "sourceTime": 86.9333,
-          "trackTime": 86.9333,
+          "sourceTime": 86.93333333333334,
+          "trackTime": 86.93333333333334,
           "side": "dad",
           "character": "tunner",
           "variant": "normal",
-          "status": "original-visual-match",
-          "assetId": "tunner",
-          "source": "https://gamebanana.com/mods/585004",
-          "evidence": "Original-source normal actor silhouette/colors visually match source video. Shared sprite provenance inferred by appearance; no byte-identical video proof."
+          "status": "video-reference-reconstructed",
+          "assetId": "can-newphase-tunner",
+          "source": "https://www.youtube.com/watch?v=Xp0wclT7zaA",
+          "evidence": "assets/dance-video/original-can/newphase-source/manifest.json; source-frame cast-cut review",
+          "sourceFrame": 2608
         },
         {
           "sourceTime": 89.4,
@@ -251,11 +274,14 @@
           "variant": "normal",
           "status": "verified-original-atlas",
           "assetId": "funky-jevin",
-          "evidence": "Creator atlas idle/direction samples visually compared against original Can Can contact sheets; original PNG/XML/JSON retained."
+          "evidence": "tmp/newphase-cuts/player-exact-before-after.jpg; directly inspected first new frame 2682 and preceding old-character frame",
+          "sourceFrame": 2682
         }
       ],
       "evidenceSheet": "tmp/timeline-review/Xp0wclT7zaA-4s.jpg",
-      "timingMethod": "Role-switch timestamps from frame measurement in measured-cuts.json; character order manually checked against source contact sheet."
+      "timingMethod": "Direct original-video inspection of neighboring decoded frames; identities identified from silhouettes/colors/props, not config",
+      "frameRate": 30,
+      "frameIndexBasis": "zero-based decoded frames; first new character frame"
     },
     "CWK0QuJANsk": {
       "sourceStart": 0,

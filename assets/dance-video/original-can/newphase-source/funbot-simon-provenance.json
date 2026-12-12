@@ -1,0 +1,227 @@
+{
+  "oldAssetReuse": false,
+  "generatedPoses": false,
+  "sourceTracing": true,
+  "cells": [
+    {
+      "character": "funbot",
+      "pose": "left",
+      "file": "funbot-left.png",
+      "crop": [
+        468,
+        125,
+        661,
+        465
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 36.2,
+      "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+      "tracedRegions": [
+        "torso",
+        "right left-antenna orb when applicable"
+      ],
+      "sourceSide": "player",
+      "lane": 0,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "funbot",
+      "pose": "up",
+      "file": "funbot-up.png",
+      "crop": [
+        444,
+        119,
+        624,
+        465
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 36.3,
+      "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+      "tracedRegions": [
+        "torso",
+        "right left-antenna orb when applicable"
+      ],
+      "sourceSide": "player",
+      "lane": 2,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "funbot",
+      "pose": "down",
+      "file": "funbot-down.png",
+      "crop": [
+        437,
+        153,
+        612,
+        465
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 35.2,
+      "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+      "tracedRegions": [
+        "torso",
+        "right left-antenna orb when applicable"
+      ],
+      "sourceSide": "player",
+      "lane": 1,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "funbot",
+      "pose": "right",
+      "file": "funbot-right.png",
+      "crop": [
+        383,
+        135,
+        564,
+        465
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 38.95,
+      "method": "Observed head RGB matte; silhouette/color tracing of observed flat torso and HUD-obscured source regions. No old assets.",
+      "tracedRegions": [
+        "torso",
+        "right left-antenna orb when applicable"
+      ],
+      "sourceSide": "player",
+      "lane": 3,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "funbot",
+      "pose": "idle",
+      "file": "funbot-idle.png",
+      "source": "viyK3zCJzkM + Xp0wclT7zaA",
+      "time": 33.5,
+      "method": "Existing observed-source composite; provenance copied.",
+      "sourceSide": "player",
+      "lane": null,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "simon",
+      "pose": "idle",
+      "file": "simon-idle.png",
+      "crop": [
+        450,
+        115,
+        696,
+        464
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 16.3,
+      "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+      "mirrored": false,
+      "tracedRegions": [
+        "torso",
+        "antenna or cheek/hair flat regions where source HUD overlaps"
+      ],
+      "sourceSide": "player",
+      "lane": null,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "simon",
+      "pose": "down",
+      "file": "simon-down.png",
+      "crop": [
+        425,
+        161,
+        672,
+        465
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 13.8,
+      "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+      "mirrored": false,
+      "tracedRegions": [
+        "torso",
+        "antenna or cheek/hair flat regions where source HUD overlaps"
+      ],
+      "sourceSide": "player",
+      "lane": 1,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "simon",
+      "pose": "left",
+      "file": "simon-left.png",
+      "crop": [
+        446,
+        105,
+        677,
+        464
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 14.3,
+      "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+      "mirrored": false,
+      "tracedRegions": [
+        "torso",
+        "antenna or cheek/hair flat regions where source HUD overlaps"
+      ],
+      "sourceSide": "player",
+      "lane": 0,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "simon",
+      "pose": "right",
+      "file": "simon-right.png",
+      "crop": [
+        367,
+        107,
+        611,
+        464
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 14.8,
+      "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+      "mirrored": false,
+      "tracedRegions": [
+        "torso",
+        "antenna or cheek/hair flat regions where source HUD overlaps"
+      ],
+      "sourceSide": "player",
+      "lane": 3,
+      "outputMirroredFromSource": false
+    },
+    {
+      "character": "simon",
+      "pose": "up",
+      "file": "simon-up.png",
+      "crop": [
+        488,
+        98,
+        735,
+        465
+      ],
+      "baseline": 462,
+      "source": "Xp0wclT7zaA",
+      "time": 75.1,
+      "method": "Original observed RGB head and facial features; source silhouette/color tracing of torso and simple HUD-covered flat edge regions.",
+      "mirrored": true,
+      "tracedRegions": [
+        "torso",
+        "antenna or cheek/hair flat regions where source HUD overlaps"
+      ],
+      "sourceSide": "dad",
+      "lane": 2,
+      "outputMirroredFromSource": true
+    }
+  ],
+  "revision": "source-geometry-refinement-2",
+  "reviewStatus": "root-review-required",
+  "refinement": {
+    "funbot": "Source-space y-baseline462 retained (idle454 per original composite); 2px body outline; measured curved source stripe boundaries; no body scaling or shortening. Idle source camera scale differs and runtime should normalize using source registration, not crop height.",
+    "simonUp": "Traced rounded source cheek, removed note and pink background, restored source ear silhouette; original eyes and mouth retained."
+  }
+}

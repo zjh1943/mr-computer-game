@@ -101,17 +101,32 @@ function drawBubble(sprite, text) {
   sprite.userData.texture.needsUpdate = true;
 }
 
+function createCharacterVolume(character) {
+  const volume = new THREE.Group();
+  volume.name = 'characterVolume';
+  const surface = new THREE.MeshStandardMaterial({ color: character.color, roughness: .56, metalness: character.features.includes('robot') || character.features.includes('computerScreen') ? .38 : .04 });
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(.34, .48, 1.48, 20), surface);
+  body.name = 'character3DBody'; body.position.y = .78; body.castShadow = body.receiveShadow = true; volume.add(body);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(.66, 28, 20), surface);
+  head.name = 'character3DHead'; head.scale.z = .72; head.position.y = 1.83; head.castShadow = head.receiveShadow = true; volume.add(head);
+  if (character.features.includes('antennae')) for (const side of [-1, 1]) { const stem = new THREE.Mesh(new THREE.CylinderGeometry(.035, .035, .55, 8), surface); stem.position.set(side * .28, 2.56, 0); stem.rotation.z = side * -.15; const ball = new THREE.Mesh(new THREE.SphereGeometry(.11, 12, 10), surface); ball.position.set(side * .32, 2.84, 0); volume.add(stem, ball); }
+  if (character.features.includes('catEars') || character.features.includes('bearEars') || character.features.includes('bunnyEars')) for (const side of [-1, 1]) { const ear = new THREE.Mesh(character.features.includes('bunnyEars') ? new THREE.CapsuleGeometry(.12, .45, 6, 10) : new THREE.ConeGeometry(.22, .5, 10), surface); ear.position.set(side * .36, character.features.includes('bunnyEars') ? 2.65 : 2.42, 0); volume.add(ear); }
+  volume.position.z = -.18;
+  return volume;
+}
+
 export function createCharacter3D(id, { scale = 1 } = {}) {
   const character = getCharacter(id);
   const group = new THREE.Group();
   group.name = id;
   group.userData = { id, color: character.color, features: character.features, baseScale: scale, view: 'front', speakingUntil: 0 };
+  group.add(createCharacterVolume(character));
 
   const material = new THREE.SpriteMaterial({ map: getTexture(id, 'front'), transparent: true, alphaTest: 0.03, depthWrite: false });
   const sprite = new THREE.Sprite(material);
   sprite.name = 'characterSprite';
   sprite.center.set(0.5, 0.03);
-  sprite.scale.set(1.9, 2.9, 1);
+  sprite.scale.set(1.72, 2.68, 1);
   sprite.userData.interactable = id;
   group.add(sprite);
 

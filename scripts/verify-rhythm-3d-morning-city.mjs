@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const character=fs.readFileSync(new URL('../rhythm-world/character-3d.js',import.meta.url),'utf8');
+const town=fs.readFileSync(new URL('../rhythm-world/town-3d.js',import.meta.url),'utf8');
+const save=fs.readFileSync(new URL('../rhythm-world/save-migration.js',import.meta.url),'utf8');
+const day=fs.readFileSync(new URL('../rhythm-world/day-night.js',import.meta.url),'utf8');
+assert.match(character,/characterVolume/,'characters need a real 3D volume');
+assert.match(character,/SphereGeometry/,'3D character needs a rounded head');
+assert.match(character,/CylinderGeometry/,'3D character needs a body with depth');
+assert.match(town,/streetLamp/,'city needs named 3D street lamps');
+assert.match(town,/PointLight\(0xffd|PointLight\(0xffe/,'street lamps need real point lights');
+assert.match(save,/worldStartedAt/,'new saves need a world start time');
+assert.match(day,/RHYTHM_WORLD_EPOCH/,'day cycle must use the save epoch');
+console.log('Verified volumetric characters, lit streets, and morning world start.');

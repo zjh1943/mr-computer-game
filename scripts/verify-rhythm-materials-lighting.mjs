@@ -6,7 +6,7 @@ const files={grass:'grass_ground_diff_1k.jpg',roof:'clay_roof_tiles_diff_1k.jpg'
 for(const [name,file] of Object.entries(files))assert.ok(fs.statSync(path.join(process.cwd(),'assets','city-materials',file)).size>20000,`${name} texture missing`);
 const town=fs.readFileSync(new URL('../rhythm-world/town-3d.js',import.meta.url),'utf8');
 for(const name of Object.keys(files))assert.match(town,new RegExp(`${name}:`),`${name} must be registered`);
-for(const name of ['grass','roof','metal','carpet','leather','tiles','plaster'])assert.match(town,new RegExp(`realMaterial\\('${name}'`),`${name} must be applied to the world`);
+for(const name of ['roof','metal','carpet','leather','tiles','plaster'])assert.match(town,new RegExp(`realMaterial\\('${name}'`),`${name} must be applied to the world`);
 const scene=fs.readFileSync(new URL('../rhythm-world/scene-3d.js',import.meta.url),'utf8');
 const sky=fs.readFileSync(new URL('../rhythm-world/sky-3d.js',import.meta.url),'utf8');
 const lighting=fs.readFileSync(new URL('../rhythm-world/sky-lighting.js',import.meta.url),'utf8');

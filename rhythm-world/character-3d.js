@@ -170,7 +170,7 @@ export function setCharacterMotion(group, { moving = false, speaking = false, pe
   sprite.scale.x = Math.abs(sprite.scale.x) * (selected.flip ? -1 : 1);
   const isComputer = group.userData.id === 'mr-fun-computer';
   const performance = getPerformancePose(group.userData.id, performanceBeat, performing);
-  const bounce = performing ? Math.abs(performance.bob) * .018 : Math.abs(Math.sin(time * 0.006)) * (moving ? 0.12 : 0.025);
+  const bounce = performing ? Math.abs(performance.bob) * .018 : Math.abs(Math.sin(time * 0.006)) * (moving ? 0.12 : 0);
   group.position.y = isComputer ? (motionMode === 'shutdown' ? 0 : motionMode === 'carried' ? 1.35 : 1.12 + Math.sin(time * .0022) * .12 + bounce) : bounce;
   const pulse = isSpeaking ? 1 + Math.sin(time * 0.018) * 0.035 : 1;
   const performanceScale = performing ? performance.squash : 1;

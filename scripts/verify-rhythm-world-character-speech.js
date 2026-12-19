@@ -10,12 +10,12 @@
   assert.deepEqual(getDialogueChoices(), ['answer', 'ignore']);
   assert.equal(transitionReplyState('choice', 'answer'), 'input');
   assert.equal(transitionReplyState('choice', 'ignore'), 'closed');
-  assert.deepEqual(selectCharacterView(0, 0), { view: 'front', flip: false });
-  assert.deepEqual(selectCharacterView(Math.PI, 0), { view: 'back', flip: false });
+  assert.deepEqual(selectCharacterView(0, 0), { view: 'back', flip: false });
+  assert.deepEqual(selectCharacterView(Math.PI, 0), { view: 'front', flip: false });
   assert.deepEqual(selectCharacterView(Math.PI / 2, 0), { view: 'right', flip: false });
   assert.deepEqual(selectCharacterView(-Math.PI / 2, 0), { view: 'left', flip: false });
-  assert.deepEqual(selectCharacterView(Math.PI / 4, 0), { view: 'front-right', flip: false });
-  assert.deepEqual(selectCharacterView(-Math.PI / 4, 0), { view: 'front-left', flip: false });
+  assert.deepEqual(selectCharacterView(Math.PI / 4, 0), { view: 'back-right', flip: false });
+  assert.deepEqual(selectCharacterView(-Math.PI / 4, 0), { view: 'back-left', flip: false });
   assert.equal(engineModeForScreen('cover'), 'menu');
   assert.equal(engineModeForScreen('slots'), 'menu');
   assert.equal(engineModeForScreen('world'), 'world');

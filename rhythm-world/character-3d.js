@@ -63,11 +63,11 @@ function drawCorrectedEyes(sprite, id, view, offset = 0) {
     ctx.fillStyle = '#050505';
     ctx.beginPath(); ctx.roundRect(10, 8, 180, 84, 22); ctx.fill();
     ctx.fillStyle = style.iris;
-    const xs = view === 'front' ? [67, 133] : [view === 'right' ? 132 : 68];
+    const xs = view.startsWith('front') ? [67, 133] : [view.includes('right') ? 132 : 68];
     for (const x of xs) { ctx.beginPath(); ctx.ellipse(x + offset, 50, 11, 25, 0, 0, Math.PI * 2); ctx.fill(); }
   } else {
     ctx.fillStyle = style.iris;
-    const xs = view === 'front' ? [68, 132] : [view === 'right' ? 132 : 68];
+    const xs = view.startsWith('front') ? [68, 132] : [view.includes('right') ? 132 : 68];
     for (const x of xs) { ctx.beginPath(); ctx.arc(x + offset, 50, 18, 0, Math.PI * 2); ctx.fill(); }
   }
   sprite.userData.texture.needsUpdate = true;
@@ -180,9 +180,10 @@ export function setCharacterMotion(group, { moving = false, speaking = false, pe
   const gaze = group.getObjectByName('gazeSprite');
   const correctedEyes = group.getObjectByName('correctedEyes');
   const bubble = group.getObjectByName('speechBubble');
-  mouth.visible = (isSpeaking || performing) && selected.view === 'front';
+  const frontFacing = selected.view === 'front' || selected.view === 'front-left' || selected.view === 'front-right';
+  mouth.visible = (isSpeaking || performing) && frontFacing;
   correctedEyes.visible = needsEyeCorrection(group.userData.id) && selected.view !== 'back';
-  gaze.visible = (isSpeaking || performing) && selected.view === 'front' && !correctedEyes.visible;
+  gaze.visible = (isSpeaking || performing) && frontFacing && !correctedEyes.visible;
   bubble.visible = isSpeaking;
   if (mouth.visible) drawMouth(mouth, getMouthShape(performing ? Math.floor(performanceBeat * 4 + performance.mouth * 3 + performanceRole.length) : Math.floor(time / 130)), mouth.userData.coverColor);
   if (correctedEyes.visible) drawCorrectedEyes(correctedEyes, group.userData.id, selected.view, isSpeaking ? Math.sin(time / 320 + gazeDirection) * 5 : 0);

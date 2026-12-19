@@ -19,6 +19,8 @@ for (const id of ['gray', 'garnold', 'mr-sun', 'mr-tree', 'mr-fun-computer']) {
 
 assert.deepEqual(selectCharacterView(Math.PI / 2, 0), { view: 'right', flip: false });
 assert.deepEqual(selectCharacterView(-Math.PI / 2, 0), { view: 'left', flip: false });
+assert.deepEqual(selectCharacterView(Math.PI / 4, 0), { view: 'front-right', flip: false });
+assert.deepEqual(selectCharacterView(-Math.PI / 4, 0), { view: 'front-left', flip: false });
 assert.ok(DAY_LENGTH_MS >= 600000, 'day/night cycle must last at least ten minutes');
 assert.equal(isStationaryResident('mr-tree'), true);
 assert.equal(isStationaryResident('garnold'), false);

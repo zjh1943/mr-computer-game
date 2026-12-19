@@ -59,9 +59,9 @@ export function createEngine({ canvas, state, onInteract, onMessage = () => {}, 
     }
     const performanceBeat = getBeatTime();
     setCharacterMotion(player, { moving, performing: playerPerformance.active, performanceBeat, performanceRole: playerPerformance.role, time: now, direction: player.rotation.y, cameraYaw: cameraControl.yaw });
-    town.update(player.position,now);
+    town.update(player.position,now,dayState);
     const taxiRide=town.getTaxiRidePosition();if(taxiRide){player.position.set(taxiRide.x,1.05,taxiRide.z);state.player.x=taxiRide.x;state.player.z=taxiRide.z;}
-    sky.update(dayState, runtime.camera, now);
+    sky.update(dayState, runtime.camera, now, runtime.renderer);
     npcs.update({ time: now, dayState, player, cameraYaw: cameraControl.yaw, performanceBeat });
     cameraControl.update(dt);
     interaction.update();

@@ -14,6 +14,8 @@
   assert.deepEqual(selectCharacterView(Math.PI, 0), { view: 'back', flip: false });
   assert.deepEqual(selectCharacterView(Math.PI / 2, 0), { view: 'right', flip: false });
   assert.deepEqual(selectCharacterView(-Math.PI / 2, 0), { view: 'left', flip: false });
+  assert.deepEqual(selectCharacterView(Math.PI / 4, 0), { view: 'front-right', flip: false });
+  assert.deepEqual(selectCharacterView(-Math.PI / 4, 0), { view: 'front-left', flip: false });
   assert.equal(engineModeForScreen('cover'), 'menu');
   assert.equal(engineModeForScreen('slots'), 'menu');
   assert.equal(engineModeForScreen('world'), 'world');

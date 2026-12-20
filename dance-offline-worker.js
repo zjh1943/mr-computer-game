@@ -1,5 +1,5 @@
 /* Complete, dedicated offline storage for the Sprunki dance entry. */
-const PACK_CACHE='sprunki-dance-offline-20261212-can4',READY_PATH='/__dance_offline_ready';
+const PACK_CACHE='sprunki-dance-offline-20261219-dance-sync4',READY_PATH='/__dance_offline_ready';
 function cacheKey(value){return new URL(value,'https://offline.invalid').pathname;}
 async function rangeResponse(response,header){const match=/^bytes=(\d*)-(\d*)$/.exec(header||'');if(!match)return response;const bytes=await response.arrayBuffer(),size=bytes.byteLength;let start=match[1]?Number(match[1]):Math.max(0,size-Number(match[2])),end=match[1]?(match[2]?Number(match[2]):size-1):size-1;if(start>=size||start>end)return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+size}});end=Math.min(end,size-1);const headers=new Headers(response.headers);headers.delete('Content-Encoding');headers.set('Content-Range',`bytes ${start}-${end}/${size}`);headers.set('Content-Length',String(end-start+1));headers.set('Accept-Ranges','bytes');return new Response(bytes.slice(start,end+1),{status:206,headers});}
 if(typeof module!=='undefined')module.exports={cacheKey,rangeResponse};
@@ -11,7 +11,7 @@ async function completeStatus(cache){const marker=await cache.match(READY_PATH);
 async function savePack(port){const cache=await caches.open(PACK_CACHE),ready=await completeStatus(cache);if(ready){port.postMessage({type:'complete',...ready});return;}
  const response=await fetch('/dance-offline-manifest.json',{cache:'reload'});if(!response.ok)throw Error('离线清单读取失败');const manifest=await response.json();let done=0,next=0;const paths=manifest.assets;
  const worker=async()=>{while(next<paths.length){const path=paths[next++];if(!(await cache.match(path))){const r=await fetch(path,{cache:'reload'});if(!r.ok||r.status===206)throw Error('资源保存失败：'+path);await cache.put(path,r);}done++;port.postMessage({type:'progress',done,total:paths.length,bytes:manifest.bytes});}};
- await Promise.all([worker(),worker(),worker()]);const status={version:manifest.version,songs:manifest.songs,total:paths.length,bytes:manifest.bytes,assets:paths};await cache.put(READY_PATH,new Response(JSON.stringify(status)));port.postMessage({type:'complete',...status});
+ await Promise.all([worker(),worker(),worker()]);const status={version:manifest.version,songs:manifest.songs,total:paths.length,bytes:manifest.bytes,assets:paths};await cache.put(READY_PATH,new Response(JSON.stringify(status)));await Promise.allSettled((await caches.keys()).filter(name=>name.startsWith('sprunki-dance-offline-')&&name!==PACK_CACHE).map(name=>caches.delete(name)));port.postMessage({type:'complete',...status});
 }
 self.addEventListener('message',event=>{const port=event.ports?.[0];if(!port)return;const data=event.data||{};
  if(data.type==='DANCE_STATUS'){event.waitUntil((async()=>{const c=await caches.open(PACK_CACHE),data=await completeStatus(c);port.postMessage(data?{type:'complete',...data}:{type:'missing'});})());}

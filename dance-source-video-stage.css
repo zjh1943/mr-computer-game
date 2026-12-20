@@ -1,0 +1,95 @@
+.dance-source-video-surface{display:none}
+.dance-source-video-media{position:absolute!important;width:100%!important;height:100%!important;opacity:1!important;pointer-events:none!important;inset:0!important;object-fit:contain!important;z-index:0!important}
+/* Only source playback opts in; canonical rhythm stages keep their own art. */
+.dance-source-playback.dance-source-playback .dance-stage {
+  background: #050505 !important;
+  overflow: hidden !important;
+  isolation: isolate;
+}
+.dance-source-playback.dance-source-playback .dance-stage::before,
+.dance-source-playback.dance-source-playback .dance-stage::after {
+  display: none !important;
+}
+
+/* The module paints both performers and its camera into this single surface. */
+.dance-source-playback.dance-source-playback .dance-stage > canvas.dance-source-video-surface {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: fill;
+  transform: none !important;
+  translate: none !important;
+  scale: none !important;
+  rotate: none !important;
+  animation: none !important;
+  transition: none !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 5;
+  pointer-events: none;
+}
+.dance-source-playback.dance-source-playback.dance-source-playback.dance-source-playback .dance-stage :is(.dance-player, .dance-rival, .dance-sky-sun, .dance-spectator, .friend-black-entry, .friend-fnf-hud, .friend-fnf-countdown, .friend-finale-floor, .friend-chorus-crowd),
+.dance-source-playback.dance-source-playback .dance-stage .dance-mobile-world {
+  display: none !important;
+}
+
+/* Source footage already contains its note streams. Keyboard handling is JS. */
+.dance-source-playback.dance-source-playback:not(.dance-mobile-mode):not(.dance-tablet-mode):not(.dance-split-touch) .dance-stage .dance-lanes {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Keep the existing bottom receptors and their touch hit areas above footage. */
+.dance-source-playback.dance-source-playback:is(.dance-mobile-mode, .dance-tablet-mode, .dance-split-touch) .dance-stage .dance-lanes {
+  z-index: 8;
+}
+.dance-source-playback.dance-source-playback .dance-touch-pad,
+.dance-source-playback.dance-source-playback .dance-tablet-pad {
+  z-index: 50;
+}
+
+/* Visually replace the duplicate battle HUD while retaining its accessible text. */
+.dance-source-playback.dance-source-playback > .dance-battle {
+  display: block !important;
+  position: absolute !important;
+  inset: auto !important;
+  width: 1px !important;
+  height: 1px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+}
+
+.dance-source-playback .dance-lanes canvas{opacity:0!important}
+/* Native touch stages keep the same source-canvas height for both sides. */
+.dance-video-adapted.dance-video-adapted.dance-video-adapted.dance-video-adapted:is(.dance-mobile-mode,.dance-tablet-mode) canvas.dance-original {
+  position:absolute!important;
+  left:calc(50% + min(34svh,330px) * var(--source-native-scale,1) * var(--source-native-center-x,0))!important;
+  top:auto!important;
+  bottom:calc(21px - min(34svh,330px) * var(--source-native-scale,1) * var(--source-native-bottom,0))!important;
+  width:auto!important;
+  height:calc(min(34svh,330px) * var(--source-native-scale,1))!important;
+  max-width:none!important;
+  max-height:none!important;
+  translate:0 0!important;
+  transform:translateX(-50%) scaleX(var(--rain-source-flip,1))!important;
+  transform-origin:center bottom!important;
+  object-fit:contain!important;
+}
+
+.dance-video-adapted:is(.dance-mobile-mode,.dance-tablet-mode) .dance-player > small,
+.dance-video-adapted:is(.dance-mobile-mode,.dance-tablet-mode) .dance-rival > div > small{position:absolute!important;left:50%!important;top:auto!important;bottom:0!important;translate:-50% 0!important;white-space:nowrap}

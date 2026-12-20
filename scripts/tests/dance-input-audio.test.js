@@ -3,7 +3,7 @@ const game=require('../../computer-apps'),music=require('../../dance-music');
 test('all playable reference songs leave our movements to actual input',()=>{
  for(const song of music.tracks.filter(t=>t.reference)){
   assert.equal(game.shouldAutoPerformNote(song,{side:'player',hit:true},'play'),false,song.id);
-  assert.equal(game.shouldManuallyPerform(song),true,song.id);
+  assert.equal(game.shouldManuallyPerform(song,{animate:true}),true,song.id);
   assert.equal(game.shouldAutoPerformNote(song,{side:'dad',hit:false},'play'),true);
   assert.equal(game.shouldAutoPerformNote(song,{side:'player',hit:true},'watch'),true);
  }
@@ -40,3 +40,5 @@ test('releasing a second binding leaves the same direction held by the first bin
  const held=game.createDanceKeyboardHolds();held.press('ArrowDown',{lane:1,side:'right'});held.press('KeyS',{lane:1,side:'right'});assert.equal(held.release('KeyS'),null);assert.deepEqual(held.release('ArrowDown'),{lane:1,side:'right'});
  held.press('KeyS',{lane:1,side:'left'});held.press('ArrowDown',{lane:1,side:'right'});assert.deepEqual(held.release('KeyS'),{lane:1,side:'left'});held.clear();assert.equal(held.release('ArrowDown'),null);
 });
+
+test('empty or wrong-time presses never trigger a singing pose',()=>{for(const song of [{reference:true},{videoAdapted:true},{}]){assert.equal(game.shouldManuallyPerform(song,null),false);assert.equal(game.shouldManuallyPerform(song,undefined),false);assert.equal(game.shouldManuallyPerform(song,{animate:true}),true);}});

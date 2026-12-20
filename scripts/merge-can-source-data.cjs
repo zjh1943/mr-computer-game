@@ -15,4 +15,5 @@ for(const video of ['Xp0wclT7zaA']){
  t.sourceAssets=[...new Set([source.background,...entries.flatMap(e=>{const art=source.characters[e.assetId];return art?[art.image,art.icon?.image].filter(Boolean):[];})])];
  console.log(t.name,JSON.stringify(t.sourceCastCoverage));
 }
+require('./configure-dance-source-playback.cjs').apply(data);
 fs.writeFileSync(file,'/* Source video charts and verified original website assets. */\n(()=>{const data='+JSON.stringify(data)+';if(typeof module!=="undefined")module.exports=data;else{Object.assign(window.DanceReferenceData.characters,data.characters);window.DanceVideoData=data;}})();\n');

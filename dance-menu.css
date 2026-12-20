@@ -155,3 +155,7 @@
  .dance-video-adapted:not(.dance-tablet-mode) .dance-stage canvas.dance-original{width:100%!important;height:calc(100% - 24px)!important;max-height:100%!important;object-fit:contain!important;scale:1!important;transform:scaleX(var(--rain-source-flip,1))!important}
  .dance-video-adapted.dance-video-solo-stage:not(.dance-tablet-mode) .dance-stage .dance-player{left:34%!important;right:auto!important}
 }
+.dance-menu .dance-picker-banner{position:relative}
+.dance-menu .dance-picker-banner>.dance-picker-idle{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.dance-menu .dance-picker-banner.has-idle-preview>img[data-preview]{visibility:hidden}
+.dance-menu .dance-menu-cast{display:none!important}

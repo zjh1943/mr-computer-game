@@ -1,0 +1,3271 @@
+{
+  "oi3FTvGrsLA": [
+    {
+      "side": "left",
+      "from": 0,
+      "to": 1.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-00-9a0b6fedfaa8.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 17.45,
+      "verifiedSourceFrame": true,
+      "phase": "yellow-solo",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1.0021038584031812,
+        "x": 2.66088447706706,
+        "y": -0.9026555252152264
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-00.png"
+    },
+    {
+      "side": "right",
+      "from": 0,
+      "to": 1.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-00-a1323b6c828c.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 17.8,
+      "verifiedSourceFrame": true,
+      "phase": "yellow-solo",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": -2.6056782843303325e-15,
+        "y": 8.167031071345299e-16
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-00.png"
+    },
+    {
+      "side": "left",
+      "from": 1.35,
+      "to": 8.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-01-c480b5657837.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 22.95,
+      "verifiedSourceFrame": true,
+      "phase": "tan",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.91492452812268,
+        "x": 14.808043084459527,
+        "y": 35.48050716713979
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-01.png"
+    },
+    {
+      "side": "right",
+      "from": 1.35,
+      "to": 8.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-01-e9e73018f49b.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 20,
+      "verifiedSourceFrame": true,
+      "phase": "tan",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-01.png"
+    },
+    {
+      "side": "left",
+      "from": 8.45,
+      "to": 15.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-02-812ba9e23374.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 29.75,
+      "verifiedSourceFrame": true,
+      "phase": "yellow",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9765682952842819,
+        "x": -28.07202825175311,
+        "y": 6.965888547476566
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-02.png"
+    },
+    {
+      "side": "right",
+      "from": 8.45,
+      "to": 15.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-02-23f5bf6443e4.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 27.1,
+      "verifiedSourceFrame": true,
+      "phase": "yellow",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-02.png"
+    },
+    {
+      "side": "left",
+      "from": 15.45,
+      "to": 29.65,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-03-5ca9ffd9cd7a.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 40.31667,
+      "verifiedSourceFrame": true,
+      "phase": "gray",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9530518088609434,
+        "x": -16.149407137613778,
+        "y": 13.883854715049258
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-03.png"
+    },
+    {
+      "side": "right",
+      "from": 15.45,
+      "to": 29.65,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-03-5528e3a4f6ec.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 34.1,
+      "verifiedSourceFrame": true,
+      "phase": "gray",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-03.png"
+    },
+    {
+      "side": "left",
+      "from": 29.65,
+      "to": 43.75,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-04-d41226ccaee8.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 54.55,
+      "verifiedSourceFrame": true,
+      "phase": "sun",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9610209847705693,
+        "x": 20.542218858852614,
+        "y": 13.700148426178213
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-04.png"
+    },
+    {
+      "side": "right",
+      "from": 29.65,
+      "to": 43.75,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-04-41a60422f09a.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 48.3,
+      "verifiedSourceFrame": true,
+      "phase": "sun",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-04.png"
+    },
+    {
+      "side": "left",
+      "from": 43.75,
+      "to": 57.85,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-05-db9cac8ff53b.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 68.68333,
+      "verifiedSourceFrame": true,
+      "phase": "cyan",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9373433461834652,
+        "x": -220.25007919029818,
+        "y": 31.616112462070085
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-05.png"
+    },
+    {
+      "side": "right",
+      "from": 43.75,
+      "to": 57.85,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-05-3467e8340b38.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 62.4,
+      "verifiedSourceFrame": true,
+      "phase": "cyan",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-05.png"
+    },
+    {
+      "side": "left",
+      "from": 57.85,
+      "to": 71.95,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-06-0f522b5f7b71.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 82.78333,
+      "verifiedSourceFrame": true,
+      "phase": "robot",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1.216311437926668,
+        "x": -349.61207424202195,
+        "y": -43.820866966959855
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-06.png"
+    },
+    {
+      "side": "right",
+      "from": 57.85,
+      "to": 71.95,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-06-55d535c083f9.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 76.5,
+      "verifiedSourceFrame": true,
+      "phase": "robot",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-06.png"
+    },
+    {
+      "side": "left",
+      "from": 71.95,
+      "to": 86.05,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-07-f9cceb68eb42.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 96.78333,
+      "verifiedSourceFrame": true,
+      "phase": "red",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9774260681401905,
+        "x": 41.513027755934694,
+        "y": 6.942250928342653
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-07.png"
+    },
+    {
+      "side": "right",
+      "from": 71.95,
+      "to": 86.05,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-07-4e7bf0adf0bd.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 90.6,
+      "verifiedSourceFrame": true,
+      "phase": "red",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-07.png"
+    },
+    {
+      "side": "left",
+      "from": 86.05,
+      "to": 93.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-08-a13d05568529.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 107.68333,
+      "verifiedSourceFrame": true,
+      "phase": "pink",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9918349584147284,
+        "x": -236.44073412667842,
+        "y": 3.447384599944741
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-08.png"
+    },
+    {
+      "side": "right",
+      "from": 86.05,
+      "to": 93.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-08-37b963256134.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 104.7,
+      "verifiedSourceFrame": true,
+      "phase": "pink",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-08.png"
+    },
+    {
+      "side": "left",
+      "from": 93.15,
+      "to": 100.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-09-8aa67280eb7d.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 114.45,
+      "verifiedSourceFrame": true,
+      "phase": "gray-yellow-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9792632493351626,
+        "x": -1.824164343522951,
+        "y": 5.3117765591289166
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-09.png"
+    },
+    {
+      "side": "right",
+      "from": 93.15,
+      "to": 100.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-09-e0f7c8e3e7b5.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 111.8,
+      "verifiedSourceFrame": true,
+      "phase": "gray-yellow-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": -2.2193651051847154e-15,
+        "y": 9.073299425438955e-16
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-09.png"
+    },
+    {
+      "side": "left",
+      "from": 100.15,
+      "to": 114.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-10-cae23a5aeaee.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 124.98333,
+      "verifiedSourceFrame": true,
+      "phase": "tan-sun-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9707996681111435,
+        "x": -29.230301503467025,
+        "y": 8.704500446584943
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-10.png"
+    },
+    {
+      "side": "right",
+      "from": 100.15,
+      "to": 114.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-10-d995ef2501c8.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 118.8,
+      "verifiedSourceFrame": true,
+      "phase": "tan-sun-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-10.png"
+    },
+    {
+      "side": "left",
+      "from": 114.35,
+      "to": 128.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-11-b1c9d7193fb7.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 139.25,
+      "verifiedSourceFrame": true,
+      "phase": "cyan-robot-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9730687389041068,
+        "x": 6.283195479159994,
+        "y": 7.641788370675171
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-11.png"
+    },
+    {
+      "side": "right",
+      "from": 114.35,
+      "to": 128.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-11-c15a2cfab9f9.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 133,
+      "verifiedSourceFrame": true,
+      "phase": "cyan-robot-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-11.png"
+    },
+    {
+      "side": "left",
+      "from": 128.45,
+      "to": 135.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-12-75b88b2f16ee.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 149.98333,
+      "verifiedSourceFrame": true,
+      "phase": "purple",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9928912393713765,
+        "x": -218.87578391440724,
+        "y": 14.641405096162389
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-12.png"
+    },
+    {
+      "side": "right",
+      "from": 128.45,
+      "to": 135.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-12-9f11e224c27c.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 147.1,
+      "verifiedSourceFrame": true,
+      "phase": "purple",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-12.png"
+    },
+    {
+      "side": "left",
+      "from": 135.45,
+      "to": 142.55,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-13-5adf3e2e19db.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 156.78333,
+      "verifiedSourceFrame": true,
+      "phase": "orange",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9093409360595333,
+        "x": -206.81703908521703,
+        "y": 21.975325893219228
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-13.png"
+    },
+    {
+      "side": "right",
+      "from": 135.45,
+      "to": 142.55,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-13-6c581cc3163d.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 154.1,
+      "verifiedSourceFrame": true,
+      "phase": "orange",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-13.png"
+    },
+    {
+      "side": "left",
+      "from": 142.55,
+      "to": 156.75,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-14-fa839aa07059.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 167.38333,
+      "verifiedSourceFrame": true,
+      "phase": "white",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9664986681902602,
+        "x": -28.75657490808383,
+        "y": 9.156776365526579
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-14.png"
+    },
+    {
+      "side": "right",
+      "from": 142.55,
+      "to": 156.75,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-14-86a6ae99bbbb.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 161.2,
+      "verifiedSourceFrame": true,
+      "phase": "white",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-14.png"
+    },
+    {
+      "side": "left",
+      "from": 156.75,
+      "to": 170.75,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-15-b4c50727fcf3.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 181.25,
+      "verifiedSourceFrame": true,
+      "phase": "tree",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-15.png"
+    },
+    {
+      "side": "right",
+      "from": 156.75,
+      "to": 170.75,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-15-4c33ff7b4f2e.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 175.4,
+      "verifiedSourceFrame": true,
+      "phase": "tree",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 1.2527268308094897e-15,
+        "y": -2.948661599754889e-15
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-15.png"
+    },
+    {
+      "side": "left",
+      "from": 170.75,
+      "to": 184.85,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-16-a3d668215052.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 195.75,
+      "verifiedSourceFrame": true,
+      "phase": "black",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-16.png"
+    },
+    {
+      "side": "right",
+      "from": 170.75,
+      "to": 184.85,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-16-98ed9384aa72.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 189.4,
+      "verifiedSourceFrame": true,
+      "phase": "black",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-16.png"
+    },
+    {
+      "side": "left",
+      "from": 184.85,
+      "to": 199.05,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-17-f15fc8910f28.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 209.85,
+      "verifiedSourceFrame": true,
+      "phase": "computer",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.8945189997598849,
+        "x": 126.94703220200974,
+        "y": 40.27479237798344
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-17.png"
+    },
+    {
+      "side": "right",
+      "from": 184.85,
+      "to": 199.05,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-17-8e4037a81ed7.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 203.5,
+      "verifiedSourceFrame": true,
+      "phase": "computer",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-17.png"
+    },
+    {
+      "side": "left",
+      "from": 199.05,
+      "to": 213.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-18-187f78dba271.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 223.81667,
+      "verifiedSourceFrame": true,
+      "phase": "green",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9356595521949563,
+        "x": -104.52501348224689,
+        "y": -169.92851060551234
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-18.png"
+    },
+    {
+      "side": "right",
+      "from": 199.05,
+      "to": 213.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-18-ba3cabf6bc08.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 217.7,
+      "verifiedSourceFrame": true,
+      "phase": "green",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-18.png"
+    },
+    {
+      "side": "left",
+      "from": 213.15,
+      "to": 220.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-19-c1269db665b6.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 234.71667,
+      "verifiedSourceFrame": true,
+      "phase": "blue",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-19.png"
+    },
+    {
+      "side": "right",
+      "from": 213.15,
+      "to": 220.15,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-19-03450482c0d9.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 231.8,
+      "verifiedSourceFrame": true,
+      "phase": "blue",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-19.png"
+    },
+    {
+      "side": "left",
+      "from": 220.15,
+      "to": 227.25,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-20-d6f90b1e393d.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 241.48333,
+      "verifiedSourceFrame": true,
+      "phase": "white-orange-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9450999828713813,
+        "x": 26.532749691955015,
+        "y": 15.450282379284596
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-20.png"
+    },
+    {
+      "side": "right",
+      "from": 220.15,
+      "to": 227.25,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-20-b631e7cc25bd.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 238.8,
+      "verifiedSourceFrame": true,
+      "phase": "white-orange-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-20.png"
+    },
+    {
+      "side": "left",
+      "from": 227.25,
+      "to": 241.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-21-3c22af20a499.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 252.01667,
+      "verifiedSourceFrame": true,
+      "phase": "purple-tree-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.995360275525612,
+        "x": -44.4695061692335,
+        "y": -0.5666047950369717
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-21.png"
+    },
+    {
+      "side": "right",
+      "from": 227.25,
+      "to": 241.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-21-b607223e3438.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 245.9,
+      "verifiedSourceFrame": true,
+      "phase": "purple-tree-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-21.png"
+    },
+    {
+      "side": "left",
+      "from": 241.35,
+      "to": 255.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-22-6b93602fc12c.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 265.98333,
+      "verifiedSourceFrame": true,
+      "phase": "black-computer-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 0.9294519362999712,
+        "x": -179.02176132335708,
+        "y": 20.023164621418093
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-22.png"
+    },
+    {
+      "side": "right",
+      "from": 241.35,
+      "to": 255.45,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-22-3a7e5bc764c0.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 260,
+      "verifiedSourceFrame": true,
+      "phase": "black-computer-pair",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 5.384469317479898e-16,
+        "y": 7.099908653291376e-17
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-22.png"
+    },
+    {
+      "side": "left",
+      "from": 255.45,
+      "to": 261.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-dad-23-e35516ad8eea.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 273.48333,
+      "verifiedSourceFrame": true,
+      "phase": "computer-finale",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1.1103557951429517,
+        "x": -47.20307608180738,
+        "y": -26.48408835946624
+      },
+      "clipRect": {
+        "x": 0,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-dad-23.png"
+    },
+    {
+      "side": "right",
+      "from": 255.45,
+      "to": 261.35,
+      "file": "./assets/dance-video/source-idle/oi3FTvGrsLA-player-23-d5448ba5558c.png",
+      "rect": {
+        "x": 0,
+        "y": 90,
+        "width": 854,
+        "height": 355
+      },
+      "sourceTime": 274.1,
+      "verifiedSourceFrame": true,
+      "phase": "computer-finale",
+      "notes": "Unmodified rectangular source pixels; includes source background/HUD. Source camera can clip actors; not a clean composite.",
+      "camera": {
+        "scale": 1,
+        "x": 0,
+        "y": 0
+      },
+      "clipRect": {
+        "x": 427,
+        "y": 90,
+        "width": 427,
+        "height": 355
+      },
+      "sourceRawName": "oi3FTvGrsLA-player-23.png"
+    }
+  ],
+  "CWK0QuJANsk": [
+    {
+      "side": "left",
+      "from": 0,
+      "to": 11.0667,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-00-3ac856bb032e.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 10,
+      "character": "can-funki-wenda",
+      "neutralMargin": 0.783,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6055197369375981,
+        "x": -183.39458237214248,
+        "y": -143.62280828463753
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "selectionReason": "Opening performer resting at video10s, avoiding the recorded GO overlay around1s",
+      "sourceRawName": "CWK0QuJANsk-dad-00.png"
+    },
+    {
+      "side": "left",
+      "from": 11.0667,
+      "to": 20.9333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-01-7a79f8a47e0e.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 14.066666666666666,
+      "character": "can-simon",
+      "neutralMargin": 0.497,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.602003303173478,
+        "x": -160.31929820505826,
+        "y": -141.15247927130685
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-01.png"
+    },
+    {
+      "side": "left",
+      "from": 20.9333,
+      "to": 29.9333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-02-70b3d97e4c44.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 26.633333333333333,
+      "character": "can-oren",
+      "neutralMargin": 1.917,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6011289851163025,
+        "x": -179.82939900145664,
+        "y": -140.6296457480175
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-02.png"
+    },
+    {
+      "side": "left",
+      "from": 29.9333,
+      "to": 39.7333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-03-64b762a5699a.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 35.93333333333333,
+      "character": "can-brud",
+      "neutralMargin": 1.65,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.600954662471031,
+        "x": -173.91930885953627,
+        "y": -141.14735472251613
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-03.png"
+    },
+    {
+      "side": "left",
+      "from": 39.7333,
+      "to": 49.8,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-04-374af23e8210.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 45.733333333333334,
+      "character": "can-tunner",
+      "neutralMargin": 1.683,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6009382416595599,
+        "x": -170.37003196180757,
+        "y": -141.2526288669586
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-04.png"
+    },
+    {
+      "side": "left",
+      "from": 49.8,
+      "to": 57.2,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-05-9cc279fa2622.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 53,
+      "character": "can-durple",
+      "neutralMargin": 0.497,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6009287005483268,
+        "x": -140.81957265055198,
+        "y": -139.83273512672287
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-05.png"
+    },
+    {
+      "side": "left",
+      "from": 57.2,
+      "to": 63.3333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-06-6b41116d856b.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 61.2,
+      "character": "can-gray",
+      "neutralMargin": -0.417,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6040005839714094,
+        "x": -190.15904127671496,
+        "y": -142.64637302784874
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-06.png"
+    },
+    {
+      "side": "left",
+      "from": 63.3333,
+      "to": 72.9333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-07-a922ca5e4b1e.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 69.23333333333333,
+      "character": "can-funky-jevin",
+      "neutralMargin": 1.497,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6004851073371226,
+        "x": -183.50482430171544,
+        "y": -140.42168763325677
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-07.png"
+    },
+    {
+      "side": "left",
+      "from": 72.9333,
+      "to": 82.1333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-08-d22c1ad1da74.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 79.03333333333333,
+      "character": "can-sky",
+      "neutralMargin": 1.75,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6008285296329204,
+        "x": -171.34810906263831,
+        "y": -140.5783799116757
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-08.png"
+    },
+    {
+      "side": "left",
+      "from": 82.1333,
+      "to": 86.9333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-09-3a0f23b55fff.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 85.13333333333334,
+      "character": "can-funky-vineria",
+      "neutralMargin": 0.417,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6008978550333138,
+        "x": -175.89002425960135,
+        "y": -140.83167599370074
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-09.png"
+    },
+    {
+      "side": "left",
+      "from": 86.9333,
+      "to": 105,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-dad-10-0537ab83b0ed.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 103.8,
+      "character": "can-simon",
+      "neutralMargin": 2.93,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6008557612702798,
+        "x": -193.65401174818717,
+        "y": -140.87948236703707
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-dad-10.png"
+    },
+    {
+      "side": "right",
+      "from": 0,
+      "to": 13.6,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-00-b9c52c6235b6.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 0.9,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 1.417,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6005960413715373,
+        "x": -56.44031182619818,
+        "y": -134.1153691091042
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-00.png"
+    },
+    {
+      "side": "right",
+      "from": 13.6,
+      "to": 22.2667,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-01-b4624a18425a.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 18.5,
+      "character": "video-art-broken-gray",
+      "neutralMargin": -0.017,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6084772320557589,
+        "x": -176.4815029234508,
+        "y": -145.5462486358605
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-01.png"
+    },
+    {
+      "side": "right",
+      "from": 22.2667,
+      "to": 34,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-02-af240a2e8d85.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 31.566666666666666,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 1.033,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6048513183148484,
+        "x": -64.81446216398176,
+        "y": -140.90115418743028
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-02.png"
+    },
+    {
+      "side": "right",
+      "from": 34,
+      "to": 44,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-03-13f14406d7ee.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 41.1,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 1.33,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6006535796416579,
+        "x": -65.16313114185195,
+        "y": -138.72228513547813
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-03.png"
+    },
+    {
+      "side": "right",
+      "from": 44,
+      "to": 52.2667,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-04-37b3087a5071.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 50.3,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 0.65,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6020306387563927,
+        "x": -92.46857391987088,
+        "y": -140.33437010263026
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-04.png"
+    },
+    {
+      "side": "right",
+      "from": 52.2667,
+      "to": 57.8,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-05-cf04e5d186de.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 54.766666666666666,
+      "character": "video-art-broken-gray",
+      "neutralMargin": -0.237,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6090523332881961,
+        "x": -157.97510948720642,
+        "y": -145.04736808993079
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-05.png"
+    },
+    {
+      "side": "right",
+      "from": 57.8,
+      "to": 67.2,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-06-39b0342162a4.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 64.7,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 1.097,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6068042997459951,
+        "x": -67.73711140015499,
+        "y": -142.118702704009
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-06.png"
+    },
+    {
+      "side": "right",
+      "from": 67.2,
+      "to": 77.0667,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-07-734df1ef396f.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 73.8,
+      "character": "can-funky-jevin-horror",
+      "neutralMargin": 1.88,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6014497120338448,
+        "x": -86.6932459767397,
+        "y": -139.56645889661817
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-07.png"
+    },
+    {
+      "side": "right",
+      "from": 77.0667,
+      "to": 84.6,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-08-13de7d895c80.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 82.76666666666667,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 0.483,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6008267660209504,
+        "x": -69.37827137646799,
+        "y": -138.7053642340816
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-08.png"
+    },
+    {
+      "side": "right",
+      "from": 84.6,
+      "to": 89.3333,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-09-3d9232beafab.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 87.6,
+      "character": "can-funky-vineria-horror",
+      "neutralMargin": 0.417,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6011039461413485,
+        "x": -74.36557891411096,
+        "y": -139.18134615042516
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-09.png"
+    },
+    {
+      "side": "right",
+      "from": 89.3333,
+      "to": 105,
+      "file": "./assets/dance-video/source-idle/CWK0QuJANsk-player-10-f8277573d578.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 103.8,
+      "character": "video-art-broken-gray",
+      "neutralMargin": 2.93,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6008557612702798,
+        "x": -193.65401174818717,
+        "y": -140.87948236703707
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "CWK0QuJANsk-player-10.png"
+    }
+  ],
+  "viyK3zCJzkM": [
+    {
+      "side": "left",
+      "from": 0,
+      "to": 11.1333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-00-7cf2fc7ff4ed.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 10,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 0.817,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6065570752291111,
+        "x": -135.1021872369019,
+        "y": -142.38537554979885
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "selectionReason": "Opening performer resting at video10s, avoiding the recorded GO overlay around1s",
+      "sourceRawName": "viyK3zCJzkM-dad-00.png"
+    },
+    {
+      "side": "left",
+      "from": 11.1333,
+      "to": 20.9333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-01-bc65a4954ec2.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 14.133333333333333,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 0.497,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6016583255843857,
+        "x": -118.33994454583117,
+        "y": -139.62186441167518
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-01.png"
+    },
+    {
+      "side": "left",
+      "from": 20.9333,
+      "to": 29.9333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-02-5be87c217103.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 26.733333333333334,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 2.03,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6010046947293602,
+        "x": -146.76979161753684,
+        "y": -138.5507839769332
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-02.png"
+    },
+    {
+      "side": "left",
+      "from": 29.9333,
+      "to": 39.7333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-03-102c9141560b.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 35.93333333333333,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 1.683,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6010120574350164,
+        "x": -135.88023510441332,
+        "y": -138.99611400952665
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-03.png"
+    },
+    {
+      "side": "left",
+      "from": 39.7333,
+      "to": 49.8667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-04-03a19f8c2203.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 45.733333333333334,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 1.63,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6008975689621501,
+        "x": -144.08435008315644,
+        "y": -138.7186916418546
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-04.png"
+    },
+    {
+      "side": "left",
+      "from": 49.8667,
+      "to": 57.2667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-05-fec6d84ca90a.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 52.96666666666667,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 0.397,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6009807060651019,
+        "x": -128.29644590233147,
+        "y": -138.74637246341922
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-05.png"
+    },
+    {
+      "side": "left",
+      "from": 57.2667,
+      "to": 63.4667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-06-831cc2a8d04f.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 57.56666666666667,
+      "character": "video-art-tv-oren",
+      "neutralMargin": -0.403,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6037715482946324,
+        "x": -99.33758609688552,
+        "y": -140.4869356353931
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-06.png"
+    },
+    {
+      "side": "left",
+      "from": 63.4667,
+      "to": 72.9333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-07-3304257478a2.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 69.36666666666666,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 1.5,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6007888669938943,
+        "x": -125.83095937088288,
+        "y": -138.87913633801602
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-07.png"
+    },
+    {
+      "side": "left",
+      "from": 72.9333,
+      "to": 82.2,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-08-7d8b51ab22ed.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 79.23333333333333,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 1.897,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6004380347943556,
+        "x": -136.27612100813207,
+        "y": -138.36225063369923
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-08.png"
+    },
+    {
+      "side": "left",
+      "from": 82.2,
+      "to": 87,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-09-fa2e34585a3e.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 85.2,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 0.417,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6011002325412748,
+        "x": -127.11528284121903,
+        "y": -139.3022734185977
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-09.png"
+    },
+    {
+      "side": "left",
+      "from": 87,
+      "to": 105,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-dad-10-b09d15496e98.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 103.8,
+      "character": "video-art-tv-oren",
+      "neutralMargin": 2.863,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6011575554491555,
+        "x": -154.75560648060159,
+        "y": -139.1492683999907
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-dad-10.png"
+    },
+    {
+      "side": "right",
+      "from": 0,
+      "to": 13.5333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-00-81c47fd72250.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 0.9,
+      "character": "can-oren-player",
+      "neutralMargin": 2.683,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6005419647793212,
+        "x": -55.94955021304654,
+        "y": -133.85200507860094
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-00.png"
+    },
+    {
+      "side": "right",
+      "from": 13.5333,
+      "to": 22.2,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-01-7254c717dd66.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 16.033333333333335,
+      "character": "can-raddy-player",
+      "neutralMargin": -0.1,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6094189876818765,
+        "x": -142.3835166954453,
+        "y": -143.9782094755862
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-01.png"
+    },
+    {
+      "side": "right",
+      "from": 22.2,
+      "to": 34,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-02-e95eacb8732c.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 31.6,
+      "character": "can-funbot-player",
+      "neutralMargin": 1.083,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.605405765354681,
+        "x": -64.48709347757483,
+        "y": -141.7446004791369
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-02.png"
+    },
+    {
+      "side": "right",
+      "from": 34,
+      "to": 43.8667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-03-e78d2fa22e15.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 41.2,
+      "character": "can-gray-player",
+      "neutralMargin": 1.35,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6001373491201853,
+        "x": -61.646800264826446,
+        "y": -138.64677698766033
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-03.png"
+    },
+    {
+      "side": "right",
+      "from": 43.8667,
+      "to": 52.3333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-04-4171da6ee0a4.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 50.36666666666667,
+      "character": "can-simon",
+      "neutralMargin": 0.683,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.602507113061529,
+        "x": -85.22860493773207,
+        "y": -139.67457719891138
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-04.png"
+    },
+    {
+      "side": "right",
+      "from": 52.3333,
+      "to": 57.8667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-05-70b13bc12a04.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 54.833333333333336,
+      "character": "can-brud-player",
+      "neutralMargin": -0.203,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.608624158094221,
+        "x": -144.00926625791115,
+        "y": -143.52119369452137
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-05.png"
+    },
+    {
+      "side": "right",
+      "from": 57.8667,
+      "to": 67.2667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-06-b701104c67c9.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 64.76666666666667,
+      "character": "can-clukr-player",
+      "neutralMargin": 1.063,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6065852670162292,
+        "x": -65.35514386693363,
+        "y": -141.9095615700778
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-06.png"
+    },
+    {
+      "side": "right",
+      "from": 67.2667,
+      "to": 77.1333,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-07-e5d4ed310b4c.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 74.26666666666667,
+      "character": "can-sky-player",
+      "neutralMargin": 1.517,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6007021216381488,
+        "x": -63.51818400441331,
+        "y": -138.43259438043242
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-07.png"
+    },
+    {
+      "side": "right",
+      "from": 77.1333,
+      "to": 84.6667,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-08-a9cb0fad1843.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 82.73333333333333,
+      "character": "can-durple-player",
+      "neutralMargin": 0.497,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6009795579069704,
+        "x": -67.59471432988673,
+        "y": -139.13875893583915
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-08.png"
+    },
+    {
+      "side": "right",
+      "from": 84.6667,
+      "to": 89.4,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-09-2503acc58ab5.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 87.66666666666667,
+      "character": "can-tunner-player",
+      "neutralMargin": 0.417,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6010857728270611,
+        "x": -67.83193086716153,
+        "y": -138.8143232532348
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-09.png"
+    },
+    {
+      "side": "right",
+      "from": 89.4,
+      "to": 105,
+      "file": "./assets/dance-video/source-idle/viyK3zCJzkM-player-10-7cff2c19dfc5.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 103.8,
+      "character": "can-funki-wenda",
+      "neutralMargin": 2.863,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6011575554491555,
+        "x": -154.75560648060159,
+        "y": -139.1492683999907
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "viyK3zCJzkM-player-10.png"
+    }
+  ],
+  "Xp0wclT7zaA": [
+    {
+      "side": "left",
+      "from": 0,
+      "to": 11.1,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-00-cf8be5421062.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 10,
+      "character": "can-newphase-oren",
+      "neutralMargin": 0.8,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6063713199960385,
+        "x": -173.95963492376066,
+        "y": -142.45480833160664
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "selectionReason": "Opening performer resting at video10s, avoiding the recorded GO overlay around1s",
+      "sourceRawName": "Xp0wclT7zaA-dad-00.png"
+    },
+    {
+      "side": "left",
+      "from": 11.1,
+      "to": 20.933333333333334,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-01-6082ffa90689.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 14.1,
+      "character": "can-newphase-lime",
+      "neutralMargin": 0.48,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6021927817909483,
+        "x": -146.99047139906955,
+        "y": -139.8838814924511
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-01.png"
+    },
+    {
+      "side": "left",
+      "from": 20.933333333333334,
+      "to": 29.933333333333334,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-02-320655fbce36.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 26.633333333333333,
+      "character": "can-newphase-durple",
+      "neutralMargin": 1.936,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6010566327760231,
+        "x": -174.69265383497407,
+        "y": -138.80965273283118
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-02.png"
+    },
+    {
+      "side": "left",
+      "from": 29.933333333333334,
+      "to": 39.7,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-03-fcef1e7547ae.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 35.93333333333333,
+      "character": "can-newphase-computer",
+      "neutralMargin": 1.659,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6013130360285986,
+        "x": -177.6875760003527,
+        "y": -139.10042741349682
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-03.png"
+    },
+    {
+      "side": "left",
+      "from": 39.7,
+      "to": 49.86666666666667,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-04-71f439dbd6b0.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 45.8,
+      "character": "can-newphase-gray",
+      "neutralMargin": 1.638,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6010073102099293,
+        "x": -159.78079571651796,
+        "y": -138.5611823477274
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-04.png"
+    },
+    {
+      "side": "left",
+      "from": 49.86666666666667,
+      "to": 57.266666666666666,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-05-7d5767807e59.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 52.96666666666667,
+      "character": "can-funky-jevin",
+      "neutralMargin": 0.424,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6014971160971032,
+        "x": -154.76744937827152,
+        "y": -139.1747022353481
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-05.png"
+    },
+    {
+      "side": "left",
+      "from": 57.266666666666666,
+      "to": 63.4,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-06-8cf13ae9304d.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 58.766666666666666,
+      "character": "can-funki-wenda",
+      "neutralMargin": -0.405,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.604351018002124,
+        "x": -63.7694602757239,
+        "y": -140.95971833449957
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-06.png"
+    },
+    {
+      "side": "left",
+      "from": 63.4,
+      "to": 72.93333333333334,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-07-d30c9cc4d913.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 69.3,
+      "character": "can-newphase-brud",
+      "neutralMargin": 1.523,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6007606929203001,
+        "x": -176.14843713063908,
+        "y": -138.84413298927052
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-07.png"
+    },
+    {
+      "side": "left",
+      "from": 72.93333333333334,
+      "to": 82.13333333333334,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-08-37172f721402.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 79.03333333333333,
+      "character": "can-newphase-simon",
+      "neutralMargin": 1.721,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6010580843830013,
+        "x": -170.63390149788762,
+        "y": -139.15538696237937
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-08.png"
+    },
+    {
+      "side": "left",
+      "from": 82.13333333333334,
+      "to": 86.93333333333334,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-09-261708acec38.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 85.13333333333334,
+      "character": "can-newphase-funbot",
+      "neutralMargin": 0.436,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6012099547644635,
+        "x": -159.07134411155315,
+        "y": -139.00450203885322
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-09.png"
+    },
+    {
+      "side": "left",
+      "from": 86.93333333333334,
+      "to": 105,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-dad-10-cf9bb5d1f350.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 103.8,
+      "character": "can-newphase-tunner",
+      "neutralMargin": 2.906,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6007871480038717,
+        "x": -184.2013625348161,
+        "y": -138.6337258115441
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 0,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-dad-10.png"
+    },
+    {
+      "side": "right",
+      "from": 0,
+      "to": 13.566666666666666,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-00-792785f43251.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 0.9,
+      "character": "can-funki-wenda",
+      "neutralMargin": 1.415,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6003041715905505,
+        "x": -55.79702982777273,
+        "y": -134.0409175249293
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-00.png"
+    },
+    {
+      "side": "right",
+      "from": 13.566666666666666,
+      "to": 22.133333333333333,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-01-d83e20d44847.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 18.466666666666665,
+      "character": "can-newphase-simon-player",
+      "neutralMargin": -0.105,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6102475909795422,
+        "x": -179.24733485366033,
+        "y": -145.13255202558875
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-01.png"
+    },
+    {
+      "side": "right",
+      "from": 22.133333333333333,
+      "to": 34,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-02-151647d45542.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 31.533333333333335,
+      "character": "can-newphase-brud-player",
+      "neutralMargin": 1.067,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6068440861373161,
+        "x": -67.03246129054233,
+        "y": -142.82823071490077
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-02.png"
+    },
+    {
+      "side": "right",
+      "from": 34,
+      "to": 43.833333333333336,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-03-6642400de9e0.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 41.1,
+      "character": "can-newphase-funbot-player",
+      "neutralMargin": 1.326,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.60056067973415,
+        "x": -66.00883275641435,
+        "y": -138.29987476665735
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-03.png"
+    },
+    {
+      "side": "right",
+      "from": 43.833333333333336,
+      "to": 52.3,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-04-d988619069e6.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 50.333333333333336,
+      "character": "can-newphase-tunner-player",
+      "neutralMargin": 0.644,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6023027494008422,
+        "x": -90.84123904341222,
+        "y": -139.49611994800105
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-04.png"
+    },
+    {
+      "side": "right",
+      "from": 52.3,
+      "to": 57.833333333333336,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-05-5e94d2648dad.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 54.8,
+      "character": "can-funky-vineria",
+      "neutralMargin": -0.205,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6091540580624373,
+        "x": -181.36647836567334,
+        "y": -144.282930341982
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-05.png"
+    },
+    {
+      "side": "right",
+      "from": 57.833333333333336,
+      "to": 67.23333333333333,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-06-0c6050df3db1.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 64.73333333333333,
+      "character": "can-newphase-oren-player",
+      "neutralMargin": 1.113,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.606845432031459,
+        "x": -66.80891632216537,
+        "y": -142.21642677442003
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-06.png"
+    },
+    {
+      "side": "right",
+      "from": 67.23333333333333,
+      "to": 77.06666666666666,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-07-31ba44b1aef4.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 74.23333333333333,
+      "character": "can-newphase-lime-player",
+      "neutralMargin": 1.513,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6011110135975837,
+        "x": -69.24583918845802,
+        "y": -138.66260874364096
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-07.png"
+    },
+    {
+      "side": "right",
+      "from": 77.06666666666666,
+      "to": 84.6,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-08-73616208d379.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 82.76666666666667,
+      "character": "can-newphase-computer-player",
+      "neutralMargin": 0.518,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6009235575217837,
+        "x": -70.34566519238778,
+        "y": -138.43765316694905
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-08.png"
+    },
+    {
+      "side": "right",
+      "from": 84.6,
+      "to": 89.4,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-09-2c68298c1646.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 87.6,
+      "character": "can-newphase-gray-player",
+      "neutralMargin": 0.442,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.600875039301454,
+        "x": -73.88559548240171,
+        "y": -138.70642962696638
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-09.png"
+    },
+    {
+      "side": "right",
+      "from": 89.4,
+      "to": 105,
+      "file": "./assets/dance-video/source-idle/Xp0wclT7zaA-player-10-f0000c0953d5.png",
+      "rect": {
+        "x": 0,
+        "y": 103,
+        "width": 854,
+        "height": 351
+      },
+      "sourceTime": 103.8,
+      "character": "can-funky-jevin",
+      "neutralMargin": 2.872,
+      "verifiedSourceFrame": true,
+      "camera": {
+        "scale": 0.6007871480038717,
+        "x": -184.2013625348161,
+        "y": -138.6337258115441
+      },
+      "cleanedSourceOverlay": true,
+      "clipRect": {
+        "x": 427,
+        "y": 103,
+        "width": 427,
+        "height": 351
+      },
+      "sourceRawName": "Xp0wclT7zaA-player-10.png"
+    }
+  ]
+}

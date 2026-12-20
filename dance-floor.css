@@ -1,0 +1,23 @@
+.dance-floor-entry{position:absolute;right:12px;top:54px;z-index:11001;border:1px solid #8deed0!important;background:#153b3b!important;color:#eafff8!important;box-shadow:0 0 14px #74e5bf25;padding:8px 14px;border-radius:8px;font:16px system-ui,sans-serif}
+.dance-floor-sensor{position:absolute;right:12px;top:54px;z-index:11001;background:#153b3b;color:#eafff8;padding:8px 14px;border:1px solid #8deed0;border-radius:8px}
+.dance-floor-sensor[hidden]{display:none!important}
+.dance-fullscreen-toggle{position:absolute;right:12px;top:10px;z-index:11001;padding:8px 14px;border:1px solid #bdebe1;border-radius:8px;background:#173b3be8;color:#fff}
+.dance-floor-start{position:absolute;left:50%;top:39%;transform:translateX(-50%);z-index:90;padding:12px 22px;border:1px solid #a4f1d7;border-radius:10px;background:#143b38ec;color:#f3fffc;font:18px system-ui,sans-serif}
+.dance-cinematic>.dance-floor-start:not([hidden]){display:block!important;visibility:visible!important;pointer-events:auto!important}
+.dance-floor-start[hidden],.dance-menu-open>.dance-floor-start,.dance-cinematic:has(.dance-round-result:not([hidden]))>.dance-floor-start{display:none!important}
+.dance-cinematic>.dance-fullscreen-toggle,.dance-menu-open>.dance-fullscreen-toggle{display:block!important;visibility:visible!important;pointer-events:auto!important}
+.dance-cinematic>.dance-floor-sensor:not([hidden]),.dance-menu-open>.dance-floor-sensor:not([hidden]){display:block!important;visibility:visible!important;pointer-events:auto!important}
+.dance-cinematic>.dance-floor-entry:not([hidden]),.dance-cinematic>.dance-floor-config:not([hidden]){display:block!important;visibility:visible!important;pointer-events:auto!important}
+.dance-menu-open>.dance-floor-entry:not([hidden]),.dance-menu-open>.dance-floor-config:not([hidden]){visibility:visible!important;pointer-events:auto!important}
+.dance-floor-entry[hidden],.dance-floor-config[hidden],.dance-floor-board[hidden]{display:none!important}
+.dance-floor-config{position:fixed;z-index:12000;inset:6vh max(12px,calc((100vw - 780px)/2));overflow:auto;background:#132333f5;color:#f2fcff;padding:20px;border:1px solid #72dcc2;border-radius:18px;box-shadow:0 20px 100px #000b;font:16px/1.5 system-ui,sans-serif}
+.dance-floor-config header{display:flex;justify-content:space-between;align-items:center;font-size:23px}.dance-floor-config button,.dance-floor-config select{font:inherit;color:inherit;background:#244452;border:1px solid #6faca8;border-radius:8px;padding:8px 12px;margin:5px}.dance-floor-config button:disabled{opacity:.45}.dance-floor-config select{max-width:90%}.dance-floor-message{min-height:3em;color:#bafae7}.dance-floor-preview{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#07111a;touch-action:none;border-radius:10px}.dance-floor-camera-source{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.dance-floor-config small{display:block;margin-top:12px}
+.dance-floor-board{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:21}
+.dance-floor-mode.dance-floor-mode>.dance-battle{display:none!important}
+.dance-floor-mode.dance-mobile-mode .dance-mobile-world{inset:0!important;width:100%!important;height:100%!important;translate:0 0!important;transform:none!important}
+.dance-floor-mode.dance-mobile-mode .dance-stage .dance-rival{left:2%!important;right:auto!important;width:30%!important;bottom:40%!important;translate:0 0!important}
+.dance-floor-mode.dance-mobile-mode .dance-stage .dance-player{left:auto!important;right:2%!important;width:30%!important;bottom:40%!important;translate:0 0!important}
+.dance-floor-mode .dance-lanes{visibility:hidden!important}.dance-floor-mode .dance-stage{min-height:520px}.dance-floor-mode .dance-rival{left:2%!important;width:32%!important;bottom:27%!important}.dance-floor-mode .dance-player{right:2%!important;left:auto!important;width:32%!important;bottom:27%!important}.dance-floor-mode .dance-touch-pad,.dance-floor-mode .dance-tablet-pad{display:none!important}.dance-floor-board[data-tracking=lost]{filter:saturate(.45)}
+/* Source assets have the same transparent-padding normalization on desktop. */
+.dance-video-adapted canvas.dance-original{translate:0 0!important}
+@media(max-width:700px){.dance-floor-config{inset:8px;padding:12px}.dance-floor-mode .dance-stage{min-height:70svh}}

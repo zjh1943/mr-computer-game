@@ -261,7 +261,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-oren-923606c81e.png",
+      "image": "./assets/dance-video/original-can/icon-can-oren.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -528,7 +528,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-oren-923606c81e.png",
+      "image": "./assets/dance-video/original-can/icon-can-oren.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -796,7 +796,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-lime-a5be0a41b0.png",
+      "image": "./assets/dance-video/original-can/icon-can-lime.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -1064,7 +1064,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-lime-a5be0a41b0.png",
+      "image": "./assets/dance-video/original-can/icon-can-lime.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -1328,7 +1328,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-durple-84570b70b5.png",
+      "image": "./assets/dance-video/original-can/icon-can-durple.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -1592,7 +1592,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-durple-84570b70b5.png",
+      "image": "./assets/dance-video/original-can/icon-can-durple.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -1855,7 +1855,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-gray-95053fa72c.png",
+      "image": "./assets/dance-video/original-can/icon-can-gray.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -2118,7 +2118,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-gray-95053fa72c.png",
+      "image": "./assets/dance-video/original-can/icon-can-gray.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -2406,7 +2406,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-simon-311044486e.png",
+      "image": "./assets/dance-video/original-can/icon-can-simon.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -2694,7 +2694,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-simon-311044486e.png",
+      "image": "./assets/dance-video/original-can/icon-can-simon.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -2952,7 +2952,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-brud-fb5c3fcbba.png",
+      "image": "./assets/dance-video/original-can/icon-can-brud.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -3210,7 +3210,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-brud-fb5c3fcbba.png",
+      "image": "./assets/dance-video/original-can/icon-can-brud.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -3482,7 +3482,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-funbot-5c05089f5e.png",
+      "image": "./assets/dance-video/original-can/icon-can-funbot.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -3754,7 +3754,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-funbot-5c05089f5e.png",
+      "image": "./assets/dance-video/original-can/icon-can-funbot.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -4012,7 +4012,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-tunner-e6b8903605.png",
+      "image": "./assets/dance-video/original-can/icon-can-tunner.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -4270,7 +4270,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-tunner-e6b8903605.png",
+      "image": "./assets/dance-video/original-can/icon-can-tunner.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -4528,7 +4528,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-computer-7ce7fd553b.png",
+      "image": "./assets/dance-reference/health-icons/computer.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."
@@ -4786,7 +4786,7 @@
       }
     ],
     "icon": {
-      "image": "./assets/dance-video/original-can/icon-can-newphase-computer-7ce7fd553b.png",
+      "image": "./assets/dance-reference/health-icons/computer.png",
       "frames": 2
     },
     "sourceMethod": "Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas."

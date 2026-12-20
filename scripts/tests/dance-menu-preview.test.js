@@ -1,16 +1,16 @@
 const test=require('node:test');
 const assert=require('node:assert/strict');
-const {previewRoles,previewBackground,idlePreviewTime}=require('../../dance-menu.js');
+const {previewRoles,previewBackground,idlePreviewTime,previewIdleArt}=require('../../dance-menu.js');
 const music=require('../../dance-music.js');
 const reference=require('../../dance-reference-data.js');
 const video=require('../../dance-video-data.js');
 const horror=require('../../dance-horror-data.js');
 const characters={...reference.characters,...video.characters,...horror.characters};
-test('all fifteen selectable tracks preview their actual opening cast with native idle frames',()=>{
+test('all fifteen selectable tracks preview every actual cast member with native idle frames',()=>{
  const tracks=music.tracks.filter(t=>!t.originalMix&&!t.tutorial);assert.equal(tracks.length,15);
  for(const track of tracks){
-  const roles=previewRoles(track);assert.deepEqual(roles.map(r=>r.id),['dad','gf','player'].map(k=>track.initial?.[k]).filter(Boolean),track.id);
-  for(const role of roles)assert.ok(characters[role.id]?.animations?.idle?.frames?.length,track.id+': '+role.id);
+  const roles=previewRoles(track);assert.deepEqual(roles.map(r=>r.id),[...new Set([...['dad','gf','player'].map(k=>track.initial?.[k]),...(track.events||[]).map(e=>e.character)].filter(Boolean))],track.id);
+  for(const role of roles)assert.ok(previewIdleArt(role.id,characters),track.id+': '+role.id);
   assert.ok(previewBackground(track));assert.ok(!/preview|thumbnail|\.mp4/i.test(previewBackground(track)));
  }
 });

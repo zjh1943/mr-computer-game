@@ -1,0 +1,685 @@
+{
+  "archive": "outputs/sprunki-reference.zip",
+  "archiveSHA256": "09df720ebf470c1836f0a204678906bbbde4b93af7f2c797079412baa5c4deeb",
+  "method": "Original PNG/XML/JSON and inert Lua only; no downloaded code executed; packed source idle frames, no authored poses.",
+  "characters": {
+    "girlfriend": {
+      "image": "./assets/dance-menu/source-scenes/characters/girlfriend/idle.runtime.png",
+      "cell": [
+        256,
+        360
+      ],
+      "columns": 8,
+      "flip": false,
+      "originalSourceFrames": true,
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "fps": 24.4,
+          "loop": true,
+          "sourcePrefix": "anim",
+          "sourceFrameCount": 22
+        }
+      },
+      "sourceFiles": [
+        "./assets/dance-menu/source-scenes/characters/girlfriend/source.png",
+        "./assets/dance-menu/source-scenes/characters/girlfriend/source.xml"
+      ],
+      "sourceFrameNames": [
+        "anim0000",
+        "anim0001",
+        "anim0002",
+        "anim0003",
+        "anim0004",
+        "anim0005",
+        "anim0006",
+        "anim0007",
+        "anim0008",
+        "anim0009",
+        "anim0010",
+        "anim0011",
+        "anim0012",
+        "anim0013",
+        "anim0014",
+        "anim0015",
+        "anim0016",
+        "anim0017",
+        "anim0018",
+        "anim0019",
+        "anim0020",
+        "anim0021"
+      ],
+      "sourceImage": "backdrop/girlfriend",
+      "registration": {
+        "sourceBounds": [
+          0,
+          0,
+          448,
+          560
+        ],
+        "packedScale": 0.5535714285714286,
+        "sourceUnitsPerCellPixel": 1.8064516129032258,
+        "offsetsBaked": true
+      },
+      "posterCompatible": true
+    },
+    "black": {
+      "image": "./assets/dance-menu/source-scenes/characters/black/idle.runtime.png",
+      "cell": [
+        256,
+        360
+      ],
+      "columns": 8,
+      "flip": false,
+      "originalSourceFrames": true,
+      "animations": {
+        "idle": {
+          "frames": [
+            0,
+            1,
+            2
+          ],
+          "fps": 8,
+          "loop": true,
+          "sourcePrefix": "idle",
+          "sourceFrameCount": 3
+        }
+      },
+      "sourceFiles": [
+        "./assets/dance-menu/source-scenes/characters/black/source.png",
+        "./assets/dance-menu/source-scenes/characters/black/source.xml",
+        "./assets/dance-menu/source-scenes/characters/black/source.json"
+      ],
+      "sourceFrameNames": [
+        "idle0000",
+        "idle0001",
+        "idle0002"
+      ],
+      "sourceImage": "characters/BLACK",
+      "registration": {
+        "sourceBounds": [
+          0,
+          0,
+          642,
+          954
+        ],
+        "packedScale": 0.3689727463312369,
+        "sourceUnitsPerCellPixel": 2.710227272727273,
+        "offsetsBaked": true
+      },
+      "posterCompatible": false,
+      "note": "Original black.json idle is a gray skull-faced character, visually different from the cover white-eye silhouette; retained as source evidence, not substituted into the poster."
+    }
+  },
+  "scenes": {
+    "standard": {
+      "sourceLua": "./assets/dance-menu/source-scenes/standard/stage.lua",
+      "sourceStage": "./assets/dance-menu/source-scenes/standard/stage.json",
+      "layers": [
+        {
+          "tag": "sky",
+          "sourceImage": "backdrop/1",
+          "image": "./assets/dance-menu/source-scenes/standard/1.png",
+          "position": [
+            -250,
+            -80
+          ],
+          "scale": [
+            0.8,
+            0.8
+          ],
+          "scrollFactor": [
+            0.2,
+            0.2
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer1",
+          "sourceImage": "backdrop/2",
+          "image": "./assets/dance-menu/source-scenes/standard/2.png",
+          "position": [
+            -150,
+            450
+          ],
+          "scale": [
+            0.8,
+            0.8
+          ],
+          "scrollFactor": [
+            0.35,
+            0.35
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer2",
+          "sourceImage": "backdrop/3",
+          "image": "./assets/dance-menu/source-scenes/standard/3.png",
+          "position": [
+            -200,
+            700
+          ],
+          "scale": [
+            0.9,
+            0.9
+          ],
+          "scrollFactor": [
+            0.6,
+            0.6
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer3",
+          "sourceImage": "backdrop/4",
+          "image": "./assets/dance-menu/source-scenes/standard/4.png",
+          "position": [
+            -100,
+            1050
+          ],
+          "scale": [
+            0.95,
+            0.95
+          ],
+          "scrollFactor": [
+            1,
+            1
+          ],
+          "front": false
+        },
+        {
+          "tag": "gradient",
+          "sourceImage": "backdrop/6",
+          "image": "./assets/dance-menu/source-scenes/standard/6.png",
+          "position": [
+            -400,
+            -125
+          ],
+          "scale": [
+            0.85,
+            0.85
+          ],
+          "scrollFactor": [
+            0,
+            0
+          ],
+          "front": true
+        },
+        {
+          "tag": "overlay",
+          "sourceImage": "backdrop/5",
+          "image": "./assets/dance-menu/source-scenes/standard/5.png",
+          "position": [
+            -100,
+            -125
+          ],
+          "scale": [
+            0.9,
+            0.9
+          ],
+          "scrollFactor": [
+            0,
+            0
+          ],
+          "front": true
+        }
+      ],
+      "note": "Literal original layer transforms; no archive Lua is executed. Erect Lua repeats overlay creation with the same tag; it is retained once as final same-tag sprite.",
+      "backgroundPaths": [
+        "./assets/dance-menu/source-scenes/standard/1.png",
+        "./assets/dance-menu/source-scenes/standard/2.png",
+        "./assets/dance-menu/source-scenes/standard/3.png",
+        "./assets/dance-menu/source-scenes/standard/4.png"
+      ],
+      "overlayPaths": [
+        "./assets/dance-menu/source-scenes/standard/6.png",
+        "./assets/dance-menu/source-scenes/standard/5.png"
+      ]
+    },
+    "bf": {
+      "sourceLua": "./assets/dance-menu/source-scenes/bf/stage.lua",
+      "sourceStage": "./assets/dance-menu/source-scenes/bf/stage.json",
+      "layers": [
+        {
+          "tag": "sky",
+          "sourceImage": "backdrop/1-bf",
+          "image": "./assets/dance-menu/source-scenes/bf/1.png",
+          "position": [
+            -250,
+            -80
+          ],
+          "scale": [
+            0.8,
+            0.8
+          ],
+          "scrollFactor": [
+            0.2,
+            0.2
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer1",
+          "sourceImage": "backdrop/2-bf",
+          "image": "./assets/dance-menu/source-scenes/bf/2.png",
+          "position": [
+            -150,
+            450
+          ],
+          "scale": [
+            0.8,
+            0.8
+          ],
+          "scrollFactor": [
+            0.35,
+            0.35
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer2",
+          "sourceImage": "backdrop/3-bf",
+          "image": "./assets/dance-menu/source-scenes/bf/3.png",
+          "position": [
+            -200,
+            700
+          ],
+          "scale": [
+            0.9,
+            0.9
+          ],
+          "scrollFactor": [
+            0.6,
+            0.6
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer3",
+          "sourceImage": "backdrop/4-bf",
+          "image": "./assets/dance-menu/source-scenes/bf/4.png",
+          "position": [
+            -100,
+            1050
+          ],
+          "scale": [
+            0.95,
+            0.95
+          ],
+          "scrollFactor": [
+            1,
+            1
+          ],
+          "front": false
+        },
+        {
+          "tag": "gradient",
+          "sourceImage": "backdrop/6-bf",
+          "image": "./assets/dance-menu/source-scenes/bf/6.png",
+          "position": [
+            -400,
+            -125
+          ],
+          "scale": [
+            0.85,
+            0.85
+          ],
+          "scrollFactor": [
+            0,
+            0
+          ],
+          "front": true
+        },
+        {
+          "tag": "overlay",
+          "sourceImage": "backdrop/5",
+          "image": "./assets/dance-menu/source-scenes/bf/5.png",
+          "position": [
+            -100,
+            -125
+          ],
+          "scale": [
+            0.9,
+            0.9
+          ],
+          "scrollFactor": [
+            0,
+            0
+          ],
+          "front": true
+        }
+      ],
+      "note": "Literal original layer transforms; no archive Lua is executed. Erect Lua repeats overlay creation with the same tag; it is retained once as final same-tag sprite.",
+      "backgroundPaths": [
+        "./assets/dance-menu/source-scenes/bf/1.png",
+        "./assets/dance-menu/source-scenes/bf/2.png",
+        "./assets/dance-menu/source-scenes/bf/3.png",
+        "./assets/dance-menu/source-scenes/bf/4.png"
+      ],
+      "overlayPaths": [
+        "./assets/dance-menu/source-scenes/bf/6.png",
+        "./assets/dance-menu/source-scenes/bf/5.png"
+      ],
+      "actors": [
+        {
+          "id": "girlfriend",
+          "tag": "girlfriend",
+          "position": [
+            1510,
+            830
+          ],
+          "scale": [
+            0.95,
+            0.95
+          ],
+          "scrollFactor": [
+            1,
+            1
+          ],
+          "front": true,
+          "animation": "idle",
+          "sourceAnimation": "dance",
+          "sourcePrefix": "anim",
+          "fps": 24.4,
+          "loop": true
+        }
+      ]
+    },
+    "erect": {
+      "sourceLua": "./assets/dance-menu/source-scenes/erect/stage.lua",
+      "sourceStage": "./assets/dance-menu/source-scenes/erect/stage.json",
+      "layers": [
+        {
+          "tag": "sky",
+          "sourceImage": "erect backdrop/1",
+          "image": "./assets/dance-menu/source-scenes/erect/1.png",
+          "position": [
+            -250,
+            -80
+          ],
+          "scale": [
+            0.8,
+            0.8
+          ],
+          "scrollFactor": [
+            0.2,
+            0.2
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer1",
+          "sourceImage": "erect backdrop/2",
+          "image": "./assets/dance-menu/source-scenes/erect/2.png",
+          "position": [
+            -150,
+            450
+          ],
+          "scale": [
+            0.8,
+            0.8
+          ],
+          "scrollFactor": [
+            0.35,
+            0.35
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer2",
+          "sourceImage": "erect backdrop/3",
+          "image": "./assets/dance-menu/source-scenes/erect/3.png",
+          "position": [
+            -200,
+            700
+          ],
+          "scale": [
+            0.9,
+            0.9
+          ],
+          "scrollFactor": [
+            0.6,
+            0.6
+          ],
+          "front": false
+        },
+        {
+          "tag": "layer3",
+          "sourceImage": "erect backdrop/4",
+          "image": "./assets/dance-menu/source-scenes/erect/4.png",
+          "position": [
+            -100,
+            1050
+          ],
+          "scale": [
+            0.95,
+            0.95
+          ],
+          "scrollFactor": [
+            1,
+            1
+          ],
+          "front": false
+        },
+        {
+          "tag": "gradient",
+          "sourceImage": "erect backdrop/6",
+          "image": "./assets/dance-menu/source-scenes/erect/6.png",
+          "position": [
+            -400,
+            -125
+          ],
+          "scale": [
+            0.85,
+            0.85
+          ],
+          "scrollFactor": [
+            0,
+            0
+          ],
+          "front": true
+        },
+        {
+          "tag": "overlay",
+          "sourceImage": "erect backdrop/5",
+          "image": "./assets/dance-menu/source-scenes/erect/5.png",
+          "position": [
+            -100,
+            -125
+          ],
+          "scale": [
+            0.9,
+            0.9
+          ],
+          "scrollFactor": [
+            0,
+            0
+          ],
+          "front": true
+        }
+      ],
+      "note": "Literal original layer transforms; no archive Lua is executed. Erect Lua repeats overlay creation with the same tag; it is retained once as final same-tag sprite.",
+      "backgroundPaths": [
+        "./assets/dance-menu/source-scenes/erect/1.png",
+        "./assets/dance-menu/source-scenes/erect/2.png",
+        "./assets/dance-menu/source-scenes/erect/3.png",
+        "./assets/dance-menu/source-scenes/erect/4.png"
+      ],
+      "overlayPaths": [
+        "./assets/dance-menu/source-scenes/erect/6.png",
+        "./assets/dance-menu/source-scenes/erect/5.png"
+      ]
+    }
+  },
+  "originals": [
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/girlfriend.png",
+      "path": "./assets/dance-menu/source-scenes/characters/girlfriend/source.png",
+      "sha256": "431dd385d4af885fe0f249d86fdf146270c8aca3a7b87a1dbe38ded80ee78550"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/girlfriend.xml",
+      "path": "./assets/dance-menu/source-scenes/characters/girlfriend/source.xml",
+      "sha256": "ffd84b5871011bc3b6ad23213423c51f45c10b007e3d2981821d6c425fd0cf27"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/characters/BLACK.png",
+      "path": "./assets/dance-menu/source-scenes/characters/black/source.png",
+      "sha256": "f45e30a5d100ddae48f336791a7ce7da09865db5ba4967668595dca45bd24218"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/characters/BLACK.xml",
+      "path": "./assets/dance-menu/source-scenes/characters/black/source.xml",
+      "sha256": "e51a3713da22e1234b295a303a0b561fb0a15ddad4271ebc113b45e549fff990"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/characters/black.json",
+      "path": "./assets/dance-menu/source-scenes/characters/black/source.json",
+      "sha256": "4f1477b276084f1ffc55ef58ed82ae4a4db5248ab60069bee1677c484825e928"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/stages/sprunki.lua",
+      "path": "./assets/dance-menu/source-scenes/standard/stage.lua",
+      "sha256": "4827752b658ae9a169caa9cfc65980c5bc1cae268ae644760e5843d6f5f25f3e"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/stages/sprunki.json",
+      "path": "./assets/dance-menu/source-scenes/standard/stage.json",
+      "sha256": "b3e079384b4abe1b080b3b60de801a245dd5448bd7a4ac5b4d25c3b1658ae8b4"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/1.png",
+      "path": "./assets/dance-menu/source-scenes/standard/1.png",
+      "sha256": "c9b6f6ebac947389112642574e03f901cb8d41014fbc1de5fd0b96e6606131d5"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/2.png",
+      "path": "./assets/dance-menu/source-scenes/standard/2.png",
+      "sha256": "4b5e4ed6aa483903e3fcfb3a6dfc358a646a78f9658d0222673254c50d43a2fc"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/3.png",
+      "path": "./assets/dance-menu/source-scenes/standard/3.png",
+      "sha256": "5bdc35beb7814d4282c76ec7e15f5247aef2fcae89e52b7b1ea46ee54bda8afe"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/4.png",
+      "path": "./assets/dance-menu/source-scenes/standard/4.png",
+      "sha256": "3376d3f45a7c18380345b91860931e7d665e58f671d3615b1e4d16ad397317b8"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/6.png",
+      "path": "./assets/dance-menu/source-scenes/standard/6.png",
+      "sha256": "bde708f2eee78e204bf49ac5919eb18de5b0025d4bd3ac8b0047f059a45bb203"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/5.png",
+      "path": "./assets/dance-menu/source-scenes/standard/5.png",
+      "sha256": "bf002330b283b852dfea4e4b7e22652dbcd0c667e97f193c8cd268321a9e3b71"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/stages/sprunki-bf.lua",
+      "path": "./assets/dance-menu/source-scenes/bf/stage.lua",
+      "sha256": "faaf09040c1643f48068edd569e38c5934a7019f75501f45e0bde701559c8633"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/stages/sprunki-bf.json",
+      "path": "./assets/dance-menu/source-scenes/bf/stage.json",
+      "sha256": "cfd882aaef5f86fc87203474aea542113a2db5416d21b69f05e247ecfe81903b"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/1-bf.png",
+      "path": "./assets/dance-menu/source-scenes/bf/1.png",
+      "sha256": "ffdac6464c9d24058073e93369e0e8b085c0e6ea76a3e7314fe4a645d685ecec"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/2-bf.png",
+      "path": "./assets/dance-menu/source-scenes/bf/2.png",
+      "sha256": "6e7530282ea3e8d25b90b175a3a2099d210039662850d325808b94d4999f5727"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/3-bf.png",
+      "path": "./assets/dance-menu/source-scenes/bf/3.png",
+      "sha256": "2f5bab0aabffbdc80775c6def8743db06f339039258990890a6ee7612dbeeb24"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/4-bf.png",
+      "path": "./assets/dance-menu/source-scenes/bf/4.png",
+      "sha256": "d0348cee5bd8cfc2069c10d5f087d25a5c9f0e0d5d8e3052ed70e891abe2cf1e"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/6-bf.png",
+      "path": "./assets/dance-menu/source-scenes/bf/6.png",
+      "sha256": "8f049ed68cb9fe1e0d63a1ccba852ca39ff4fca4e3b0d783aa46205b1008026b"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/backdrop/5.png",
+      "path": "./assets/dance-menu/source-scenes/bf/5.png",
+      "sha256": "bf002330b283b852dfea4e4b7e22652dbcd0c667e97f193c8cd268321a9e3b71"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/stages/sprunki-erect.lua",
+      "path": "./assets/dance-menu/source-scenes/erect/stage.lua",
+      "sha256": "af1b7896da7309dc69fe8b149454d869e1ac563aad1ca486d1f6c1f3ff405be1"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/stages/sprunki-erect.json",
+      "path": "./assets/dance-menu/source-scenes/erect/stage.json",
+      "sha256": "010352396338b4b24fcfa97fe68c3140dd3b0d50280ec4dd04191b6d5938dcb9"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/erect backdrop/1.png",
+      "path": "./assets/dance-menu/source-scenes/erect/1.png",
+      "sha256": "a7c452a4cdfe627847ff808bba56c3d1e80b6ad2781f7182d9e15e79929cc666"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/erect backdrop/2.png",
+      "path": "./assets/dance-menu/source-scenes/erect/2.png",
+      "sha256": "f49abd550357516b6ea5f8a44fac3ee62665615b89a3eb2c7d56d240559dc997"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/erect backdrop/3.png",
+      "path": "./assets/dance-menu/source-scenes/erect/3.png",
+      "sha256": "ac4001e3aca0f5fef28f560e3251e7f3a0fb0caa801bc3b24312e6ee4128687e"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/erect backdrop/4.png",
+      "path": "./assets/dance-menu/source-scenes/erect/4.png",
+      "sha256": "e7b3b818a590da8583ea26a504f5b8cb9b54cefdfbad2df8acb7a81483e1a50d"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/erect backdrop/6.png",
+      "path": "./assets/dance-menu/source-scenes/erect/6.png",
+      "sha256": "e4d8088f5c4b578b95ab21afaa8df714a6d304c52f7f1385827fe9495cd32eb9"
+    },
+    {
+      "archiveEntry": "(V2.1.0) Yet Another Sprunki FNF Mod/mods/Sprunki/images/erect backdrop/5.png",
+      "path": "./assets/dance-menu/source-scenes/erect/5.png",
+      "sha256": "bf002330b283b852dfea4e4b7e22652dbcd0c667e97f193c8cd268321a9e3b71"
+    }
+  ]
+}

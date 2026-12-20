@@ -1,0 +1,4 @@
+# Preserve original archive bytes for provenance checks.
+*.lua -text
+*.json -text
+*.xml -text

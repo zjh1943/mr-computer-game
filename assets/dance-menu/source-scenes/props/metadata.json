@@ -1,0 +1,78 @@
+[
+  {
+    "id": "computer-on-stand",
+    "image": "./assets/dance-menu/source-scenes/props/computer-on-stand-98080c8cbd1e.png",
+    "bounds": [
+      246,
+      101,
+      61,
+      99
+    ],
+    "z": 40,
+    "render": "literal-cover-cutout",
+    "source": "./assets/dance-menu/sprunki-cover.jpg",
+    "sourceSHA256": "1342ad1102d620da551e7a112a313f5c55251a7fb0e516570ee756828f1e7633",
+    "imageSHA256": "62ed9caa83071050a40e80300746ac77b4c7c1ba37507bf1877b834f36403c3c",
+    "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+    "opaquePixelCount": 2778,
+    "pixelCount": 6039,
+    "originalClipping": true
+  },
+  {
+    "id": "clipped-white-eye-cameo",
+    "image": "./assets/dance-menu/source-scenes/props/clipped-white-eye-cameo-47b5f3ee1840.png",
+    "bounds": [
+      416,
+      45,
+      64,
+      138
+    ],
+    "z": 10,
+    "render": "literal-cover-cutout",
+    "source": "./assets/dance-menu/erect-cover.jpg",
+    "sourceSHA256": "54ff4a81291b896e95501d5b68c3cd989c3e07a2e7953386979464eb8ddfad28",
+    "imageSHA256": "0c58e950333523e6e79d06d73e032a7912f788653e5a32aa7768cb2bb1d60bef",
+    "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+    "opaquePixelCount": 7125,
+    "pixelCount": 8832,
+    "originalClipping": true
+  },
+  {
+    "id": "angled-monitor",
+    "image": "./assets/dance-menu/source-scenes/props/angled-monitor-119571c91acc.png",
+    "bounds": [
+      43,
+      222,
+      222,
+      93
+    ],
+    "z": 30,
+    "render": "literal-cover-cutout",
+    "source": "./assets/dance-menu/erect-cover.jpg",
+    "sourceSHA256": "54ff4a81291b896e95501d5b68c3cd989c3e07a2e7953386979464eb8ddfad28",
+    "imageSHA256": "35b1ad4ccd5313254cb04dcf49f905da062e2a23f19df717c96f0f64721669dc",
+    "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+    "opaquePixelCount": 14782,
+    "pixelCount": 20646,
+    "originalClipping": true
+  },
+  {
+    "id": "unidentified-pink-fragment",
+    "image": "./assets/dance-menu/source-scenes/props/unidentified-pink-fragment-0800524b03fa.png",
+    "bounds": [
+      0,
+      224,
+      44,
+      49
+    ],
+    "z": 20,
+    "render": "literal-cover-cutout",
+    "source": "./assets/dance-menu/erect-cover.jpg",
+    "sourceSHA256": "54ff4a81291b896e95501d5b68c3cd989c3e07a2e7953386979464eb8ddfad28",
+    "imageSHA256": "c405109c4b026621f59115bf2a25fc039717c37b0df546f69ef776918365db4c",
+    "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+    "opaquePixelCount": 1550,
+    "pixelCount": 2156,
+    "originalClipping": true
+  }
+]

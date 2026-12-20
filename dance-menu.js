@@ -12,13 +12,14 @@
  const requiresHorrorConfirmation=track=>!!(track?.horror||track?.friendLikeYou);
  function previewRoles(track){
   if(!track)return [];
-  if(track.initial)return ['dad','gf','player'].filter(side=>track.initial[side]).map(side=>({side,id:track.initial[side]}));
-  return [...(Array.isArray(track.rivals)?track.rivals:[]).map(id=>({side:'dad',id})),...(track.lead?[{side:'player',id:track.lead}]:[])];
+  const roles=track.initial?['dad','gf','player'].filter(side=>track.initial[side]).map(side=>({side,id:track.initial[side]})):[...(Array.isArray(track.rivals)?track.rivals:[]).map(id=>({side:'dad',id})),...(track.lead?[{side:'player',id:track.lead}]:[])];
+  const seen=new Set(roles.map(r=>r.id));for(const event of track.events||[])if(event.character&&!seen.has(event.character)){seen.add(event.character);roles.push({side:event.side,id:event.character});}return roles;
  }
  function previewBackground(track){
   const native={temu:'./assets/dance-video/original-temu/background-source.png','dance-or-die':'./assets/dance-video/original-dance-or-die/background-source-static.png',abandoned:'./assets/dance-video/original-abandoned/layers/INTROBG.png',sprunkin:'./assets/dance-video/original-sprunkin/background-normal.png'};
   return native[track?.originalSource]||track?.horrorBackground||(track?.friendLikeYou?'./assets/friend-like-you/stage-day.png':track?.id==='reference-rainbrawl'?'./assets/dance-reference/rainbrawl/1.png':'./assets/dance-reference/background-1.png');
  }
+ function previewIdleArt(id,data){const art=data?.[id];if(art){const animation=art.animations?.idle?'idle':Object.keys(art.animations||{}).find(k=>art.animations[k].sourcePrefix==='idle');return animation?{...art,previewAnimation:animation}:null;}if(id==='black')return {image:'./assets/friend-like-you/frame-poses/black-idle.png',standalone:true,previewAnimation:'idle',animations:{idle:{frames:[0],fps:30}}};return null;}
  function idlePreviewTime(art,time,reduced){const idle=art?.animations?.idle;return reduced?0:time%Math.max(1/24,(idle?.frames?.length||1)/(idle?.fps||24));}
  function selectionStep(state,action,tracks){const next=step(state,action,tracks.length);if(state.page==='songs'&&action==='confirm'&&requiresHorrorConfirmation(tracks[next.index]))return {state,warning:next.index};return {state:next,warning:null};}
  function mount(host,{getTracks,onStart,onStop,onDifficulty=()=>{},onMode=()=>{},isBusy=()=>false}){
@@ -40,50 +41,61 @@
   warning.querySelector('[data-warning-ok]').onclick=()=>{if(pendingIndex===null||isBusy())return;const index=pendingIndex;pendingIndex=null;warning.close();state={page:'play',index};render();onStart(tracks[index],{character:character.value});};
   const entry=overlay.querySelector('.dance-entry'),picker=overlay.querySelector('.dance-picker'),list=overlay.querySelector('.dance-picker-list'),cast=overlay.querySelector('.dance-menu-cast');
   const offlineControls=window.DanceOffline?.mount(picker);
-  const banner=overlay.querySelector('.dance-picker-banner'),previewCanvas=document.createElement('canvas');previewCanvas.className='dance-picker-idle';previewCanvas.hidden=true;previewCanvas.setAttribute('role','img');banner.append(previewCanvas);
-  const previewContext=previewCanvas.getContext('2d'),previewImages=new Map();let previewGeneration=0,previewScene=null,previewTrack=null,previewLast=-Infinity;
+  const banner=overlay.querySelector('.dance-picker-banner'),previewCanvas=document.createElement('canvas');previewCanvas.className='dance-picker-idle';previewCanvas.hidden=true;previewCanvas.setAttribute('role','img');banner.append(previewCanvas);const nativePreview=document.createElement('div');nativePreview.className='dance-preview-native';nativePreview.hidden=true;banner.append(nativePreview);let nativeController=null,nativeStage=null;
+  const previewContext=previewCanvas.getContext('2d'),previewImages=new Map();let previewGeneration=0,previewScene=null,previewTrack=null,previewLast=-Infinity,sourceScenesPromise=null;
+  function sourceScenes(){if(!sourceScenesPromise)sourceScenesPromise=fetch('./assets/dance-menu/source-scenes/metadata.json').then(r=>{if(!r.ok)throw Error('Original scene metadata missing');return r.json();}).then(value=>{Object.assign(window.DanceReferenceData.characters,{girlfriend:value.characters.girlfriend});return value;}).catch(error=>{sourceScenesPromise=null;throw error;});return sourceScenesPromise;}
   function previewImage(path){if(!previewImages.has(path)){const image=new Image();image.src=path;const promise=image.decode().then(()=>image).catch(error=>{previewImages.delete(path);throw error;});previewImages.set(path,promise);while(previewImages.size>8)previewImages.delete(previewImages.keys().next().value);}return previewImages.get(path);}
   async function preparePreview(track){
-   const token=++previewGeneration;previewScene=null;previewTrack=track;previewLast=-Infinity;previewCanvas.hidden=true;banner.classList.remove('has-idle-preview');
-   const roles=previewRoles(track),data=window.DanceReferenceData?.characters;
-   if(!roles.length||!window.DanceReference||roles.some(role=>!data?.[role.id]?.animations?.idle?.frames?.length))return;
+   const token=++previewGeneration;nativeController?.dispose();nativeController=null;nativePreview.replaceChildren();nativePreview.hidden=true;previewScene=null;previewTrack=track;previewLast=-Infinity;previewCanvas.hidden=true;banner.classList.remove('has-idle-preview','has-native-preview');
+   const data=window.DanceReferenceData?.characters;
    try{
-    const background=previewBackground(track),paths=[background];
-    if(background==='./assets/dance-reference/background-1.png')paths.push('./assets/dance-reference/background-2.png','./assets/dance-reference/background-3.png','./assets/dance-reference/grass-extended.svg');
-    const [images]=await Promise.all([Promise.all(paths.map(previewImage)),window.DanceReference.prepare(roles.map(role=>role.id))]);
+    const [,sceneSources]=await Promise.all([window.DancePreviewLayout.load(),sourceScenes()]);if(disposed||token!==previewGeneration)return;
+    const sourceLayout=window.DancePreviewLayout.layout(track,null,banner.clientWidth,banner.clientHeight,data);
+    if(!sourceLayout)return;
+    if(sourceLayout.kind==='native-stage'){
+     const modules={temu:window.DanceTemuStage,'dance-or-die':window.DanceOrDieStage,abandoned:window.DanceAbandonedStage,sprunkin:window.DanceSprunkinStage};
+     nativeStage=document.createElement('div');nativeStage.className='dance-stage';nativePreview.append(nativeStage);nativePreview.setAttribute('role','img');nativePreview.setAttribute('aria-label',track.name+' · 原作场景待机');nativePreview.hidden=false;
+     nativeController=modules[track.originalSource].mount({host:nativePreview,stage:nativeStage});previewScene={kind:'native-stage',track,referenceTime:sourceLayout.referenceTime,beat:60/(track.bpm||100)};banner.classList.add('has-native-preview');return;
+    }
+    const roles=sourceLayout.placements.map(p=>({id:p.id,side:p.facing==='left'?'player':'dad'}));window.DanceReference.retain(roles.map(role=>role.id));
+    if(!roles.length||roles.some(role=>!previewIdleArt(role.id,data)))return;
+    const sourceScene=sceneSources.scenes[sourceLayout.scene],paths=sourceScene.backgroundPaths;
+    const propPaths=[...new Set(sourceLayout.props.filter(p=>p.image).map(p=>p.image))];const [images,propImages]=await Promise.all([Promise.all(paths.map(previewImage)),Promise.all(propPaths.map(previewImage)),window.DanceReference.prepare(roles.map(role=>role.id))]);
     if(disposed||token!==previewGeneration)return;
-    previewScene={images,beat:60/(track.bpm||100),roles:roles.map(role=>({...role,art:data[role.id],singleFrame:new Set(data[role.id].animations.idle.frames).size===1,canvas:document.createElement('canvas')}))};
-    previewCanvas.setAttribute('aria-label',(track.name||'所选曲目')+' · 原版角色待机动画');
-   }catch{/* Keep the original selected thumbnail until every native asset is ready. */}
+    previewScene={kind:'poster',track,images,sourceScene,props:new Map(propPaths.map((path,index)=>[path,propImages[index]])),roles:roles.map(role=>({ ...role,art:previewIdleArt(role.id,data),canvas:document.createElement('canvas'),bounds:null }))};
+    previewCanvas.setAttribute('aria-label',(track.name||'所选曲目')+' · 按原图站位待机');
+   }catch{/* Preserve the supplied source cover while original scene files are unavailable. */}
   }
   function drawPreview(now){
-   if(state.page!=='songs'||!previewScene||document.hidden)return;
+   if(state.page!=='songs'||!previewScene||document.hidden)return;if(previewScene.kind==='native-stage'){const h=Math.max(1,banner.clientHeight);nativePreview.style.width=Math.min(banner.clientWidth,h*1280/720)+'px';nativeController.sync(previewScene.track,previewScene.referenceTime+(matchMedia('(prefers-reduced-motion: reduce)').matches?0:now/1000%previewScene.beat));return;}
    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
    const w=Math.max(1,banner.clientWidth),h=Math.max(1,banner.clientHeight),dpr=Math.min(window.devicePixelRatio||1,2);
    const resized=previewCanvas.width!==Math.round(w*dpr)||previewCanvas.height!==Math.round(h*dpr);
    if(now-previewLast<1000/24||reduced&&previewLast!==-Infinity&&!resized)return;previewLast=now;
    if(previewCanvas.width!==Math.round(w*dpr)||previewCanvas.height!==Math.round(h*dpr)){previewCanvas.width=Math.round(w*dpr);previewCanvas.height=Math.round(h*dpr);}
    const g=previewContext;g.setTransform(dpr,0,0,dpr,0,0);g.fillStyle='#10151f';g.fillRect(0,0,w,h);
-   for(const [index,image] of previewScene.images.entries()){
-    if(index===0){const scale=Math.max(w/image.naturalWidth,h/image.naturalHeight);g.drawImage(image,(w-image.naturalWidth*scale)/2,(h-image.naturalHeight*scale)/2,image.naturalWidth*scale,image.naturalHeight*scale);}
-    else {const layerHeight=h*(index===3?.45:.48),layerWidth=w*(index===3?1.2:1.1),bottom=index===1?h*.48:index===2?h*.73:h;g.drawImage(image,(w-layerWidth)/2,bottom-layerHeight,layerWidth,layerHeight);}
-   }
-   const roles=previewScene.roles;
-   for(const role of roles){
-    window.DanceReference.draw(role.canvas,role.id,'idle',idlePreviewTime(role.art,now/1000,reduced));
+   const sky=previewScene.images[0],skyScale=Math.max(w/sky.naturalWidth,h/sky.naturalHeight);g.drawImage(sky,(w-sky.naturalWidth*skyScale)/2,(h-sky.naturalHeight*skyScale)/2,sky.naturalWidth*skyScale,sky.naturalHeight*skyScale);
+   if(!previewScene.floorColor){const sample=document.createElement('canvas');sample.width=sample.height=1;const ctx=sample.getContext('2d');const foreground=previewScene.images.at(-1);ctx.drawImage(foreground,foreground.naturalWidth/2,foreground.naturalHeight/2,1,1,0,0,1,1);const color=ctx.getImageData(0,0,1,1).data;previewScene.floorColor=color[3]>240?'rgb('+color[0]+','+color[1]+','+color[2]+')':null;}if(previewScene.floorColor){g.fillStyle=previewScene.floorColor;g.fillRect(0,h*.8,w,h*.2);}
+   const sourceLayers=previewScene.sourceScene.layers.filter(layer=>!layer.front&&previewScene.sourceScene.backgroundPaths.includes(layer.image));
+   const layers=previewScene.images.map((image,index)=>({image,source:sourceLayers.find(layer=>layer.image===previewScene.sourceScene.backgroundPaths[index])})).filter(layer=>layer.source);
+   const x0=Math.min(...layers.map(l=>l.source.position[0])),y0=Math.min(...layers.map(l=>l.source.position[1])),x1=Math.max(...layers.map(l=>l.source.position[0]+l.image.naturalWidth*l.source.scale[0])),y1=Math.max(...layers.map(l=>l.source.position[1]+l.image.naturalHeight*l.source.scale[1]));
+   const backgroundScale=Math.max(w/(x1-x0),h/(y1-y0)),backgroundX=(w-(x1-x0)*backgroundScale)/2,backgroundY=(h-(y1-y0)*backgroundScale)/2;
+   for(const layer of layers.slice(1)){const source=layer.source;g.drawImage(layer.image,backgroundX+(source.position[0]-x0)*backgroundScale,backgroundY+(source.position[1]-y0)*backgroundScale,layer.image.naturalWidth*source.scale[0]*backgroundScale,layer.image.naturalHeight*source.scale[1]*backgroundScale);}
+   const placement=window.DancePreviewLayout.layout(previewScene.track,null,w,h,window.DanceReferenceData.characters);if(!placement)return;
+   const foregroundProps=placement.props.filter(p=>p.image).sort((a,b)=>(a.z||0)-(b.z||0));let propIndex=0;const drawProp=prop=>{const image=previewScene.props.get(prop.image);if(image)g.drawImage(image,prop.x,prop.y,prop.width,prop.height);};
+   for(const p of placement.placements.slice().sort((a,b)=>(a.z||0)-(b.z||0))){while(propIndex<foregroundProps.length&&(foregroundProps[propIndex].z||0)<(p.z||0))drawProp(foregroundProps[propIndex++]);
+    const role=previewScene.roles.find(role=>role.id===p.id);if(!role)continue;
+    window.DanceReference.draw(role.canvas,role.id,role.art.previewAnimation,idlePreviewTime({animations:{idle:role.art.animations[role.art.previewAnimation]}},now/1000,reduced));
     if(!role.canvas.dataset.frame)return;
-    const ratio=role.canvas.width/role.canvas.height,height=h*(role.side==='gf'?.62:.94),width=height*ratio;
-    const x=role.side==='dad'?w*.28:role.side==='player'?w*.72:w*.5;
-    const output=role.art.observedPoses?.find(p=>p.pose==='idle')?.outputOrientation,flip=role.art.screenDirections?false:output?output!==(role.side==='player'?'player':'dad'):role.side==='player'?!role.art.flip:!!role.art.flip;
-    // Some original idle atlases are a single still; retain those exact pixels
-    // and use the same gentle beat bob as the live native stage.
-    const bob=role.singleFrame&&!reduced?(1-Math.cos(now/1000/previewScene.beat*Math.PI*2))*h*.006:0;
-    g.save();g.translate(x,h*.98-height+bob);if(flip)g.scale(-1,1);g.drawImage(role.canvas,-width/2,0,width,height);g.restore();
+    if(!role.bounds){const pixels=role.canvas.getContext('2d').getImageData(0,0,role.canvas.width,role.canvas.height).data;let x0=role.canvas.width,y0=role.canvas.height,x1=-1,y1=-1;for(let y=0;y<role.canvas.height;y++)for(let x=0;x<role.canvas.width;x++)if(pixels[(y*role.canvas.width+x)*4+3]>24){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}if(x1<x0)continue;role.bounds={x:x0,y:y0,width:x1-x0+1,height:y1-y0+1};}
+    const b=role.bounds,scale=Math.min(p.width/b.width,p.height/b.height),flip=p.facing==='front'?false:p.facing==='left'?!role.art.flip:!!role.art.flip;
+    g.save();g.translate(p.x+p.width/2,p.y+p.height);g.scale(flip?-scale:scale,scale);g.drawImage(role.canvas,-b.x-b.width/2,-b.y-b.height);g.restore();
    }
+   while(propIndex<foregroundProps.length)drawProp(foregroundProps[propIndex++]);
    previewCanvas.hidden=false;banner.classList.add('has-idle-preview');
   }
   function render(){
-   if(disposed)return;if(state.page==='play')backgroundMusic.pause();else playBackground();tracks=getTracks();state.index=Math.min(state.index,Math.max(0,tracks.length-1));
+   if(disposed)return;if(state.page==='play'){backgroundMusic.pause();window.DanceReference?.retain([]);}else playBackground();tracks=getTracks();state.index=Math.min(state.index,Math.max(0,tracks.length-1));
    overlay.hidden=state.page==='play';host.classList.toggle('dance-menu-open',state.page!=='play');entry.hidden=state.page!=='entry';picker.hidden=state.page!=='songs';
    if(state.page!=='play')result.hidden=true;
    if(state.page!=='songs')return;
@@ -106,7 +118,7 @@
   const titleCanvas=overlay.querySelector('.dance-title-characters'),titleContext=titleCanvas.getContext('2d');
   function animate(now){if(disposed)return;raf=requestAnimationFrame(animate);drawPreview(now);if(state.page!=='entry'||!titleFrames.length||!titleImage.complete||!titleImage.naturalWidth)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,index=reduced?0:Math.floor(now/70)%titleFrames.length;if(index===lastFrame)return;lastFrame=index;const frame=titleFrames[index];titleContext.clearRect(0,0,878,710);titleContext.drawImage(titleImage,Number(frame.x),Number(frame.y),Number(frame.width),Number(frame.height),0,0,878,710);}
   raf=requestAnimationFrame(animate);document.addEventListener('keydown',key,true);render();
-  const controller={show(){if(isBusy())return;cancelWarning();onStop();result.hidden=true;state.page='songs';render();},hide(){result.hidden=true;state.page='play';render();},setExit(action){exit.onclick=action;},results({title='演唱结束',score=0,detail=''}){onStop();state.page='play';render();result.hidden=false;playBackground();result.querySelector('h2').textContent=title;result.querySelector('[data-score]').textContent='得分 '+score;result.querySelector('p').textContent=detail;},dispose(){offlineControls?.dispose();cancelWarning();warning.remove();disposed=true;clearTimeout(enterTimer);backgroundMusic.pause();backgroundMusic.removeAttribute('src');backgroundMusic.load();cancelAnimationFrame(raf);document.removeEventListener('keydown',key,true);overlay.remove();result.remove();exit.remove();host.classList.remove('dance-menu-open','dance-cinematic');}};return controller;
+  const controller={show(){if(isBusy())return;cancelWarning();onStop();result.hidden=true;state.page='songs';render();},hide(){result.hidden=true;state.page='play';render();},setExit(action){exit.onclick=action;},results({title='演唱结束',score=0,detail=''}){onStop();state.page='play';render();result.hidden=false;playBackground();result.querySelector('h2').textContent=title;result.querySelector('[data-score]').textContent='得分 '+score;result.querySelector('p').textContent=detail;},dispose(){nativeController?.dispose();window.DanceReference?.retain([]);offlineControls?.dispose();cancelWarning();warning.remove();disposed=true;clearTimeout(enterTimer);backgroundMusic.pause();backgroundMusic.removeAttribute('src');backgroundMusic.load();cancelAnimationFrame(raf);document.removeEventListener('keydown',key,true);overlay.remove();result.remove();exit.remove();host.classList.remove('dance-menu-open','dance-cinematic');}};return controller;
  }
- const api={step,selectionStep,requiresHorrorConfirmation,mount,countInAt,prepareCountIn,previewRoles,previewBackground,idlePreviewTime};if(typeof module!=='undefined')module.exports=api;else window.DanceMenu=api;
+ const api={step,selectionStep,requiresHorrorConfirmation,mount,countInAt,prepareCountIn,previewRoles,previewBackground,idlePreviewTime,previewIdleArt};if(typeof module!=='undefined')module.exports=api;else window.DanceMenu=api;
 })();

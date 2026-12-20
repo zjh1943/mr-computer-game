@@ -1,4 +1,13 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),data=require('../../dance-video-data');
+test('Can Can preserves original normal and losing health icons',()=>{
+ for(const name of ['oren','lime','durple','gray','simon','brud','funbot','tunner','computer']){
+  const expected=name==='computer'?'./assets/dance-reference/health-icons/computer.png':'./assets/dance-video/original-can/icon-can-'+name+'.png';
+  for(const suffix of ['','-player']){
+   const icon=data.characters['can-newphase-'+name+suffix].icon;
+   assert.equal(icon.image,expected);assert.equal(icon.frames,2);assert(fs.existsSync(icon.image));
+  }
+ }
+});
 test('New Phase replaces every mismatched skin with source-video five-pose artwork',()=>{
  const t=data.tracks.find(t=>t.sourceVideo==='Xp0wclT7zaA');
  assert.equal(t.releaseReview.ready,true);

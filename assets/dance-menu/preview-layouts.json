@@ -1,0 +1,536 @@
+{
+  "version": 1,
+  "poster": {
+    "reference": "./assets/dance-menu/sprunki-preview.png",
+    "size": [
+      460,
+      249
+    ],
+    "trackIds": [
+      "reference-colorful-bunch"
+    ],
+    "provenance": "Visually observed visible character bounds in the checked-in 460x249 reference PNG. Bounds are measured poster composition, not source stage coordinates; partly occluded bodies are not reconstructed. BF Mix and Erect reuse this composition only when no different explicit menuPreview is supplied.",
+    "placements": [
+      {
+        "id": "mr_sun",
+        "bounds": [
+          197,
+          0,
+          55,
+          54
+        ],
+        "z": 0,
+        "observation": "sun above the hills",
+        "facing": "front"
+      },
+      {
+        "id": "mr_tree",
+        "bounds": [
+          307,
+          25,
+          107,
+          140
+        ],
+        "z": 1,
+        "observation": "tree at upper right, behind Simon",
+        "facing": "front"
+      },
+      {
+        "id": "jevin",
+        "bounds": [
+          0,
+          101,
+          48,
+          97
+        ],
+        "z": 2,
+        "observation": "left edge, behind Pinki",
+        "facing": "right"
+      },
+      {
+        "id": "brud",
+        "bounds": [
+          35,
+          40,
+          62,
+          123
+        ],
+        "z": 3,
+        "observation": "bucket at upper left, behind Raddy",
+        "facing": "right"
+      },
+      {
+        "id": "raddy",
+        "bounds": [
+          74,
+          82,
+          69,
+          91
+        ],
+        "z": 4,
+        "observation": "red actor behind Oren",
+        "facing": "right"
+      },
+      {
+        "id": "vineria",
+        "bounds": [
+          128,
+          40,
+          62,
+          111
+        ],
+        "z": 5,
+        "observation": "green floral actor above Sky",
+        "facing": "right"
+      },
+      {
+        "id": "sky",
+        "bounds": [
+          143,
+          120,
+          63,
+          98
+        ],
+        "z": 6,
+        "observation": "cyan actor at center left",
+        "facing": "right"
+      },
+      {
+        "id": "pinki",
+        "bounds": [
+          24,
+          135,
+          56,
+          114
+        ],
+        "z": 7,
+        "observation": "pink foreground actor clipped by bottom edge",
+        "facing": "right"
+      },
+      {
+        "id": "oren",
+        "bounds": [
+          87,
+          133,
+          62,
+          113
+        ],
+        "z": 8,
+        "observation": "orange headphones in foreground",
+        "facing": "right"
+      },
+      {
+        "id": "simon",
+        "bounds": [
+          355,
+          99,
+          94,
+          137
+        ],
+        "z": 9,
+        "observation": "yellow antenna actor at right",
+        "facing": "left"
+      }
+    ],
+    "props": [
+      {
+        "id": "computer-on-stand",
+        "bounds": [
+          237,
+          48,
+          58,
+          99
+        ],
+        "render": "original-prop",
+        "observation": "tiny computer and stand are a central prop; not a full performer"
+      }
+    ],
+    "excluded": [
+      "arrow HUD",
+      "central logo",
+      "duration badge"
+    ],
+    "scene": "standard"
+  },
+  "native": {
+    "dance-or-die": {
+      "metadata": "originalDanceOrDie",
+      "module": "DanceOrDieStage",
+      "referenceTime": 54,
+      "source": "./assets/dance-video/original-dance-or-die/source/stages/dancebg.json",
+      "renderer": "./dance-or-die-stage.js",
+      "order": [
+        "player",
+        "dad"
+      ],
+      "note": "After source actorVisibility cue at53.42; both source actors visible."
+    },
+    "abandoned": {
+      "metadata": "originalAbandoned",
+      "module": "DanceAbandonedStage",
+      "referenceTime": 0,
+      "source": "./assets/dance-video/original-abandoned/source/stages/grayBG.json",
+      "renderer": "./dance-abandoned-stage.js",
+      "order": [
+        "dad",
+        "player"
+      ]
+    },
+    "temu": {
+      "metadata": "originalTemu",
+      "module": "DanceTemuStage",
+      "referenceTime": 18,
+      "source": "./assets/dance-video/original-temu/metadata.json#stage",
+      "renderer": "./dance-temu-stage.js",
+      "order": [
+        "gf",
+        "dad",
+        "player"
+      ]
+    },
+    "sprunkin": {
+      "metadata": "originalSprunkin",
+      "module": "DanceSprunkinStage",
+      "referenceTime": 12,
+      "source": "./assets/dance-video/original-sprunkin/source/stage.json",
+      "renderer": "./dance-sprunkin-stage.js",
+      "order": [
+        "dad",
+        "player"
+      ]
+    }
+  },
+  "posterVariants": [
+    {
+      "reference": "./assets/dance-menu/sprunki-cover.jpg",
+      "size": [
+        480,
+        360
+      ],
+      "contentBounds": [
+        0,
+        45,
+        480,
+        270
+      ],
+      "trackIds": [
+        "reference-colorful-bunch"
+      ],
+      "provenance": "Direct visual inspection of this exact checked-in 480x360 JPEG; black letterbox bars cropped at y45..315. Bounds below are source JPEG pixels, not generic stage positions.",
+      "placements": [
+        {
+          "id": "mr_sun",
+          "bounds": [
+            207,
+            48,
+            55,
+            57
+          ],
+          "facing": "front",
+          "z": 0
+        },
+        {
+          "id": "mr_tree",
+          "bounds": [
+            320,
+            77,
+            108,
+            139
+          ],
+          "facing": "front",
+          "z": 1
+        },
+        {
+          "id": "jevin",
+          "bounds": [
+            0,
+            155,
+            59,
+            97
+          ],
+          "facing": "right",
+          "z": 2
+        },
+        {
+          "id": "brud",
+          "bounds": [
+            44,
+            93,
+            61,
+            120
+          ],
+          "facing": "right",
+          "z": 3
+        },
+        {
+          "id": "raddy",
+          "bounds": [
+            82,
+            135,
+            66,
+            96
+          ],
+          "facing": "right",
+          "z": 4
+        },
+        {
+          "id": "vineria",
+          "bounds": [
+            137,
+            93,
+            67,
+            91
+          ],
+          "facing": "right",
+          "z": 5
+        },
+        {
+          "id": "sky",
+          "bounds": [
+            157,
+            172,
+            61,
+            102
+          ],
+          "facing": "right",
+          "z": 6
+        },
+        {
+          "id": "pinki",
+          "bounds": [
+            31,
+            191,
+            62,
+            120
+          ],
+          "facing": "right",
+          "z": 7
+        },
+        {
+          "id": "oren",
+          "bounds": [
+            94,
+            187,
+            67,
+            117
+          ],
+          "facing": "right",
+          "z": 8
+        },
+        {
+          "id": "simon",
+          "bounds": [
+            367,
+            154,
+            97,
+            138
+          ],
+          "facing": "left",
+          "z": 9
+        }
+      ],
+      "props": [
+        {
+          "id": "computer-on-stand",
+          "image": "./assets/dance-menu/source-scenes/props/computer-on-stand-98080c8cbd1e.png",
+          "bounds": [
+            246,
+            101,
+            61,
+            99
+          ],
+          "z": 40,
+          "render": "literal-cover-cutout",
+          "source": "./assets/dance-menu/sprunki-cover.jpg",
+          "sourceSHA256": "1342ad1102d620da551e7a112a313f5c55251a7fb0e516570ee756828f1e7633",
+          "imageSHA256": "62ed9caa83071050a40e80300746ac77b4c7c1ba37507bf1877b834f36403c3c",
+          "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+          "opaquePixelCount": 2778,
+          "pixelCount": 6039,
+          "originalClipping": true
+        },
+        {
+          "id": "source-logo",
+          "image": "./assets/dance-menu/source-logo.png",
+          "bounds": [
+            226,
+            181,
+            128,
+            123
+          ],
+          "z": 100,
+          "render": "original-prop",
+          "measurement": {
+            "method": "Original transparent source-logo.png resized and alpha-masked against exact JPEG using OpenCV TM_SQDIFF_NORMED; grid widths110..155/heights95..125, ROI[200,170,180,145]",
+            "normalizedSquaredDifference": 0.025646798312664032,
+            "nextBestDifference": 0.06373072415590286,
+            "sourceSize": [
+              1600,
+              1530
+            ]
+          }
+        }
+      ],
+      "unresolved": [],
+      "scene": "standard"
+    },
+    {
+      "reference": "./assets/dance-menu/bf-mix-cover.jpg",
+      "size": [
+        480,
+        360
+      ],
+      "contentBounds": [
+        0,
+        45,
+        480,
+        270
+      ],
+      "trackIds": [
+        "reference-colorful-bunch-(bf-mix)"
+      ],
+      "provenance": "Direct visual inspection of this exact checked-in 480x360 JPEG; black letterbox bars cropped at y45..315. Bounds below are source JPEG pixels, not generic stage positions.",
+      "placements": [
+        {
+          "id": "simon",
+          "bounds": [
+            0,
+            108,
+            193,
+            207
+          ],
+          "facing": "right",
+          "z": 0
+        },
+        {
+          "id": "boyfriend",
+          "bounds": [
+            211,
+            112,
+            151,
+            203
+          ],
+          "facing": "left",
+          "z": 1
+        },
+        {
+          "id": "girlfriend",
+          "bounds": [
+            325,
+            116,
+            155,
+            199
+          ],
+          "facing": "left",
+          "z": 2
+        }
+      ],
+      "props": [],
+      "unresolved": [],
+      "scene": "bf"
+    },
+    {
+      "reference": "./assets/dance-menu/erect-cover.jpg",
+      "size": [
+        480,
+        360
+      ],
+      "contentBounds": [
+        0,
+        45,
+        480,
+        270
+      ],
+      "trackIds": [
+        "reference-colorful-bunch-erect"
+      ],
+      "provenance": "Direct visual inspection of this exact checked-in 480x360 JPEG; black letterbox bars cropped at y45..315. Bounds below are source JPEG pixels, not generic stage positions.",
+      "placements": [
+        {
+          "id": "simon",
+          "bounds": [
+            233,
+            80,
+            191,
+            235
+          ],
+          "facing": "front",
+          "z": 0
+        },
+        {
+          "id": "sky",
+          "bounds": [
+            379,
+            210,
+            89,
+            105
+          ],
+          "facing": "front",
+          "z": 1
+        }
+      ],
+      "props": [
+        {
+          "id": "clipped-white-eye-cameo",
+          "image": "./assets/dance-menu/source-scenes/props/clipped-white-eye-cameo-47b5f3ee1840.png",
+          "bounds": [
+            416,
+            45,
+            64,
+            138
+          ],
+          "z": 10,
+          "render": "literal-cover-cutout",
+          "source": "./assets/dance-menu/erect-cover.jpg",
+          "sourceSHA256": "54ff4a81291b896e95501d5b68c3cd989c3e07a2e7953386979464eb8ddfad28",
+          "imageSHA256": "0c58e950333523e6e79d06d73e032a7912f788653e5a32aa7768cb2bb1d60bef",
+          "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+          "opaquePixelCount": 7125,
+          "pixelCount": 8832,
+          "originalClipping": true
+        },
+        {
+          "id": "unidentified-pink-fragment",
+          "image": "./assets/dance-menu/source-scenes/props/unidentified-pink-fragment-0800524b03fa.png",
+          "bounds": [
+            0,
+            224,
+            44,
+            49
+          ],
+          "z": 20,
+          "render": "literal-cover-cutout",
+          "source": "./assets/dance-menu/erect-cover.jpg",
+          "sourceSHA256": "54ff4a81291b896e95501d5b68c3cd989c3e07a2e7953386979464eb8ddfad28",
+          "imageSHA256": "c405109c4b026621f59115bf2a25fc039717c37b0df546f69ef776918365db4c",
+          "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+          "opaquePixelCount": 1550,
+          "pixelCount": 2156,
+          "originalClipping": true
+        },
+        {
+          "id": "angled-monitor",
+          "image": "./assets/dance-menu/source-scenes/props/angled-monitor-119571c91acc.png",
+          "bounds": [
+            43,
+            222,
+            222,
+            93
+          ],
+          "z": 30,
+          "render": "literal-cover-cutout",
+          "source": "./assets/dance-menu/erect-cover.jpg",
+          "sourceSHA256": "54ff4a81291b896e95501d5b68c3cd989c3e07a2e7953386979464eb8ddfad28",
+          "imageSHA256": "35b1ad4ccd5313254cb04dcf49f905da062e2a23f19df717c96f0f64721669dc",
+          "maskMethod": "Binary alpha only: edge-connected green/sky/white background removal; retain connected original object; closed outline interiors preserved. Computer stand open sky/grass windows explicitly seeded below source y153, strips below y181 avoid overlapping source title. Monitor neighboring edge-connected yellow actor excluded. No inpaint, recolor, new pixels or invented body.",
+          "opaquePixelCount": 14782,
+          "pixelCount": 20646,
+          "originalClipping": true
+        }
+      ],
+      "unresolved": [],
+      "scene": "erect"
+    }
+  ],
+  "sourceSceneMetadata": "./assets/dance-menu/source-scenes/metadata.json"
+}

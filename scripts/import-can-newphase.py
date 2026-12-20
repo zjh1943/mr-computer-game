@@ -25,11 +25,12 @@ for char,name in names.items():
   geometry=dict(headX=float(np.mean(head)),footX=float(np.mean(feet)))
   sheet.alpha_composite(im,(i*320,0));provenance.append(dict(r,frame=i,frameDraw=draw,geometry=geometry))
  packed=io.BytesIO();sheet.save(packed,format='PNG',optimize=True);encoded=packed.getvalue();image='can-newphase-'+char+'-'+hashlib.sha256(encoded).hexdigest()[:10]+'.runtime.png';(O/image).write_bytes(encoded)
- # Health portraits use this actual new idle face instead of the old mod icon.
- first=sheet.crop((0,0,320,400));bb=first.getbbox();head=first.crop((bb[0],bb[1],bb[2],min(bb[3],bb[1]+round((bb[3]-bb[1])*.58))))
- head.thumbnail((145,145));icon=Image.new('RGBA',(300,150));icon.alpha_composite(head,((150-head.width)//2,150-head.height));icon.alpha_composite(head,(150+(150-head.width)//2,150-head.height));packed=io.BytesIO();icon.save(packed,format='PNG');encoded=packed.getvalue();iconname='icon-can-newphase-'+char+'-'+hashlib.sha256(encoded).hexdigest()[:10]+'.png';(O/iconname).write_bytes(encoded)
+ # Preserve original engine health strips, including their separate losing frame.
+ # A duplicated cropped idle face discards that source-authored state.
+ iconpath=('./assets/dance-reference/health-icons/computer.png' if char=='computer' else './assets/dance-video/original-can/icon-can-'+char+'.png')
+ originalicon=Image.open(R/iconpath);iconframes=max(1,originalicon.width//originalicon.height)
  animations={('idle' if p=='idle' else 'sing'+p.upper()):{'frames':[i],'fps':30,'loop':False,'sourcePose':p}for i,p in enumerate(poses)}
- art=dict(name=name,image='./assets/dance-video/original-can/'+image,cell=[320,400],columns=5,animations=animations,flip=False,originalSourceFrames=True,sourceAuthoredDirections=True,sourceVideoReconstruction=True,source='https://www.youtube.com/watch?v=Xp0wclT7zaA',observedPoses=provenance,icon=dict(image='./assets/dance-video/original-can/'+iconname,frames=2),sourceMethod='Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas.')
+ art=dict(name=name,image='./assets/dance-video/original-can/'+image,cell=[320,400],columns=5,animations=animations,flip=False,originalSourceFrames=True,sourceAuthoredDirections=True,sourceVideoReconstruction=True,source='https://www.youtube.com/watch?v=Xp0wclT7zaA',observedPoses=provenance,icon=dict(image=iconpath,frames=iconframes),sourceMethod='Observed video RGB plus explicitly documented source-reference contour tracing and donor registration around HUD. Reconstructed alpha; not original engine atlas.')
  metadata['can-newphase-'+char]=art;metadata['can-newphase-'+char+'-player']=dict(art)
  reviews.append((char,sheet))
 (O/'newphase-metadata.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2),encoding='utf8')

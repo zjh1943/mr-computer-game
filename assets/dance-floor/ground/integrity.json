@@ -1,0 +1,27 @@
+[
+  {
+    "source": "assets/vision/semantics/model_quantized.onnx",
+    "path": "assets/dance-floor/ground/model.onnx",
+    "sha256": "93abfec8b8abd77329f203726b231ee5e5d4c2d52c881a74ab1c1134d888c41d"
+  },
+  {
+    "source": "assets/vision/semantics/config.json",
+    "path": "assets/dance-floor/ground/config.json",
+    "sha256": "10f5c1551ee51cce4f18025b364a068784def077f1d29fefab3359c7c0fe909e"
+  },
+  {
+    "source": "assets/vision/depth/runtime/ort.wasm.bundle.min.mjs",
+    "path": "assets/dance-floor/ground/runtime/ort.wasm.bundle.min.mjs",
+    "sha256": "e53392ea5f0e654acf1866c16564b340661ed5d238f692c3c2bd40b940f924a2"
+  },
+  {
+    "source": "assets/vision/depth/runtime/ort-wasm-simd-threaded.mjs",
+    "path": "assets/dance-floor/ground/runtime/ort-wasm-simd-threaded.mjs",
+    "sha256": "30dd851d9c00622940500f71ddd2ff8820c5cb65270816080175b958705385a8"
+  },
+  {
+    "source": "assets/vision/depth/runtime/ort-wasm-simd-threaded.wasm",
+    "path": "assets/dance-floor/ground/runtime/ort-wasm-simd-threaded.wasm",
+    "sha256": "71aef04959c5c1b6de461b6538e2058e306610034a85aad2742d0c7fd4533fe4"
+  }
+]

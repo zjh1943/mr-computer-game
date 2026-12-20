@@ -1,0 +1,1628 @@
+{
+  "can-funki-wenda-evil": {
+    "image": "./assets/dance-video/original-can/can-funki-wenda-evil-bd0f0a163d.runtime.png",
+    "cell": [
+      320,
+      480
+    ],
+    "columns": 8,
+    "animations": {
+      "singDOWN": {
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "fps": 24,
+        "loop": false,
+        "sourcePrefix": "Down",
+        "sourceOffsets": [
+          256,
+          -194
+        ],
+        "sourceFrameCount": 15
+      },
+      "idle": {
+        "frames": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "fps": 24,
+        "loop": false,
+        "sourcePrefix": "Idle",
+        "sourceOffsets": [
+          172,
+          -41
+        ],
+        "sourceFrameCount": 24
+      },
+      "singLEFT": {
+        "frames": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "fps": 24,
+        "loop": false,
+        "sourcePrefix": "Left",
+        "sourceOffsets": [
+          345,
+          48
+        ],
+        "sourceFrameCount": 19
+      },
+      "singRIGHT": {
+        "frames": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74
+        ],
+        "fps": 24,
+        "loop": false,
+        "sourcePrefix": "right",
+        "sourceOffsets": [
+          112,
+          -36
+        ],
+        "sourceFrameCount": 17
+      },
+      "singUP": {
+        "frames": [
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93
+        ],
+        "fps": 24,
+        "loop": false,
+        "sourcePrefix": "uP",
+        "sourceOffsets": [
+          324,
+          181
+        ],
+        "sourceFrameCount": 19
+      }
+    },
+    "flip": false,
+    "sourceImage": "characters/SprunkiFNF",
+    "sourcePosition": [
+      155,
+      -62
+    ],
+    "sourceScale": 1,
+    "singDuration": 4,
+    "registration": {
+      "bounds": [
+        -345,
+        -181,
+        1019,
+        779
+      ],
+      "scale": 0.2287390029325513,
+      "originCell": [
+        82.9149560117302,
+        297.81231671554247
+      ],
+      "sourceUnitsPerCellPixel": 4.371794871794872,
+      "offsetsBaked": true,
+      "frames": [
+        {
+          "sourceFrame": "Down0000",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            6,
+            0
+          ],
+          "cellDraw": [
+            26,
+            342
+          ]
+        },
+        {
+          "sourceFrame": "Down0001",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            6,
+            0
+          ],
+          "cellDraw": [
+            26,
+            342
+          ]
+        },
+        {
+          "sourceFrame": "Down0002",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            13
+          ],
+          "cellDraw": [
+            24,
+            345
+          ]
+        },
+        {
+          "sourceFrame": "Down0003",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            13
+          ],
+          "cellDraw": [
+            24,
+            345
+          ]
+        },
+        {
+          "sourceFrame": "Down0004",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            8
+          ],
+          "cellDraw": [
+            24,
+            344
+          ]
+        },
+        {
+          "sourceFrame": "Down0005",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            8
+          ],
+          "cellDraw": [
+            24,
+            344
+          ]
+        },
+        {
+          "sourceFrame": "Down0006",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            3
+          ],
+          "cellDraw": [
+            24,
+            343
+          ]
+        },
+        {
+          "sourceFrame": "Down0007",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            3
+          ],
+          "cellDraw": [
+            24,
+            343
+          ]
+        },
+        {
+          "sourceFrame": "Down0008",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            3
+          ],
+          "cellDraw": [
+            24,
+            343
+          ]
+        },
+        {
+          "sourceFrame": "Down0009",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            1
+          ],
+          "cellDraw": [
+            24,
+            342
+          ]
+        },
+        {
+          "sourceFrame": "Down0010",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            1
+          ],
+          "cellDraw": [
+            24,
+            342
+          ]
+        },
+        {
+          "sourceFrame": "Down0011",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            1
+          ],
+          "cellDraw": [
+            24,
+            342
+          ]
+        },
+        {
+          "sourceFrame": "Down0012",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            2
+          ],
+          "cellDraw": [
+            24,
+            343
+          ]
+        },
+        {
+          "sourceFrame": "Down0013",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            2
+          ],
+          "cellDraw": [
+            24,
+            343
+          ]
+        },
+        {
+          "sourceFrame": "Down0014",
+          "sourceOffsets": [
+            256,
+            -194
+          ],
+          "sourceTrim": [
+            0,
+            2
+          ],
+          "cellDraw": [
+            24,
+            343
+          ]
+        },
+        {
+          "sourceFrame": "Idle0000",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            0,
+            61
+          ],
+          "cellDraw": [
+            44,
+            321
+          ]
+        },
+        {
+          "sourceFrame": "Idle0001",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            0,
+            61
+          ],
+          "cellDraw": [
+            44,
+            321
+          ]
+        },
+        {
+          "sourceFrame": "Idle0002",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            20,
+            62
+          ],
+          "cellDraw": [
+            48,
+            322
+          ]
+        },
+        {
+          "sourceFrame": "Idle0003",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            20,
+            62
+          ],
+          "cellDraw": [
+            48,
+            322
+          ]
+        },
+        {
+          "sourceFrame": "Idle0004",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            20,
+            62
+          ],
+          "cellDraw": [
+            48,
+            322
+          ]
+        },
+        {
+          "sourceFrame": "Idle0005",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            37,
+            64
+          ],
+          "cellDraw": [
+            52,
+            322
+          ]
+        },
+        {
+          "sourceFrame": "Idle0006",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            37,
+            64
+          ],
+          "cellDraw": [
+            52,
+            322
+          ]
+        },
+        {
+          "sourceFrame": "Idle0007",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            37,
+            54
+          ],
+          "cellDraw": [
+            52,
+            320
+          ]
+        },
+        {
+          "sourceFrame": "Idle0008",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            33,
+            54
+          ],
+          "cellDraw": [
+            51,
+            320
+          ]
+        },
+        {
+          "sourceFrame": "Idle0009",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            33,
+            23
+          ],
+          "cellDraw": [
+            51,
+            312
+          ]
+        },
+        {
+          "sourceFrame": "Idle0010",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            33,
+            23
+          ],
+          "cellDraw": [
+            51,
+            312
+          ]
+        },
+        {
+          "sourceFrame": "Idle0011",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            16,
+            6
+          ],
+          "cellDraw": [
+            47,
+            309
+          ]
+        },
+        {
+          "sourceFrame": "Idle0012",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            16,
+            6
+          ],
+          "cellDraw": [
+            47,
+            309
+          ]
+        },
+        {
+          "sourceFrame": "Idle0013",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            16,
+            6
+          ],
+          "cellDraw": [
+            47,
+            309
+          ]
+        },
+        {
+          "sourceFrame": "Idle0014",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            13,
+            2
+          ],
+          "cellDraw": [
+            47,
+            308
+          ]
+        },
+        {
+          "sourceFrame": "Idle0015",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            13,
+            2
+          ],
+          "cellDraw": [
+            47,
+            308
+          ]
+        },
+        {
+          "sourceFrame": "Idle0016",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            13,
+            2
+          ],
+          "cellDraw": [
+            47,
+            308
+          ]
+        },
+        {
+          "sourceFrame": "Idle0017",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            13,
+            2
+          ],
+          "cellDraw": [
+            47,
+            308
+          ]
+        },
+        {
+          "sourceFrame": "Idle0018",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            11,
+            0
+          ],
+          "cellDraw": [
+            46,
+            307
+          ]
+        },
+        {
+          "sourceFrame": "Idle0019",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            11,
+            0
+          ],
+          "cellDraw": [
+            46,
+            307
+          ]
+        },
+        {
+          "sourceFrame": "Idle0020",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            11,
+            0
+          ],
+          "cellDraw": [
+            46,
+            307
+          ]
+        },
+        {
+          "sourceFrame": "Idle0021",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            11,
+            0
+          ],
+          "cellDraw": [
+            46,
+            307
+          ]
+        },
+        {
+          "sourceFrame": "Idle0022",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            11,
+            0
+          ],
+          "cellDraw": [
+            46,
+            307
+          ]
+        },
+        {
+          "sourceFrame": "Idle0023",
+          "sourceOffsets": [
+            172,
+            -41
+          ],
+          "sourceTrim": [
+            11,
+            0
+          ],
+          "cellDraw": [
+            46,
+            307
+          ]
+        },
+        {
+          "sourceFrame": "Left0000",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            44,
+            19
+          ],
+          "cellDraw": [
+            14,
+            291
+          ]
+        },
+        {
+          "sourceFrame": "Left0001",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            44,
+            19
+          ],
+          "cellDraw": [
+            14,
+            291
+          ]
+        },
+        {
+          "sourceFrame": "Left0002",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            44,
+            0
+          ],
+          "cellDraw": [
+            14,
+            287
+          ]
+        },
+        {
+          "sourceFrame": "Left0003",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            6,
+            0
+          ],
+          "cellDraw": [
+            5,
+            287
+          ]
+        },
+        {
+          "sourceFrame": "Left0004",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            6,
+            25
+          ],
+          "cellDraw": [
+            5,
+            293
+          ]
+        },
+        {
+          "sourceFrame": "Left0005",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            6,
+            25
+          ],
+          "cellDraw": [
+            5,
+            293
+          ]
+        },
+        {
+          "sourceFrame": "Left0006",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            0,
+            39
+          ],
+          "cellDraw": [
+            4,
+            296
+          ]
+        },
+        {
+          "sourceFrame": "Left0007",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            0,
+            39
+          ],
+          "cellDraw": [
+            4,
+            296
+          ]
+        },
+        {
+          "sourceFrame": "Left0008",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            0,
+            39
+          ],
+          "cellDraw": [
+            4,
+            296
+          ]
+        },
+        {
+          "sourceFrame": "Left0009",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            27,
+            42
+          ],
+          "cellDraw": [
+            10,
+            296
+          ]
+        },
+        {
+          "sourceFrame": "Left0010",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            27,
+            42
+          ],
+          "cellDraw": [
+            10,
+            296
+          ]
+        },
+        {
+          "sourceFrame": "Left0011",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            27,
+            42
+          ],
+          "cellDraw": [
+            10,
+            296
+          ]
+        },
+        {
+          "sourceFrame": "Left0012",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            47,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "Left0013",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            47,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "Left0014",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            47,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "Left0015",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            49,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "Left0016",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            49,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "Left0017",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            49,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "Left0018",
+          "sourceOffsets": [
+            345,
+            48
+          ],
+          "sourceTrim": [
+            49,
+            36
+          ],
+          "cellDraw": [
+            15,
+            295
+          ]
+        },
+        {
+          "sourceFrame": "right0000",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            0,
+            0
+          ],
+          "cellDraw": [
+            57,
+            306
+          ]
+        },
+        {
+          "sourceFrame": "right0001",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            0,
+            0
+          ],
+          "cellDraw": [
+            57,
+            306
+          ]
+        },
+        {
+          "sourceFrame": "right0002",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            18,
+            28
+          ],
+          "cellDraw": [
+            61,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0003",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            18,
+            28
+          ],
+          "cellDraw": [
+            61,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0004",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            18,
+            53
+          ],
+          "cellDraw": [
+            61,
+            318
+          ]
+        },
+        {
+          "sourceFrame": "right0005",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            42,
+            53
+          ],
+          "cellDraw": [
+            67,
+            318
+          ]
+        },
+        {
+          "sourceFrame": "right0006",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            42,
+            52
+          ],
+          "cellDraw": [
+            67,
+            318
+          ]
+        },
+        {
+          "sourceFrame": "right0007",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            42,
+            52
+          ],
+          "cellDraw": [
+            67,
+            318
+          ]
+        },
+        {
+          "sourceFrame": "right0008",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            55,
+            33
+          ],
+          "cellDraw": [
+            70,
+            314
+          ]
+        },
+        {
+          "sourceFrame": "right0009",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            55,
+            33
+          ],
+          "cellDraw": [
+            70,
+            314
+          ]
+        },
+        {
+          "sourceFrame": "right0010",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            55,
+            33
+          ],
+          "cellDraw": [
+            70,
+            314
+          ]
+        },
+        {
+          "sourceFrame": "right0011",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            50,
+            29
+          ],
+          "cellDraw": [
+            69,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0012",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            50,
+            29
+          ],
+          "cellDraw": [
+            69,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0013",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            50,
+            29
+          ],
+          "cellDraw": [
+            69,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0014",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            45,
+            31
+          ],
+          "cellDraw": [
+            68,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0015",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            45,
+            31
+          ],
+          "cellDraw": [
+            68,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "right0016",
+          "sourceOffsets": [
+            112,
+            -36
+          ],
+          "sourceTrim": [
+            45,
+            31
+          ],
+          "cellDraw": [
+            68,
+            313
+          ]
+        },
+        {
+          "sourceFrame": "uP0000",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            0,
+            11
+          ],
+          "cellDraw": [
+            9,
+            259
+          ]
+        },
+        {
+          "sourceFrame": "uP0001",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            0,
+            11
+          ],
+          "cellDraw": [
+            9,
+            259
+          ]
+        },
+        {
+          "sourceFrame": "uP0002",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            90,
+            0
+          ],
+          "cellDraw": [
+            29,
+            256
+          ]
+        },
+        {
+          "sourceFrame": "uP0003",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            90,
+            0
+          ],
+          "cellDraw": [
+            29,
+            256
+          ]
+        },
+        {
+          "sourceFrame": "uP0004",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            148,
+            12
+          ],
+          "cellDraw": [
+            43,
+            259
+          ]
+        },
+        {
+          "sourceFrame": "uP0005",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            148,
+            12
+          ],
+          "cellDraw": [
+            43,
+            259
+          ]
+        },
+        {
+          "sourceFrame": "uP0006",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            164,
+            23
+          ],
+          "cellDraw": [
+            46,
+            262
+          ]
+        },
+        {
+          "sourceFrame": "uP0007",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            164,
+            23
+          ],
+          "cellDraw": [
+            46,
+            262
+          ]
+        },
+        {
+          "sourceFrame": "uP0008",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            164,
+            23
+          ],
+          "cellDraw": [
+            46,
+            262
+          ]
+        },
+        {
+          "sourceFrame": "uP0009",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            142,
+            22
+          ],
+          "cellDraw": [
+            41,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0010",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            142,
+            22
+          ],
+          "cellDraw": [
+            41,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0011",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            142,
+            22
+          ],
+          "cellDraw": [
+            41,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0012",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            129,
+            19
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0013",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            129,
+            19
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0014",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            129,
+            19
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0015",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            127,
+            18
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0016",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            127,
+            18
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0017",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            127,
+            18
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        },
+        {
+          "sourceFrame": "uP0018",
+          "sourceOffsets": [
+            324,
+            181
+          ],
+          "sourceTrim": [
+            127,
+            18
+          ],
+          "cellDraw": [
+            38,
+            261
+          ]
+        }
+      ]
+    },
+    "name": "温达·恐怖",
+    "originalSourceFrames": true,
+    "sourceAuthoredDirections": true,
+    "source": "https://gamebanana.com/mods/556060",
+    "sourceConfig": "./assets/dance-video/original-can/source/can-funki-wenda-evil/character.json",
+    "sourceXml": "./assets/dance-video/original-can/source/can-funki-wenda-evil/atlas.xml",
+    "sourceAtlas": "./assets/dance-video/original-can/source/can-funki-wenda-evil/atlas.png",
+    "icon": {
+      "image": "./assets/dance-video/original-can/icon-can-funki-wenda-evil.png",
+      "frames": 2
+    },
+    "sourceMatch": {
+      "video": "CWK0QuJANsk",
+      "segments": [
+        {
+          "side": "player",
+          "time": 0
+        },
+        {
+          "side": "player",
+          "time": 57.8
+        }
+      ],
+      "engineCharacter": "wendaEVIL",
+      "atlas": "characters/SprunkiFNF",
+      "note": "The cover visually reuses Funki wendaEVIL in the slots previously labeled gray/horror. Source identity is retained."
+    }
+  }
+}

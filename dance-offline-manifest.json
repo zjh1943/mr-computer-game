@@ -1,7 +1,7 @@
 {
-  "version": "20261220-floor-menu2",
+  "version": "20261220-floor-auto1",
   "songs": 15,
-  "bytes": 346934719,
+  "bytes": 346940225,
   "assets": [
     "/app.js",
     "/arcade-games.js",

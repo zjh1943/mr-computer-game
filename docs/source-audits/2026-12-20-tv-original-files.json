@@ -1,0 +1,227 @@
+{
+  "checkedAt": "2026-12-20",
+  "video": "https://www.youtube.com/watch?v=viyK3zCJzkM",
+  "archives": [
+    {
+      "name": "Bluey Can Can",
+      "url": "https://gamebanana.com/mods/434694",
+      "localFile": "tmp/timeline-review/bluey-can-original.zip",
+      "bytes": 10013202,
+      "sha256": "db53bf20ab6bf9c78310159aa502f0379d9b3a45e48a76acd26e665b5bc17651",
+      "entries": 35,
+      "sourceFiles": 20,
+      "tvNamedCandidates": []
+    },
+    {
+      "name": "Funki complete",
+      "url": "https://gamebanana.com/mods/556060",
+      "localFile": "tmp/newphase-exact/funki-complete.rar",
+      "bytes": 185421868,
+      "sha256": "67c66406014e129a5179133441e456a7736a8672cd34e4a6bba9056a3f861066",
+      "entries": 924,
+      "sourceFiles": 333,
+      "tvNamedCandidates": []
+    },
+    {
+      "name": "Funki FLA sources",
+      "url": "https://gamebanana.com/mods/556060",
+      "localFile": "tmp/newphase-exact/flas_funki.zip",
+      "bytes": 36978596,
+      "sha256": "caaeccd19c124a7ebd1c42eaa655bfa3aa583f2decdde87fbc41634f2b2ac5e1",
+      "entries": 17,
+      "sourceFiles": 17,
+      "tvNamedCandidates": []
+    },
+    {
+      "name": "Sprunki Funky",
+      "url": "https://gamebanana.com/mods/556586",
+      "localFile": "tmp/timeline-review/sprunki-funky-original.zip",
+      "bytes": 79580128,
+      "sha256": "15179ebef0d62028397a489504241e1b369697447640c04176bec66c832a64bf",
+      "entries": 220,
+      "sourceFiles": 79,
+      "tvNamedCandidates": []
+    },
+    {
+      "name": "Yet Another Sprunki FNF Mod",
+      "url": "https://gamebanana.com/mods/585004",
+      "localFile": "outputs/sprunki-reference.zip",
+      "bytes": 221732376,
+      "sha256": "09df720ebf470c1836f0a204678906bbbde4b93af7f2c797079412baa5c4deeb",
+      "entries": 1340,
+      "sourceFiles": 688,
+      "tvNamedCandidates": []
+    }
+  ],
+  "missing": [
+    {
+      "time": 0,
+      "side": "dad",
+      "character": "oren",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 11.1333,
+      "side": "dad",
+      "character": "raddy",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 20.9333,
+      "side": "dad",
+      "character": "funbot",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 29.9333,
+      "side": "dad",
+      "character": "gray",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 39.7333,
+      "side": "dad",
+      "character": "simon",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 49.8667,
+      "side": "dad",
+      "character": "brud",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 57.2667,
+      "side": "dad",
+      "character": "clukr",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 63.4667,
+      "side": "dad",
+      "character": "sky",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 72.9333,
+      "side": "dad",
+      "character": "durple",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 82.2,
+      "side": "dad",
+      "character": "tunner",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    },
+    {
+      "time": 87,
+      "side": "dad",
+      "character": "wenda",
+      "variant": "tv",
+      "assignedAsset": "video-art-tv-oren",
+      "required": [
+        "original PNG/XML or FLA",
+        "original idle animation",
+        "original LEFT/DOWN/UP/RIGHT animations",
+        "source registration/FPS/offsets",
+        "original health icon"
+      ]
+    }
+  ],
+  "existingAssetEvidence": {
+    "path": "scripts/build-new-dance-art.py",
+    "finding": "The script explicitly identifies the six-column source sheets as imagegen assets, then interpolates idle and singing transforms. These are not original creator frames. Ten later TV roles also point to the same video-art-tv-oren asset."
+  },
+  "sourceRoutes": {
+    "baseMod": "Video description links Bluey Can Can only; no matching TV cast in its archive.",
+    "relatedMicrowaveVideo": "https://www.youtube.com/watch?v=pj7g8SMOEFg",
+    "relatedCocrea": "https://cocrea.world/@BlZorg/Incredibox-Sprunkiocreal1",
+    "cocreaResult": "Prior saved response is a 404. Related ordinary OC-Real characters are not this microwave cast.",
+    "authorAbout": "https://www.youtube.com/@TheCaptainRB/about",
+    "authorAboutResult": "Fetched again 2026-12-20: no public source download link found."
+  },
+  "limitations": "Filename inventory is not a proof that no public source exists. Previously extracted creator atlases and visual reviews are retained; none verifies the missing TV cast. No generated or unrelated replacement has been imported in this pass.",
+  "runtimeChanged": false,
+  "published": false
+}

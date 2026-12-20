@@ -1,6 +1,8 @@
 # Camera floor controls — 2026-12-20
 
-The four lanes are one horizontal floor mat: left, down, up, right. Four user-selected camera-image corners define a projective mapping; the preview divisions use its inverse. The game draws a flat perspective mat and sends each landing to the existing chart judgment for both cooperating sides. Empty/wrong-direction input cannot score or sing.
+The four lanes are one horizontal floor mat: left, down, up, right. Four user-selected camera-image corners define a projective mapping; the preview divisions use its inverse. The game draws a flat perspective mat and sends each landing to the existing player-chart judgment. Empty/wrong-direction input cannot score or sing.
+
+`20261220-floor-menu2`: Floor play is now a choice beside solo play in the song picker's mode select. OK enters the chosen game's scene before opening calibration; successful calibration starts the normal countdown and local song. Cancelling setup returns to song selection. The standalone menu-side camera entry has been removed. Only our chart feeds the floor mat; the opponent performs automatically without a second arrow bank. The live camera stays in the calibration preview, never becomes the game background. Left/right source scenes and characters remain visible.
 
 Calibration and round transitions start with feet disarmed. A visible lift (also corroborated by hip-relative leg extension when available) arms a new landing. Remaining on a tile never repeats a press; sliding across a tile boundary, crouching with feet planted, or reacquiring a lost track does not arm one. Short tracking gaps preserve an already judged sustained note. Holds never award extra head points. Loss of recognized ground pauses the round.
 

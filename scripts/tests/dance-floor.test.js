@@ -1,5 +1,10 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const floor=require('../../dance-floor.js');
+test('the floor mat only exposes our chart, with no opponent arrow bank',()=>{
+ const ours=[{lane:1,time:2}],opponent=[{lane:3,time:2}];
+ assert.deepEqual(floor.floorNotes({right:ours,left:opponent}),ours);
+ assert.deepEqual(floor.floorNotes({left:opponent}),[]);
+});
 test('standing at calibration or sliding across a boundary cannot create a stamp',()=>{
  const contacts=floor.createFootContacts(),feet=[{id:0,x:.24,y:.75},{id:1,x:.8,y:.75}],map=p=>p;
  assert(contacts.calibrate(feet,map));

@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict'),floor=require('../../dance-floor.js');
-test('recognized ground and feet start the selected song once and draw its falling notes',async()=>{
+for(const cropped of [false,true])test(cropped?'cropped lower legs start the song with estimated contacts':'recognized ground and feet start the selected song once and draw its falling notes',async()=>{
  let frame,worker,starts=0,arrows=0;
  class Element{
   constructor(){this.children=[];this.nodes=new Map();this.dataset={};this.options=[];this.value='';this.classList={toggle(){}};this.clientWidth=1000;this.clientHeight=600;this.readyState=2;this.videoWidth=640;this.videoHeight=480;this.currentTime=0;}
@@ -17,9 +17,15 @@ test('recognized ground and feet start the selected song once and draw its falli
   const landmarks=Array.from({length:33},()=>({x:.5,y:.8,visibility:0}));
   for(const i of [27,29,31])landmarks[i]={x:.42,y:.82,visibility:1};
   for(const i of [28,30,32])landmarks[i]={x:.58,y:.85,visibility:1};
+  if(cropped){
+   for(const i of [27,28,29,30,31,32])landmarks[i].visibility=0;
+   for(const [id,x] of [[0,.42],[1,.58]]){
+    landmarks[23+id]={x,y:.5,visibility:1};landmarks[25+id]={x,y:.78,visibility:1};
+   }
+  }
   const api=floor.mount({host,stage,getLayout:()=> 'desktop',getState:()=>state,hit(){},release(){},onMode(){},
    drawArrow(){arrows++;},loadTracker:async()=>({detectForVideo:()=>({landmarks:[landmarks]}),close(){}}),
-   createGroundWorker:()=>worker={terminate(){},postMessage(){this.onmessage({data:{type:'ground',width:20,height:20,mask:new Uint8Array(400).fill(1)}});}},
+   createGroundWorker:()=>worker={terminate(){},postMessage(){if(!cropped)this.onmessage({data:{type:'ground',width:20,height:20,mask:new Uint8Array(400).fill(1)}});}},
    start:()=>{starts++;state.running=true;}});
   api.enter(()=>{starts++;state.running=true;});
   const panel=host.children[1];await panel.querySelector('[data-action=camera]').onclick();

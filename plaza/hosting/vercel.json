@@ -1,0 +1,1 @@
+{"regions":["hkg1"],"rewrites":[{"source":"/plaza-api/:route","destination":"/api/game?route=:route"}],"headers":[{"source":"/plaza-bundle.js","headers":[{"key":"Cache-Control","value":"no-cache"}]}]}

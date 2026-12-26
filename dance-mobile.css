@@ -64,3 +64,234 @@
 .dance-split-touch .dance-stage .dance-targets{translate:none!important}
 .dance-tablet-mode.dance-mobile-fallback>.dance-stage,.dance-tablet-mode.dance-system-fullscreen>.dance-stage{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;aspect-ratio:auto!important;border:0!important;border-radius:0!important}.dance-tablet-mode.dance-system-fullscreen>.dance-toolbar>.dance-mobile-fullscreen-toggle,.dance-tablet-mode.dance-mobile-fallback>.dance-toolbar>.dance-mobile-fullscreen-toggle{display:block!important}.dance-tablet-mode.dance-system-fullscreen>.dance-toolbar>.dance-fullscreen-toggle{display:none!important}.dance-mobile-fallback.dance-menu-open>.dance-menu{display:block!important}.dance-mobile-fallback>.dance-round-result:not([hidden]){display:flex!important}.dance-mobile-fallback>.dance-round-exit{display:block!important}
 .dance-system-fullscreen.dance-menu-open>.dance-menu{display:block!important}.dance-system-fullscreen>.dance-round-result:not([hidden]){display:flex!important}.dance-system-fullscreen>.dance-round-exit{display:block!important}
+
+/* One playfield, with four lanes for solo and eight for local duel. */
+.dance-cinematic.dance-split-touch .dance-stage .dance-lanes {
+  inset:0 !important; width:auto !important; height:auto !important;
+  gap:0 !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+}
+.dance-cinematic.dance-split-touch:not(.dance-duel-mode) .dance-stage .dance-lanes {
+  grid-template-columns:minmax(0,1fr) !important;
+}
+.dance-cinematic.dance-split-touch:not(.dance-duel-mode) .dance-stage .dance-opponent-bank {
+  display:none !important;
+}
+.dance-cinematic.dance-split-touch:not(.dance-duel-mode) .dance-stage .dance-player-bank {
+  grid-column:1 !important;
+}
+.dance-cinematic.dance-split-touch .dance-stage .dance-targets {
+  top:11% !important; bottom:auto !important; left:0 !important; right:0 !important;
+  height:clamp(44px,7.5vw,88px) !important; transform:translateY(-50%) !important;
+}
+.dance-cinematic.dance-split-touch .dance-stage .dance-targets img {
+  height:100% !important; max-height:none !important; object-fit:contain !important;
+}
+.dance-cinematic.dance-split-touch .dance-stage .dance-tablet-pad,
+.dance-mobile-mode .dance-stage .dance-touch-pad {
+  position:absolute !important; inset:0 !important; width:100% !important;
+  height:100% !important; max-width:none !important; gap:0 !important;
+  margin:0 !important; z-index:50; touch-action:none;
+}
+.dance-cinematic.dance-split-touch .dance-stage .dance-tablet-pad {
+  display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+}
+.dance-cinematic.dance-split-touch:not(.dance-duel-mode) .dance-stage .dance-tablet-pad {
+  grid-template-columns:minmax(0,1fr) !important;
+}
+.dance-tablet-touch-bank[hidden] { display:none !important; }
+.dance-cinematic.dance-split-touch .dance-tablet-touch-bank {
+  min-width:0; min-height:0; gap:0; grid-template-columns:repeat(4,minmax(0,1fr));
+}
+.dance-cinematic.dance-split-touch .dance-tablet-touch-bank > button,
+.dance-mobile-mode .dance-touch-direction {
+  min-width:0; min-height:0; touch-action:none; border-radius:0 !important;
+}
+.dance-cinematic.dance-split-touch .dance-tablet-touch-bank::after { display:none; }
+.dance-cinematic.dance-split-touch .dance-tablet-touch-bank > button:focus-visible {
+  outline:3px solid white; outline-offset:-3px;
+}
+.dance-cinematic.dance-watch-mode .dance-stage .dance-tablet-pad,
+.dance-cinematic.dance-watch-mode .dance-stage .dance-touch-pad { display:none !important; }
+
+/* Yet Another Sprunki uses a black receptor bar around the original stage. */
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) > .dance-stage:not(.dance-rainbrawl-stage):not(.friend-safe-stage) {
+  background:#111 !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) > .dance-stage::after {
+  display:none !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-mobile-world {
+  display:block !important; position:absolute !important;
+  inset:23% 3.3% 5.5% !important; width:auto !important; height:auto !important;
+  background:#111 var(--yas-stage-back) center / cover no-repeat !important;
+  translate:none !important; transform:none !important; z-index:3;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .yas-stage-front {
+  clip-path:inset(18.1% 0 11.2%);
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-lanes {
+  inset:0 3.3% 5.5% !important; width:auto !important; height:auto !important;
+  display:grid !important; gap:0 !important; scale:1 !important; transform:none !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+}
+.dance-cinematic.dance-yas-stage.dance-split-touch:not(.dance-duel-mode):not(.dance-source-variant) .dance-stage .dance-lanes {
+  grid-template-columns:minmax(0,1fr) !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-bank {
+  position:relative !important; inset:auto !important; grid-row:1 !important;
+  width:100% !important; height:100% !important; max-width:none !important;
+  margin:0 !important; border:0 !important; background:transparent !important;
+  box-shadow:none !important; overflow:visible !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-bank > b {
+  display:none !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-opponent-bank {
+  grid-column:1 !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-player-bank {
+  grid-column:2 !important;
+}
+.dance-cinematic.dance-yas-stage.dance-split-touch:not(.dance-duel-mode):not(.dance-source-variant) .dance-stage .dance-player-bank {
+  grid-column:1 !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-duel-mode):not(.dance-source-variant):not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-player-bank {
+  width:100% !important;
+}
+.dance-cinematic.dance-yas-stage.dance-split-touch:not(.dance-duel-mode):not(.dance-source-variant) .dance-stage .dance-opponent-bank,
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-divider {
+  display:none !important;
+}
+.dance-cinematic.dance-yas-stage.dance-watch-mode:not(.dance-source-variant) .dance-stage .dance-lanes {
+  display:none !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-targets {
+  top:16% !important; bottom:auto !important; left:15% !important; right:15% !important;
+  height:clamp(34px, min(8vw,14dvh), 145px) !important;
+  display:grid !important; grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+  grid-template-rows:minmax(0,1fr) !important; gap:0 !important;
+  translate:none !important; transform:translateY(-50%) !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-targets > *,
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-targets img {
+  width:100% !important; height:100% !important; min-width:0 !important;
+  min-height:0 !important; max-height:none !important; object-fit:contain !important;
+}
+.dance-yas-clock { display:none; }
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-yas-clock {
+  display:block; position:absolute; top:2.5%; left:35%; width:30%; z-index:15;
+  text-align:center; color:#fff; background:#080808; pointer-events:none;
+  font:900 clamp(15px,3dvh,36px)/1 DancePixel,monospace; text-shadow:2px 2px #000;
+}
+@media (max-width:768px) {
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-duel-mode):not(.dance-source-variant) .dance-stage .dance-targets {
+    left:7% !important; right:7% !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode).dance-duel-mode:not(.dance-source-variant) .dance-stage .dance-targets {
+    left:2% !important; right:2% !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-player,
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-rival > div {
+    bottom:9% !important; height:72% !important; width:32% !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-rival > div[data-role="dad"] { left:0 !important; }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-rival > div[data-role="gf"] { left:34% !important; }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-player { left:68% !important; }
+}
+
+/* Match the framing of the Colorful Bunch stage. */
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-mobile-world {
+  overflow:hidden;
+  background-size:cover !important;
+  background-position:center bottom !important;
+}
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .yas-stage-front {
+  display:none !important;
+}
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player,
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div {
+  bottom:0 !important; height:94% !important; width:28% !important;
+}
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="dad"] { left:20% !important; }
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="gf"] { left:35% !important; }
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player {
+  left:66% !important; width:36% !important;
+}
+.dance-cinematic.dance-yas-stage[data-dance-visual="yas-colorful-bunch"] .dance-stage :is(.dance-player,.dance-rival > div) > small { display:none !important; }
+@media (max-width:768px) {
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode)[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-mobile-world {
+    background-size:cover !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-targets {
+    height:clamp(48px,12vw,76px) !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode)[data-dance-visual="yas-colorful-bunch"] .dance-stage :is(.dance-player,.dance-rival > div) {
+    height:74% !important; width:32% !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode)[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="dad"] { left:0 !important; }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode)[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="gf"] { left:34% !important; }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode)[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player {
+    left:68% !important; width:32% !important;
+  }
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) > .dance-battle {
+  left:27% !important; width:46% !important;
+}
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-tablet-touch-bank > button:not([data-lit="true"]),
+.dance-cinematic.dance-yas-stage:not(.dance-source-variant) .dance-stage .dance-touch-direction:not([data-lit="true"]) {
+  background:transparent !important;
+}
+.dance-cinematic.dance-yas-stage .dance-round-exit {
+  color:#eee; background:#181818e8; border-color:#555; font-size:12px;
+  top:8px !important; right:76px !important; padding:5px 9px;
+}
+.dance-cinematic.dance-yas-stage > .dance-fullscreen-toggle {
+  top:8px !important; right:8px !important; padding:5px 9px; font-size:12px;
+}
+.dance-cinematic.dance-yas-stage > .dance-floor-entry {
+  top:8px !important; right:146px !important; padding:5px 9px; font-size:12px;
+}
+@media (max-width:768px) {
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode) .dance-round-exit { right:66px !important; }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode) > .dance-floor-entry {
+    top:auto !important; bottom:4px; left:4px; right:auto !important;
+  }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode) > .dance-fullscreen-toggle { right:4px !important; }
+  .dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode) .dance-yas-clock { left:4%; width:24%; }
+}
+
+/* Desktop keeps both performers' receptor banks, including during solo play. */
+.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode):not(.dance-watch-mode):not(.friend-safe-stage):not(.dance-video-solo-stage):not(.dance-source-playback) .dance-stage .dance-lanes {
+  display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:0 !important;
+}
+.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode):not(.friend-safe-stage):not(.dance-video-solo-stage):not(.dance-source-playback) .dance-stage .dance-bank {
+  display:block !important; position:relative !important; inset:auto !important;
+  width:100% !important; height:100% !important; max-width:none !important;
+}
+.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode):not(.friend-safe-stage):not(.dance-video-solo-stage):not(.dance-source-playback) .dance-stage .dance-opponent-bank { grid-column:1 !important; grid-row:1 !important; }
+.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode):not(.friend-safe-stage):not(.dance-video-solo-stage):not(.dance-source-playback) .dance-stage .dance-player-bank { grid-column:2 !important; grid-row:1 !important; }
+.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-divider { display:none !important; }
+.dance-cinematic.dance-watch-mode:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-lanes { display:none !important; }
+
+/* Touch play uses one downward stream and four full-height zones per player. */
+.dance-cinematic:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-playback):not(.dance-source-variant) .dance-stage .dance-targets {
+  top:auto !important; bottom:8% !important; left:0 !important; right:0 !important;
+  height:clamp(48px,8dvh,88px) !important; transform:none !important; translate:none !important;
+  grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:0 !important;
+}
+.dance-cinematic:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-playback):not(.dance-source-variant) .dance-stage .dance-targets img {
+  width:100% !important; height:100% !important; min-height:0 !important;
+  max-height:none !important; object-fit:contain !important;
+}
+.dance-cinematic.dance-tablet-mode:not(.dance-watch-mode) .dance-stage .dance-tablet-touch-bank > button,
+.dance-cinematic.dance-mobile-mode:not(.dance-watch-mode) .dance-stage .dance-touch-direction {
+  border:0 !important; border-left:1px solid color-mix(in srgb,var(--touch-color) 50%,transparent) !important;
+}
+.dance-cinematic.dance-tablet-mode .dance-stage .dance-tablet-touch-bank > button:not([data-lit="true"]),
+.dance-cinematic.dance-mobile-mode .dance-stage .dance-touch-direction:not([data-lit="true"]) {
+  background:color-mix(in srgb,var(--touch-color) 5%,transparent) !important;
+}
+.dance-cinematic.dance-yas-stage:is(.dance-mobile-mode,.dance-tablet-mode):not(.dance-source-variant) .dance-stage .dance-mobile-world {
+  inset:9% 1% 5.5% !important;
+}

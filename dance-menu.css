@@ -161,3 +161,114 @@
 .dance-menu .dance-menu-cast{display:none!important}
 
 .dance-picker-banner{position:relative}.dance-preview-native{position:absolute;inset:0;margin:auto;background:#050505;overflow:hidden}.dance-preview-native[hidden]{display:none!important}.dance-picker-banner.has-native-preview>img{display:none!important}.dance-preview-native .dance-stage{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;border:0!important;border-radius:0!important;aspect-ratio:auto!important}.dance-preview-native canvas{pointer-events:none}
+/* Local Yet Another Sprunki stage layers. */
+.dance-yas-stage .dance-stage,
+.dance-yas-stage.dance-tablet-mode .dance-stage {
+  background: #111 var(--yas-stage-back) center / cover no-repeat !important;
+}
+.dance-cinematic.dance-yas-stage:not(.friend-safe-stage):not(.dance-source-variant) > .dance-stage:not(.dance-rainbrawl-stage) {
+  background: #111 var(--yas-stage-back) center / cover no-repeat !important;
+}
+.dance-yas-stage .dance-mobile-world {
+  background: #111 var(--yas-stage-back) center / cover no-repeat !important;
+}
+.dance-cinematic.dance-yas-stage:not(.friend-safe-stage):not(.dance-source-variant) .dance-mobile-world {
+  background: #111 var(--yas-stage-back) center / cover no-repeat !important;
+}
+.dance-yas-stage .dance-sky-sun { display:none !important; }
+.dance-yas-stage .dance-stage::before { display:none !important; }
+.yas-stage-front {
+  position:absolute !important; inset:0 !important; width:100% !important;
+  height:100% !important; max-height:none !important; object-fit:cover;
+  pointer-events:none; z-index:3;
+}
+.yas-stage-front[hidden] { display:none !important; }
+.yas-stage-caption {
+  position:absolute; left:15%; right:15%; bottom:24%; z-index:6;
+  text-align:center; color:white; font:bold clamp(16px,2.5vw,38px) sans-serif;
+  text-shadow:2px 2px 3px black, -2px -2px 3px black; pointer-events:none;
+}
+.yas-stage-caption[hidden] { display:none !important; }
+.dance-yas-stage.dance-cinematic .dance-stage .dance-rival {
+  display:contents !important;
+}
+.dance-yas-stage.dance-cinematic .dance-stage .dance-player,
+.dance-yas-stage.dance-cinematic .dance-stage .dance-rival > div {
+  position:absolute !important; grid-column:auto !important; grid-row:auto !important;
+  top:auto !important; bottom:13% !important; width:24% !important; height:60% !important;
+  margin:0 !important; translate:none !important; z-index:4 !important;
+}
+.dance-yas-stage.dance-cinematic .dance-stage .dance-player {
+  left:66% !important; right:auto !important;
+}
+.dance-yas-stage.dance-cinematic .dance-stage .dance-rival > div[data-role="dad"] {
+  left:10% !important; right:auto !important;
+}
+.dance-yas-stage.dance-cinematic .dance-stage .dance-rival > div[data-role="gf"] {
+  left:38% !important; right:auto !important;
+}
+.dance-yas-stage .yas-stage-front { z-index:2; }
+.dance-yas-stage.dance-cinematic .dance-stage .dance-original {
+  display:block !important; width:100% !important; height:calc(100% - 18px) !important;
+  min-height:0 !important; max-height:none !important; max-width:none !important;
+  object-fit:contain !important; object-position:center bottom !important;
+}
+.dance-yas-stage.dance-cinematic .dance-stage .dance-player small,
+.dance-yas-stage.dance-cinematic .dance-stage .dance-rival > div small {
+  position:absolute !important; bottom:0 !important; left:50% !important; transform:translateX(-50%) !important;
+}
+.dance-yas-stage.dance-mobile-mode.dance-cinematic .dance-stage .dance-player,
+.dance-yas-stage.dance-mobile-mode.dance-cinematic .dance-stage .dance-rival > div {
+  bottom:34% !important; height:42% !important;
+}
+.dance-yas-stage:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-lanes {
+  scale:1 !important; transform:none !important; top:0 !important; bottom:10% !important;
+}
+.dance-yas-stage:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-bank {
+  width:min(100%, 400px) !important;
+}
+.dance-yas-stage:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-targets {
+  gap:0 !important; grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+}
+.dance-yas-stage:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-targets img {
+  width:100% !important; height:clamp(44px,6.5vw,88px) !important;
+  max-height:none !important; object-fit:contain !important;
+}
+
+/* Shared song captions and version labels in the unified picker. */
+.dance-song-caption {
+  position:absolute;
+  left:15%;
+  right:15%;
+  bottom:24%;
+  z-index:6;
+  text-align:center;
+  white-space:pre-line;
+  color:#fff;
+  font: bold clamp(16px, 2.3vw, 36px) DancePixel, DancePixelCJK, sans-serif;
+  text-shadow:2px 2px 3px #000, -2px -2px 3px #000;
+  pointer-events:none;
+}
+.dance-song-caption[hidden] { display:none !important; }
+.dance-track-variant {
+  display:block;
+  color:#a6c8d2;
+  font-size:.75em;
+  line-height:1.3;
+}
+
+/* Keep the idle cast on the outer stage while leaving room for the notes. */
+@media (min-width: 769px) {
+  .dance-yas-stage.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-rival > div[data-role="dad"] {
+    left:3% !important;
+  }
+  .dance-yas-stage.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-rival > div[data-role="gf"] {
+    left:27% !important;
+  }
+  .dance-yas-stage.dance-cinematic:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-player {
+    left:73% !important;
+  }
+  .dance-source-variant:not(.dance-mobile-mode):not(.dance-tablet-mode) .dance-stage .dance-rival {
+    translate:-4vw 0 !important;
+  }
+}

@@ -18,6 +18,7 @@
   const seen=new Set(roles.map(r=>r.id));for(const event of track.events||[])if(event.character&&!seen.has(event.character)){seen.add(event.character);roles.push({side:event.side,id:event.character});}return roles;
  }
  function previewBackground(track){
+  if(track?.sourceStage)return track.sourceStage.background;
   const native={temu:'./assets/dance-video/original-temu/background-source.png','dance-or-die':'./assets/dance-video/original-dance-or-die/background-source-static.png',abandoned:'./assets/dance-video/original-abandoned/layers/INTROBG.png',sprunkin:'./assets/dance-video/original-sprunkin/background-normal.png'};
   return native[track?.originalSource]||track?.horrorBackground||(track?.friendLikeYou?'./assets/friend-like-you/stage-day.png':track?.id==='reference-rainbrawl'?'./assets/dance-reference/rainbrawl/1.png':'./assets/dance-reference/background-1.png');
  }
@@ -25,14 +26,18 @@
  function idlePreviewTime(art,time,reduced){const idle=art?.animations?.idle;return reduced?0:time%Math.max(1/24,(idle?.frames?.length||1)/(idle?.fps||24));}
  function selectionStep(state,action,tracks){const next=step(state,action,tracks.length);if(state.page==='songs'&&action==='confirm'&&requiresHorrorConfirmation(tracks[next.index]))return {state,warning:next.index};return {state:next,warning:null};}
  function mount(host,{getTracks,onStart,onStop,onDifficulty=()=>{},onMode=()=>{},canUseFloor=()=>true,isBusy=()=>false}){
-  const requestedSong=new URLSearchParams(location.search).get('song'),initialIndex=requestedSong?getTracks().findIndex(t=>t.id===requestedSong):-1;let state={page:initialIndex>=0?'songs':'entry',index:Math.max(0,initialIndex)},tracks=[],disposed=false,enterTimer=0,entering=false;
+  const requestedSong=new URLSearchParams(location.search).get('song'),initialIndex=getTracks().findIndex(t=>t.id===requestedSong);
+  let state={page:initialIndex>=0?'songs':'entry',index:Math.max(0,initialIndex)},tracks=[],disposed=false,enterTimer=0,entering=false;
   const backgroundMusic=new Audio('./assets/dance-menu/menu-music.ogg');backgroundMusic.loop=true;backgroundMusic.volume=.18;const playBackground=()=>backgroundMusic.play().catch(()=>{});
   const overlay=document.createElement('section');overlay.className='dance-menu';overlay.setAttribute('aria-label','节奏盒子选歌');
   overlay.innerHTML='<div class="dance-entry"><img class="dance-title-logo" src="./assets/dance-menu/source-logo.png" alt="Yet Another Sprunki FNF Mod"><canvas class="dance-title-characters" width="878" height="710" role="img" aria-label="Pinki、Simon 和 Gray 的待机动画"></canvas><button class="dance-entry-text" type="button">Press Enter to Begin</button></div><div class="dance-picker" hidden><header><button type="button" data-action="back">← 返回</button><span>选择对战</span><span data-count></span></header><div class="dance-picker-banner"><img data-preview alt="所选游戏预览"></div><div class="dance-picker-body"><div class="dance-track-info"><b>TRACKS</b><div class="dance-picker-list" role="listbox" aria-label="对战曲目"></div></div><div class="dance-picker-preview"><div class="dance-game-choice"><button type="button" data-action="left" aria-label="上一个游戏">◀</button><strong data-title></strong><button type="button" data-action="right" aria-label="下一个游戏">▶</button></div><p data-detail></p><div class="dance-menu-cast" aria-hidden="true"></div><a data-source target="_blank" rel="noopener noreferrer">查看对战视频</a></div></div><footer><button type="button" data-action="up" aria-label="上一首">▲</button><button type="button" data-action="confirm">OK</button><button type="button" data-action="down" aria-label="下一首">▼</button></footer><p class="dance-picker-help">方向键选择 · Enter / OK 开始 · Esc 返回</p></div>';
   host.prepend(overlay);host.classList.add('dance-menu-open','dance-cinematic');
-  const settings=document.createElement('label');settings.className='dance-menu-difficulty';settings.textContent='难度 ';const difficulty=document.createElement('select');difficulty.setAttribute('aria-label','选歌难度');for(const [value,name] of [['easy','简单'],['normal','普通'],['extreme','超难']]){const option=document.createElement('option');option.value=value;option.textContent=name;difficulty.append(option);}difficulty.onchange=()=>onDifficulty(difficulty.value);settings.append(difficulty);overlay.querySelector('.dance-game-choice').after(settings);
+  const recordKey=track=>'dance-record:'+track.id+':'+difficulty.value+':'+mode.value;
+  function bestScore(track){try{const value=localStorage.getItem(recordKey(track));return value===null?null:Number(value);}catch{return null;}}
+  function recordScore(track,score){if(!track||mode.value==='watch'||mode.value==='practice'||!Number.isFinite(score))return null;const old=bestScore(track);if(old===null||score>old){try{localStorage.setItem(recordKey(track),String(score));}catch{}return score;}return old;}
+  const settings=document.createElement('label');settings.className='dance-menu-difficulty';settings.textContent='难度 ';const difficulty=document.createElement('select');difficulty.setAttribute('aria-label','选歌难度');for(const [value,name] of [['easy','简单'],['normal','普通'],['extreme','超难']]){const option=document.createElement('option');option.value=value;option.textContent=name;difficulty.append(option);}difficulty.onchange=()=>{onDifficulty(difficulty.value);render();};settings.append(difficulty);overlay.querySelector('.dance-game-choice').after(settings);
   const modeLabel=document.createElement('label');modeLabel.className='dance-menu-mode';modeLabel.textContent='玩法 ';const mode=document.createElement('select');mode.setAttribute('aria-label','选歌玩法');for(const [value,name] of playModes(true)){const option=document.createElement('option');option.value=value;option.textContent=name;mode.append(option);}modeLabel.append(mode);settings.after(modeLabel);
-  mode.onchange=()=>onMode(mode.value);
+  mode.onchange=()=>{onMode(mode.value);render();};
   const floorOption=[...mode.options].find(option=>option.value==='floor');
   function syncFloorOption(){const available=canUseFloor();floorOption.hidden=floorOption.disabled=!available;if(!available&&state.page!=='play'&&mode.value==='floor'){mode.value='solo';onMode('solo');}}
   syncFloorOption();
@@ -50,6 +55,16 @@
   const previewContext=previewCanvas.getContext('2d'),previewImages=new Map();let previewGeneration=0,previewScene=null,previewTrack=null,previewLast=-Infinity,sourceScenesPromise=null;
   function sourceScenes(){if(!sourceScenesPromise)sourceScenesPromise=fetch('./assets/dance-menu/source-scenes/metadata.json').then(r=>{if(!r.ok)throw Error('Original scene metadata missing');return r.json();}).then(value=>{Object.assign(window.DanceReferenceData.characters,{girlfriend:value.characters.girlfriend});return value;}).catch(error=>{sourceScenesPromise=null;throw error;});return sourceScenesPromise;}
   function previewImage(path){if(!previewImages.has(path)){const image=new Image();image.src=path;const promise=image.decode().then(()=>image).catch(error=>{previewImages.delete(path);throw error;});previewImages.set(path,promise);while(previewImages.size>8)previewImages.delete(previewImages.keys().next().value);}return previewImages.get(path);}
+  async function prepareYetAnotherPreview(track){
+   const token=++previewGeneration;nativeController?.dispose();nativeController=null;nativePreview.replaceChildren();nativePreview.hidden=true;previewTrack=track;previewScene=null;previewCanvas.hidden=true;banner.classList.remove('has-idle-preview','has-native-preview');
+   try{
+    const roles=['dad','gf','player'].map(role=>({role,id:track.initial?.[role]})).filter(r=>r.id);
+    const [back,front]=await Promise.all([previewImage(track.sourceStage.background),previewImage(track.sourceStage.foreground),window.DanceReference.prepare(roles.map(r=>r.id))]);
+    if(disposed||token!==previewGeneration)return;
+    for(const role of roles)role.canvas=document.createElement('canvas');
+    previewScene={kind:'yet-another',track,back,front,roles};previewLast=-Infinity;
+   }catch(error){if(token===previewGeneration)console.warn('合集预览加载失败',error);}
+  }
   async function preparePreview(track){
    const token=++previewGeneration;nativeController?.dispose();nativeController=null;nativePreview.replaceChildren();nativePreview.hidden=true;previewScene=null;previewTrack=track;previewLast=-Infinity;previewCanvas.hidden=true;banner.classList.remove('has-idle-preview','has-native-preview');
    const data=window.DanceReferenceData?.characters;
@@ -72,6 +87,21 @@
    }catch{/* Preserve the supplied source cover while original scene files are unavailable. */}
   }
   function drawPreview(now){
+   if(state.page==='songs'&&previewScene?.kind==='yet-another'&&!document.hidden){
+    if(now-previewLast<1000/24)return;previewLast=now;
+    const w=Math.max(1,banner.clientWidth),h=Math.max(1,banner.clientHeight),dpr=Math.min(window.devicePixelRatio||1,2);
+    if(previewCanvas.width!==Math.round(w*dpr)||previewCanvas.height!==Math.round(h*dpr)){previewCanvas.width=Math.round(w*dpr);previewCanvas.height=Math.round(h*dpr);}
+    const g=previewContext,{back,front,roles}=previewScene;g.setTransform(dpr,0,0,dpr,0,0);
+    const scale=Math.max(w/back.naturalWidth,h/back.naturalHeight),bw=back.naturalWidth*scale,bh=back.naturalHeight*scale,x=(w-bw)/2,y=(h-bh)/2;
+    g.drawImage(back,x,y,bw,bh);
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    for(const role of roles){window.DanceReference.draw(role.canvas,role.id,'idle',reduced?0:now/1000);
+     if(!role.canvas.dataset.frame)continue;
+     const height=h*.66,width=height*role.canvas.width/role.canvas.height,center=roles.length===2?(role.role==='player'?.78:.22):({dad:.22,gf:.50,player:.78}[role.role]);
+     g.save();g.translate(w*center,h*.88);if(role.role!=='player')g.scale(-1,1);g.drawImage(role.canvas,-width/2,-height,width,height);g.restore();
+    }
+    g.drawImage(front,x,y,bw,bh);previewCanvas.hidden=false;banner.classList.add('has-idle-preview');return;
+   }
    if(state.page!=='songs'||!previewScene||document.hidden)return;if(previewScene.kind==='native-stage'){const h=Math.max(1,banner.clientHeight);nativePreview.style.width=Math.min(banner.clientWidth,h*1280/720)+'px';nativeController.sync(previewScene.track,previewScene.referenceTime+(matchMedia('(prefers-reduced-motion: reduce)').matches?0:now/1000%previewScene.beat));return;}
    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
    const w=Math.max(1,banner.clientWidth),h=Math.max(1,banner.clientHeight),dpr=Math.min(window.devicePixelRatio||1,2);
@@ -105,9 +135,10 @@
    if(state.page!=='play')result.hidden=true;
    if(state.page!=='songs')return;
    list.replaceChildren();tracks.forEach((track,index)=>{const button=document.createElement('button');button.type='button';button.setAttribute('role','option');button.setAttribute('aria-selected',String(index===state.index));button.dataset.song=track.id;button.textContent=track.name;button.onclick=()=>{state.index=index;render();};button.ondblclick=()=>{if(!requiresHorrorConfirmation(track))dispatch('confirm');};list.append(button);});
-   const selected=tracks[state.index];character.disabled=!!selected?.videoAdapted;soundNote.textContent=selected?.originalSource?'原始谱面 · 原图动作 · 离线音轨':selected?.sourceCastCoverage?'原图角色分段校正 · 离线音轨':selected?.videoAdapted?'独立箭头关卡 · 视频取谱 · 合并音轨暂不支持单独换声':character.value&&selected?.video?'此曲的视频暂不支持单独更换我方人声':'';characterLabel.title=selected?.videoAdapted?'此关使用独立角色动画与原曲合并音轨':selected?.video?'此曲由视频播放，角色外观可选，人声暂时保留原曲':'我方使用所选角色的原版音色，对手保持原声';overlay.querySelector('[data-count]').textContent=tracks.length?`${state.index+1} / ${tracks.length}`:'暂无曲目';overlay.querySelector('[data-title]').textContent=selected?.name||'暂无曲目';overlay.querySelector('[data-detail]').textContent=selected?selected.videoAdapted?selected.artist:`${selected.artist} · ${selected.bpm} BPM`:'';
+   const selected=tracks[state.index];character.disabled=!!selected?.videoAdapted;soundNote.textContent=selected?.sourceCollection==='yet-another'?'本机模组原谱 · 原图集 · 离线分轨':selected?.originalSource?'原始谱面 · 原图动作 · 离线音轨':selected?.sourceCastCoverage?'原图角色分段校正 · 离线音轨':selected?.videoAdapted?'独立箭头关卡 · 视频取谱 · 合并音轨暂不支持单独换声':character.value&&selected?.video?'此曲的视频暂不支持单独更换我方人声':'';characterLabel.title=selected?.videoAdapted?'此关使用独立角色动画与原曲合并音轨':selected?.video?'此曲由视频播放，角色外观可选，人声暂时保留原曲':'我方使用所选角色的原版音色，对手保持原声';overlay.querySelector('[data-count]').textContent=tracks.length?`${state.index+1} / ${tracks.length}`:'暂无曲目';overlay.querySelector('[data-title]').textContent=selected?.name||'暂无曲目';const best=selected?bestScore(selected):null;
+   overlay.querySelector('[data-detail]').textContent=selected?[selected.artist,selected.variantLabel,selected.bpm+' BPM','最高分 '+(best===null?'—':best)].filter(Boolean).join(' · '):'';
    overlay.querySelector('[data-preview]').src=selected?.menuPreview||'./assets/dance-menu/sprunki-preview.png';
-   if(previewTrack!==selected)preparePreview(selected);
+   if(previewTrack!==selected){if(selected?.sourceStage)prepareYetAnotherPreview(selected);else preparePreview(selected);}
    const source=overlay.querySelector('[data-source]');source.hidden=!selected?.videoSource&&!selected?.video;source.href=selected?.videoSource||(selected?.video?'https://www.youtube.com/watch?v='+selected.video:'#');
    cast.replaceChildren();
    list.querySelector('[aria-selected="true"]')?.scrollIntoView({block:'nearest'});
@@ -123,7 +154,7 @@
   const titleCanvas=overlay.querySelector('.dance-title-characters'),titleContext=titleCanvas.getContext('2d');
   function animate(now){if(disposed)return;raf=requestAnimationFrame(animate);syncFloorOption();drawPreview(now);if(state.page!=='entry'||!titleFrames.length||!titleImage.complete||!titleImage.naturalWidth)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,index=reduced?0:Math.floor(now/70)%titleFrames.length;if(index===lastFrame)return;lastFrame=index;const frame=titleFrames[index];titleContext.clearRect(0,0,878,710);titleContext.drawImage(titleImage,Number(frame.x),Number(frame.y),Number(frame.width),Number(frame.height),0,0,878,710);}
   raf=requestAnimationFrame(animate);document.addEventListener('keydown',key,true);render();
-  const controller={show(){if(isBusy())return;cancelWarning();onStop();result.hidden=true;state.page='songs';render();},hide(){result.hidden=true;state.page='play';render();},setExit(action){exit.onclick=action;},results({title='演唱结束',score=0,detail=''}){onStop();state.page='play';render();result.hidden=false;playBackground();result.querySelector('h2').textContent=title;result.querySelector('[data-score]').textContent='得分 '+score;result.querySelector('p').textContent=detail;},dispose(){nativeController?.dispose();window.DanceReference?.retain([]);offlineControls?.dispose();cancelWarning();warning.remove();disposed=true;clearTimeout(enterTimer);backgroundMusic.pause();backgroundMusic.removeAttribute('src');backgroundMusic.load();cancelAnimationFrame(raf);document.removeEventListener('keydown',key,true);overlay.remove();result.remove();exit.remove();host.classList.remove('dance-menu-open','dance-cinematic');}};return controller;
+  const controller={recordScore,show(){if(isBusy())return;cancelWarning();onStop();result.hidden=true;state.page='songs';render();},hide(){result.hidden=true;state.page='play';render();},setExit(action){exit.onclick=action;},results({title='演唱结束',score=0,detail=''}){onStop();state.page='play';render();result.hidden=false;playBackground();result.querySelector('h2').textContent=title;result.querySelector('[data-score]').textContent='得分 '+score;result.querySelector('p').textContent=detail;},dispose(){nativeController?.dispose();window.DanceReference?.retain([]);offlineControls?.dispose();cancelWarning();warning.remove();disposed=true;clearTimeout(enterTimer);backgroundMusic.pause();backgroundMusic.removeAttribute('src');backgroundMusic.load();cancelAnimationFrame(raf);document.removeEventListener('keydown',key,true);overlay.remove();result.remove();exit.remove();host.classList.remove('dance-menu-open','dance-cinematic');}};return controller;
  }
  const api={playModes,startOptions,step,selectionStep,requiresHorrorConfirmation,mount,countInAt,prepareCountIn,previewRoles,previewBackground,idlePreviewTime,previewIdleArt};if(typeof module!=='undefined')module.exports=api;else window.DanceMenu=api;
 })();

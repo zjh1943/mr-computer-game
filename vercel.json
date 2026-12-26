@@ -12,6 +12,10 @@
       "destination": "/games/sprunki-world.html"
     },
     {
+      "source": "/games/sprunki-care",
+      "destination": "/games/sprunki-care.html"
+    },
+    {
       "source": "/games/minecraft",
       "destination": "/games/minecraft.html"
     },

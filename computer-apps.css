@@ -524,3 +524,24 @@
 
 /* Native atlas frames already contain their directional motion. Keep lighting steady. */
 .dance-stage canvas.dance-original{filter:none!important;transition:none!important}
+.voxel-target-name{position:absolute;z-index:2;top:calc(50% + 17px);left:50%;transform:translateX(-50%);padding:4px 8px;background:#19241ed9;color:#fff5da;white-space:nowrap;pointer-events:none;text-shadow:1px 1px #000}
+.voxel-target-name,.voxel-hotbar .voxel-stack-count{font-family:VoxelPixel,monospace!important;font-size:12px}
+.voxel-app .voxel-hotbar{display:grid;grid-template-columns:repeat(9,minmax(0,36px));justify-content:center;gap:2px;padding:4px 6px;background:#202923}
+.voxel-app .voxel-hotbar button{width:100%;height:36px;min-height:0;max-width:none;display:grid;place-items:center;border-width:2px!important;border-color:#232321 #67675e #67675e #232321!important;background:#484942!important}
+.voxel-app .voxel-hotbar button:before{width:74%;height:74%;margin:0;background-image:var(--hotbar-texture,none);box-shadow:1px 2px #151914}
+.voxel-app .voxel-hotbar button.selected{border-color:#e9efc8!important;background:#637052!important}
+.voxel-app .voxel-hotbar button.selected:after{inset:-3px;border:1px solid #192018}
+.voxel-hotbar .voxel-stack-count{position:absolute;right:2px;bottom:0;color:#fff;text-shadow:1px 1px #151713;line-height:1}
+.voxel-app .voxel-hotbar button[data-block$=pickaxe]:before,.voxel-app .voxel-hotbar button[data-block$=axe]:before{clip-path:polygon(18% 8%,67% 8%,67% 19%,83% 19%,83% 43%,70% 43%,70% 32%,61% 32%,61% 49%,49% 49%,49% 62%,37% 62%,37% 75%,25% 75%,25% 88%,12% 88%,12% 70%,24% 70%,24% 57%,36% 57%,36% 44%,48% 44%,48% 29%,18% 29%);background:linear-gradient(135deg,var(--block-color) 49%,#987047 50%);box-shadow:none}
+.voxel-app .voxel-hotbar button[style*="--hotbar-texture"][data-block$="axe"]:before,.voxel-app .voxel-hotbar button[style*="--hotbar-texture"][data-block]:not([data-block="grass"]):before{clip-path:none;background-image:var(--hotbar-texture);background-color:transparent;box-shadow:none}.voxel-shell .inventory-icon[style*="--inventory-texture"]{background:var(--inventory-texture) center / contain no-repeat;box-shadow:none}
+.voxel-create-card .voxel-mode-options{margin:0;padding:6px 8px 8px;border:1px solid #879679;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;text-align:left}
+.voxel-mode-options legend{padding:0 5px;color:#e8e5c6}
+.voxel-create-card .voxel-mode-options label{display:flex;flex-direction:row;align-items:center;padding:7px 6px;background:#283a31;border:1px solid #566e5b}
+.voxel-mode-options label:has(input:checked){background:#405941;border-color:#b0c78d}
+.voxel-mode-options input{accent-color:#92ba73;margin:0 2px 0 0}
+.voxel-mode-options strong,.voxel-mode-options small{display:block}
+.voxel-mode-options small{margin-top:3px;font-size:10px}
+.voxel-shell .voxel-menu{position:relative;isolation:isolate;background:linear-gradient(#528ec0 0%,#a3c8d8 62%,#82aa90 62%)}
+.voxel-shell .voxel-menu::before,.voxel-shell .voxel-menu::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}
+.voxel-shell .voxel-menu::before{background:#577c68;clip-path:polygon(0 53%,10% 53%,10% 47%,19% 47%,19% 56%,28% 56%,28% 50%,37% 50%,37% 60%,51% 60%,51% 52%,61% 52%,61% 46%,71% 46%,71% 56%,81% 56%,81% 50%,91% 50%,91% 57%,100% 57%,100% 100%,0 100%)}
+.voxel-shell .voxel-menu::after{background:linear-gradient(#6f9252 0%,#4d6d3d 100%);clip-path:polygon(0 78%,12% 78%,12% 72%,22% 72%,22% 82%,34% 82%,34% 77%,47% 77%,47% 84%,61% 84%,61% 75%,74% 75%,74% 69%,88% 69%,88% 77%,100% 77%,100% 100%,0 100%)}

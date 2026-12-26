@@ -272,3 +272,74 @@
     translate:-4vw 0 !important;
   }
 }
+
+/* Keep the performers clear of the center note lanes. */
+.dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="dad"] {
+  left:2% !important;
+}
+.dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="gf"] {
+  left:28% !important;
+}
+.dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player {
+  left:72% !important; width:28% !important;
+}
+@media (max-width:768px) {
+  .dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="dad"] { left:0 !important; width:28% !important; }
+  .dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="gf"] { left:29% !important; width:28% !important; }
+  .dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player { left:67% !important; width:33% !important; }
+}
+.dance-menu .dance-picker-list button, .dance-menu .dance-picker-help,
+.dance-menu .dance-picker-preview p, .dance-menu .dance-character-sound-note {
+  font-family:DancePixel,DancePixelCJK,monospace !important;
+  font-size:clamp(14px,1.35vw,20px) !important;
+  line-height:1.45 !important;
+}
+.dance-menu .dance-picker-list button { min-height:36px; }
+.dance-menu .dance-character-sound-note { color:#f3e9ef !important; }
+.dance-mobile-character-swap { display:none; }
+.dance-cinematic .dance-mobile-character-swap.is-swapping {
+  display:block; position:absolute; z-index:18; bottom:30%; left:8%;
+  width:90px; height:110px; pointer-events:none;
+}
+.dance-cinematic .dance-mobile-character-swap[data-side="player"] { left:auto; right:8%; }
+.dance-mobile-character-swap > img { position:absolute; bottom:0; left:12px; width:56px; height:82px; animation:dance-mobile-gray 950ms both; }
+.dance-mobile-character-swap > .dance-character-icon { position:absolute; top:0; left:20px; width:48px; height:48px; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-old-icon { animation:dance-mobile-take 950ms both; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-new-icon { animation:dance-mobile-put 950ms both; }
+@keyframes dance-mobile-gray { 0%,100% { opacity:0; transform:translateY(8px); } 15%,85% { opacity:1; transform:translateY(0); } }
+@keyframes dance-mobile-take { 0%,12% { opacity:1; transform:translateY(36px) scale(.7); } 48%,100% { opacity:0; transform:translate(36px,-22px) scale(.45); } }
+@keyframes dance-mobile-put { 0%,42% { opacity:0; transform:translate(-30px,-20px) scale(.45); } 78%,88% { opacity:1; transform:translateY(36px) scale(.7); } 100% { opacity:0; transform:translateY(36px) scale(.7); } }
+@media (prefers-reduced-motion:reduce) { .dance-mobile-character-swap.is-swapping { display:none !important; } }
+
+/* Pixel lettering stays readable on both the picker and the stage. */
+.dance-menu .dance-game-choice strong,
+.dance-menu .dance-track-info > b {
+  font-family:DancePixel,DancePixelCJK,monospace !important;
+  font-weight:normal !important;
+  letter-spacing:1px !important;
+}
+.dance-menu .dance-picker-preview p,
+.dance-menu .dance-picker-list button,
+.dance-menu .dance-picker-help {
+  color:#f5e9f0 !important;
+}
+.dance-menu .dance-picker-list [aria-selected=true] { color:#fff !important; }
+.dance-cinematic .dance-mobile-character-swap.is-swapping {
+  bottom:32%; left:8%; width:90px; height:110px;
+}
+.dance-cinematic .dance-mobile-character-swap[data-side="player"] {
+  left:auto; right:8%;
+}
+.dance-mobile-character-swap > img {
+  width:56px; height:84px; object-fit:contain;
+}
+@media (max-width:768px) {
+  .dance-menu .dance-picker-list button,
+  .dance-menu .dance-picker-preview p,
+  .dance-menu .dance-picker-help { font-size:15px !important; }
+  .dance-cinematic .dance-mobile-character-swap.is-swapping {
+    bottom:38%; left:3%; width:72px; height:90px;
+  }
+  .dance-cinematic .dance-mobile-character-swap[data-side="player"] { left:auto; right:3%; }
+  .dance-mobile-character-swap > img { width:44px; height:66px; }
+}

@@ -97,7 +97,7 @@
     const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
     for(const role of roles){window.DanceReference.draw(role.canvas,role.id,'idle',reduced?0:now/1000);
      if(!role.canvas.dataset.frame)continue;
-     const height=h*.66,width=height*role.canvas.width/role.canvas.height,center=roles.length===2?(role.role==='player'?.78:.22):({dad:.22,gf:.50,player:.78}[role.role]);
+     const height=h*.66,width=height*role.canvas.width/role.canvas.height,center=roles.length===2?(role.role==='player'?.85:.15):({dad:.14,gf:.42,player:.85}[role.role]);
      g.save();g.translate(w*center,h*.88);if(role.role!=='player')g.scale(-1,1);g.drawImage(role.canvas,-width/2,-height,width,height);g.restore();
     }
     g.drawImage(front,x,y,bw,bh);previewCanvas.hidden=false;banner.classList.add('has-idle-preview');return;

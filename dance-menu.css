@@ -323,3 +323,22 @@
   .dance-menu .dance-picker-list button,
   .dance-menu .dance-picker-preview p { font-size:18px !important; }
 }
+
+/* The original Simon animation supplies the gray character. */
+.dance-cinematic .dance-mobile-character-swap.is-swapping {
+  position:absolute; display:block; z-index:18; pointer-events:none;
+}
+.dance-mobile-character-swap > canvas {
+  display:block; width:100%; height:100%; max-width:none !important;
+  max-height:none !important; position:absolute; inset:0;
+}
+.dance-mobile-character-swap > .dance-character-icon {
+  position:absolute !important; left:10.3% !important; top:51.5% !important;
+  width:21% !important; height:22% !important; margin:0 !important;
+  animation:none !important; pointer-events:none;
+}
+.dance-swap-hidden { visibility:hidden !important; }
+@media (prefers-reduced-motion:reduce) {
+  .dance-cinematic .dance-mobile-character-swap.is-swapping { display:none !important; }
+  .dance-swap-hidden { visibility:visible !important; }
+}

@@ -1,7 +1,7 @@
 {
-  "version": "20261226-handwritten",
+  "version": "20261226-simon-swap",
   "songs": 22,
-  "bytes": 449573784,
+  "bytes": 449861047,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -105,6 +105,7 @@
     "/assets/dance-menu/preview-layouts.json",
     "/assets/dance-menu/rainbrawl-cover.jpg",
     "/assets/dance-menu/scrollMenu.ogg",
+    "/assets/dance-menu/simon-icon-change.png",
     "/assets/dance-menu/source-logo.png",
     "/assets/dance-menu/source-scenes/bf/1.png",
     "/assets/dance-menu/source-scenes/bf/2.png",

@@ -524,3 +524,9 @@
 
 /* Native atlas frames already contain their directional motion. Keep lighting steady. */
 .dance-stage canvas.dance-original{filter:none!important;transition:none!important}
+
+.voxel-hotbar button[style*="--equipment-icon"]::before,
+.voxel-inventory .inventory-icon[style*="--equipment-icon"] {
+  background: var(--equipment-icon) center / contain no-repeat;
+  box-shadow: none;
+}

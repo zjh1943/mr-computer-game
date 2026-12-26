@@ -16,7 +16,16 @@
   function oreAt(x,y,z){const hash=Math.abs((x*73856093^y*19349663^z*83492791)>>>0);if(y<=-5&&hash%43===0)return 'diamondore';if(y<=-3&&hash%19===0)return 'redstoneore';if(y<=-2&&hash%17===0)return 'ironore';if(y<=0&&hash%11===0)return 'coalore';return 'stone';}
   if(typeof module!=='undefined'){module.exports={LIMITS,items,recipes,miningTier,requiredTier,attackDamage,incomingDamage,oreAt,create};return;}
   function create(T,scene,world,saved,onDamage,onDrop,settlement=true,options={}){
-    const geo=new T.BoxGeometry(1,1,1),mats={wool:new T.MeshLambertMaterial({color:0xeee8d4}),skin:new T.MeshLambertMaterial({color:0xb19e87}),pig:new T.MeshLambertMaterial({color:0xe5a7a0}),monster:new T.MeshLambertMaterial({color:0x779166}),bone:new T.MeshLambertMaterial({color:0xdcdcd2}),dark:new T.MeshLambertMaterial({color:0x29313c}),eye:new T.MeshLambertMaterial({color:0x151b1b}),robe:new T.MeshLambertMaterial({color:0x9b7152}),caveslime:new T.MeshLambertMaterial({color:0x69c95c,transparent:true,opacity:.8}),slime:new T.MeshLambertMaterial({color:0xeed52f,transparent:true,opacity:.78}),fish:new T.MeshLambertMaterial({color:0xef9b52})};
+    const geo=new T.BoxGeometry(1,1,1);
+    const surfaces={
+      wool:'#eee8d4',skin:'#b19e87',pig:'#e5a7a0',monster:'#779166',bone:'#dcdcd2',
+      dark:'#29313c',eye:'#151b1b',robe:'#9b7152',caveslime:'#69c95c',slime:'#eed52f',fish:'#ef9b52'
+    };
+    const mats=Object.fromEntries(Object.entries(surfaces).map(([name,color])=>{
+      const opacity=name==='caveslime'?.8:name==='slime'?.78:1;
+      const map=options.texture?.(color,'mob-'+name);
+      return [name,new T.MeshLambertMaterial({map,color:map?'#ffffff':color,transparent:opacity<1,opacity})];
+    }));
     const hostile=t=>t==='monster'||t==='skeleton';let projectiles=[];
     let creatures=[],lastNight=false,time=0,spawnTime=0,spawnIndex=0;
     const ground=(x,z,type,nearY=20)=>{for(let y=Math.min(20,Math.floor(nearY));y>=LIMITS.minY;y--){const block=world.get(`${Math.floor(x)},${y},${Math.floor(z)}`);if(!block||(nearY<0&&(world.has(Math.floor(x)+','+(y+1)+','+Math.floor(z))||world.has(Math.floor(x)+','+(y+2)+','+Math.floor(z))))||block.endsWith('leaves')||['crop','ripe','wire','torch','kelp','coral'].includes(block))continue;if(block==='water')return type==='fish'?y-.5:null;if(block==='sulphurwater')return type==='slime'?y+1:null;if(block==='lava'||block.endsWith('wood'))return null;return type==='fish'?null:y+1;}return null;};

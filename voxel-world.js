@@ -120,6 +120,25 @@
         c.fillStyle=palette[0];c.fillRect(0,0,16,16);
         let seed=[...kind].reduce((n,ch)=>Math.imul(n^ch.charCodeAt(0),16777619)>>>0,2166136261);const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed;};
         for(let i=0;i<76;i++){const n=random(),x=(n>>>16)%16,y=(n>>>8)%16;c.fillStyle=palette[1+i%Math.max(1,palette.length-1)];c.fillRect(x,y,i%5===0?2:1,i%7===0?2:1);}
+        if(kind.startsWith('mob-')){
+          const surface=kind.slice(4);
+          if(surface==='wool'){
+            for(let y=1;y<16;y+=4)for(let x=(y%3);x<14;x+=4){
+              c.fillStyle='#a99e825f';c.fillRect(x,y+2,3,1);
+              c.fillStyle='#fff9e7';c.fillRect(x,y,3,2);
+            }
+          }else if(surface==='fish'){
+            c.fillStyle='#a95b39';for(let y=2;y<15;y+=4)c.fillRect(y%3,y,13,1);
+          }else if(surface.endsWith('slime')){
+            c.fillStyle='#ffffff70';c.fillRect(2,2,7,2);c.fillRect(2,4,2,3);
+            c.fillStyle='#00000038';c.fillRect(0,14,16,2);
+          }else if(surface==='robe'||surface==='dark'){
+            c.fillStyle='#00000045';c.fillRect(3,0,1,16);c.fillRect(12,0,1,16);
+          }else{
+            c.fillStyle='#ffffff44';c.fillRect(3,2,4,2);c.fillRect(11,6,3,2);
+            c.fillStyle='#00000038';c.fillRect(0,13,16,3);
+          }
+        }
         if(kind==='grass-top'){for(let i=0;i<26;i++){const n=random();c.fillStyle=i%3?'#76b84b':'#396e2c';c.fillRect((n>>>16)%16,(n>>>8)%16,1,2);}}
         if(kind==='grass-side'){c.fillStyle='#5d9c3e';c.fillRect(0,0,16,3);c.fillStyle='#79b64b';for(const [x,h] of [[0,5],[2,4],[4,7],[6,3],[8,5],[10,4],[12,6],[14,3]])c.fillRect(x,2,2,h);}
         if(kind==='dirt'){c.fillStyle='#5f432f';for(const [x,y] of [[1,2],[7,1],[12,4],[4,8],[10,9],[2,13],[14,12]])c.fillRect(x,y,2,2);c.fillStyle='#b17c51';for(const [x,y] of [[4,3],[9,5],[1,9],[12,14]])c.fillRect(x,y,2,1);}
@@ -152,8 +171,8 @@
       for(const [type,topColor,sideColor] of [['redgrass','#ba443b','#ad3733'],['snowgrass','#e8f0ee','#d6e4df']]){const side=new T.MeshLambertMaterial({map:texture('#906745','colored-dirt')});const c=side.map.image.getContext('2d');c.fillStyle=sideColor;c.fillRect(0,0,16,4);side.map.needsUpdate=true;const top=materials[type];materials[type]=[side,side,top,materials.dirt,side,side];}
       for(const type of ['redwood','junglewood']){const side=materials[type],end=new T.MeshLambertMaterial({map:texture(type==='redwood'?'#c77d63':'#a58c59','wood-end')});materials[type]=[side,side,end,end,side,side];}
       const ambient=new T.HemisphereLight(0xeafaff,0x627049,2),sun=new T.DirectionalLight(0xffedc5,2);sun.position.set(-8,22,9);scene.add(ambient,sun);
-      const clouds=new T.Group();const cloudMaterial=new T.MeshLambertMaterial({color:0xffffff});for(let i=0;i<9;i++){const c=new T.Mesh(geometry,cloudMaterial);c.position.set((i*13)%35-17,15+i%3,(i*7)%32-16);c.scale.set(5+i%3,.6,2);clouds.add(c);}clouds.visible=dimension==='overworld';scene.add(clouds);
-      const bubbleMaterial=new T.MeshBasicMaterial({color:0xfff4a4,transparent:true,opacity:.65}),bubbleMesh=new T.InstancedMesh(geometry,bubbleMaterial,64),bubbleMatrix=new T.Matrix4();bubbleMesh.frustumCulled=false;scene.add(bubbleMesh);let bubbleSources=[];
+      const clouds=new T.Group();const cloudMaterial=new T.MeshLambertMaterial({map:texture('#f4f5fb','cloud')});for(let i=0;i<9;i++){const c=new T.Mesh(geometry,cloudMaterial);c.position.set((i*13)%35-17,15+i%3,(i*7)%32-16);c.scale.set(5+i%3,.6,2);clouds.add(c);}clouds.visible=dimension==='overworld';scene.add(clouds);
+      const bubbleMaterial=new T.MeshBasicMaterial({map:texture('#fff4a4','bubble'),transparent:true,opacity:.65}),bubbleMesh=new T.InstancedMesh(geometry,bubbleMaterial,64),bubbleMatrix=new T.Matrix4();bubbleMesh.frustumCulled=false;scene.add(bubbleMesh);let bubbleSources=[];
       let renderY=2,meshes=[];const lampLights=Array.from({length:4},()=>{const lamp=new T.PointLight(0xffcb7d,0,7);scene.add(lamp);return lamp;});
       function rebuild(){
         bubbleSources=[...world].filter(([,t])=>t==='sulphurwater').map(([k])=>k.split(',').map(Number));bubbleMesh.count=Math.min(64,bubbleSources.length);
@@ -163,7 +182,7 @@
         const groups={};for(const [k,type] of world){const [x,y,z]=k.split(',').map(Number);if(y < renderY-18||y > Math.max(12,renderY+18))continue;if(['water','sulphurwater'].includes(type)&&world.get(key(x,y+1,z))===type)continue;if([[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]].every(([a,b,c])=>solid(world.get(key(x+a,y+b,z+c)))))continue;(groups[type]??=[]).push([x,y,z]);}
         const matrix=new T.Matrix4();for(const [type,positions] of Object.entries(groups)){const m=new T.InstancedMesh(geometry,materials[type],positions.length);const tall=type==='wire'?.04:type==='crop'?.35:type==='ripe'?.8:type.startsWith('lever')?.3:['bed','bed_head'].includes(type)?.5:1;const wide=['door','door_open'].includes(type)?.18:['torch','crop','ripe'].includes(type)?.3:1;positions.forEach(([x,y,z],i)=>{matrix.makeScale(type==='door'?.95:type==='door_open'?.16:wide,tall,type==='door'?.16:type==='door_open'?.95:wide);matrix.setPosition(x+.5,y+tall/2,z+.5);m.setMatrixAt(i,matrix);});m.userData.positions=positions;m.userData.type=type;m.computeBoundingSphere();meshes.push(m);scene.add(m);}
       }rebuild();
-      const avatar=new T.Group();scene.add(avatar);const avatarPart=(sx,sy,sz,x,y,z,color)=>{const material=new T.MeshLambertMaterial({color});avatarMaterials.push(material);const mesh=new T.Mesh(geometry,material);mesh.scale.set(sx,sy,sz);mesh.position.set(x,y,z);avatar.add(mesh);return mesh;};
+      const avatar=new T.Group();scene.add(avatar);const avatarPart=(sx,sy,sz,x,y,z,color)=>{const material=new T.MeshLambertMaterial({map:texture('#'+color.toString(16).padStart(6,'0'),'avatar-'+color)});avatarMaterials.push(material);const mesh=new T.Mesh(geometry,material);mesh.scale.set(sx,sy,sz);mesh.position.set(x,y,z);avatar.add(mesh);return mesh;};
       avatarPart(.5,.5,.5,0,1.5,0,0xbd8b65);avatarPart(.53,.12,.53,0,1.75,0,0x443124);avatarPart(.55,.65,.3,0,.94,0,0x22a5a9);const leftLeg=avatarPart(.22,.6,.25,-.15,.3,0,0x504482),rightLeg=avatarPart(.22,.6,.25,.15,.3,0,0x504482),leftArm=avatarPart(.2,.65,.23,-.39,1,0,0xbd8b65),rightArm=avatarPart(.2,.65,.23,.39,1,0,0xbd8b65);for(const x of [-.12,.12])avatarPart(.09,.07,.03,x,1.54,-.265,0x454a86);const heldPick=new T.Group();const handle=avatarPart(.07,.6,.07,.46,.75,-.3,0x805b34),blade=avatarPart(.42,.1,.12,.46,1,-.3,0x40cecf);avatar.visible=false;
       const viewButton=document.createElement('button');viewButton.textContent='视角 / F5';viewButton.onclick=()=>viewMode=(viewMode+1)%3;host.querySelector('.voxel-top').append(viewButton);
       const outlineGeo=new T.EdgesGeometry(geometry),outlineMat=new T.LineBasicMaterial({color:0x172b30});const outline=new T.LineSegments(outlineGeo,outlineMat);outline.scale.setScalar(1.006);scene.add(outline);
@@ -175,7 +194,31 @@
       const keys=new Set(),ray=new T.Raycaster();ray.far=6;
       const slotTypes=Array.from({length:9},(_,i)=>(Object.hasOwn(inventory,saved.hotbar?.[i]))?saved.hotbar[i]:null);
       selected=slotTypes[0];
-      function slots(){view.classList.toggle('holding-pickaxe',selected==='diamondpickaxe');bar.replaceChildren();slotTypes.forEach((type,i)=>{const b=document.createElement('button');b.type='button';b.className=(i===selectedSlot?'selected ':'')+(!type?'empty':'');if(type){b.dataset.block=type;b.style.setProperty('--block-color',types[type]?.[1]||'#57cfc8');}const basic={apple:'苹果',stick:'木棒',pickaxe:'木镐',woodaxe:'木斧'};b.textContent=type?(types[type]?.[0]||survivalPack.items[type]||stations.items[type]||basic[type]||type)+(survival?' ×'+(inventory[type]||0):''):'';b.setAttribute('aria-label','快捷栏 '+(i+1)+'：'+(type?(types[type]?.[0]||survivalPack.items[type]||stations.items[type]||basic[type]):'空'));b.setAttribute('aria-pressed',String(i===selectedSlot));b.onclick=()=>{selectedSlot=i;selected=type;slots();};bar.append(b);});}slots();
+      const equipmentIcons={
+        bucket:{colors:['#4d5359','#aebbc1','#e5edf0'],rows:['.bbbbb.','bccdccb','bdccccb','.dcccb.','.dcccb.','..bbb..']},
+        waterbucket:{colors:['#4d5359','#aebbc1','#4c9bd4'],rows:['.bbbbb.','bdddddb','bddddcb','.bcccb.','.bcccb.','..bbb..']},
+        diamondsword:{colors:['#164a51','#43c4b3','#a47948'],rows:['.....bc','....bcb','...bcb.','b.bcb..','.dbc...','.dbb...','d......']},
+        armor:{colors:['#535c68','#b8c4cd','#eef2ef'],rows:['bb...bb','bdcbcdb','bdcdcdb','bbcccbb','.bdccb.','.bcccb.','.bbbbb.']}
+      };
+      const itemIcons=new Map();
+      function itemIcon(type){
+        if(!Object.hasOwn(equipmentIcons,type))return '';
+        if(!itemIcons.has(type)){
+          const icon=equipmentIcons[type],canvas=document.createElement('canvas');
+          canvas.width=canvas.height=16;
+          const ctx=canvas.getContext('2d');
+          const top=8-icon.rows.length;
+          icon.rows.forEach((row,y)=>Array.from(row).forEach((pixel,x)=>{
+            const index='bcd'.indexOf(pixel);
+            if(index<0)return;
+            ctx.fillStyle=icon.colors[index];
+            ctx.fillRect(1+x*2,top+y*2,2,2);
+          }));
+          itemIcons.set(type,'url('+canvas.toDataURL()+')');
+        }
+        return itemIcons.get(type);
+      }
+      function slots(){view.classList.toggle('holding-pickaxe',selected==='diamondpickaxe');bar.replaceChildren();slotTypes.forEach((type,i)=>{const b=document.createElement('button');b.type='button';b.className=(i===selectedSlot?'selected ':'')+(!type?'empty':'');if(type){b.dataset.block=type;b.style.setProperty('--block-color',types[type]?.[1]||'#57cfc8');const icon=itemIcon(type);if(icon)b.style.setProperty('--equipment-icon',icon);}const basic={apple:'苹果',stick:'木棒',pickaxe:'木镐',woodaxe:'木斧'};b.textContent=type?(types[type]?.[0]||survivalPack.items[type]||stations.items[type]||basic[type]||type)+(survival?' ×'+(inventory[type]||0):''):'';b.setAttribute('aria-label','快捷栏 '+(i+1)+'：'+(type?(types[type]?.[0]||survivalPack.items[type]||stations.items[type]||basic[type]):'空'));b.setAttribute('aria-pressed',String(i===selectedSlot));b.onclick=()=>{selectedSlot=i;selected=type;slots();};bar.append(b);});}slots();
       function persist(){try{localStorage.setItem(storageKey,JSON.stringify({drops:drops.map(d=>({type:d.type,x:d.mesh.position.x-.5,y:d.base-.5,z:d.mesh.position.z-.5,age:d.age})),copyEdits:[...copyEdits],edits:[...edits].map(([k,t])=>[...k.split(',').map(Number),t]),inventory,hotbar:slotTypes,voidFallen,position:p,yaw,pitch,health,hunger,dayTime,mobs:mobs?.snapshot(),containers,cropAge}));options.onSave?.();return true;}catch{status.textContent='本机存储已满，暂时不能保存';return false;}}
       host.saveWorld=persist;
       function target(){ray.setFromCamera(new T.Vector2(touchAim?.x||0,touchAim?.y||0),camera);return ray.intersectObjects(meshes,false)[0];}
@@ -220,7 +263,7 @@
       function home(){if(voidFallen&&!survival){status.textContent='已坠入虚空，无法回到这个世界；可退出并创建新世界';return;}if(stream?.move(0,9))rebuild();p=spawnPoint();vertical=0;grounded=false;yaw=0;pitch=-.12;keys.clear();status.textContent='已回到出生点';}
       function respawn(message='已重生'){if(!options.keepInventory){for(const type of Object.keys(inventory))inventory[type]=0;slotTypes.fill(null);selected=null;slots();message+='，物品栏已掉落';}else message+='，物品栏保留';health=20;hunger=20;home();status.textContent=message;hud();}
       function damage(amount,reason='受到伤害'){if(!survival)return;audio.play('hit');const multiplier={peaceful:.5,easy:.7,normal:1,hard:1.5}[difficulty]||1;health=Math.max(0,health-survivalPack.incomingDamage(Math.ceil(amount*multiplier),inventory));status.textContent=reason+'，快躲开或吃食物！';if(!health)respawn();hud();}
-      mobs=survivalPack.create(T,scene,world,dimension==='overworld'?saved.mobs:[],damage,drop=>{for(const [type,count] of Object.entries(drop))inventory[type]=(inventory[type]||0)+count;status.textContent='获得掉落物，已收入背包';slots();persist();},dimension==='overworld',{biomeAt:options.terrain==='flat'?()=>terrainPack.biomes.plains:terrainPack.biomeAt,materials,difficulty});
+      mobs=survivalPack.create(T,scene,world,dimension==='overworld'?saved.mobs:[],damage,drop=>{for(const [type,count] of Object.entries(drop))inventory[type]=(inventory[type]||0)+count;status.textContent='获得掉落物，已收入背包';slots();persist();},dimension==='overworld',{biomeAt:options.terrain==='flat'?()=>terrainPack.biomes.plains:terrainPack.biomeAt,materials,texture,difficulty});
       let attackAt=-Infinity;
       function attack(blockDistance=Infinity){if(options.paused?.()||performance.now()-attackAt<350)return false;ray.setFromCamera(new T.Vector2(0,0),camera);if(!mobs.hit(ray,blockDistance,survivalPack.attackDamage(inventory)))return false;attackAt=performance.now();audio.play('hit');persist();return true;}
       const attackButton=document.createElement('button');attackButton.textContent='攻击';attackButton.onclick=()=>{const hit=target();if(!attack(hit?.distance??Infinity))status.textContent='对准 3 格以内的生物再攻击';};host.querySelector('.voxel-bottom').prepend(attackButton);
@@ -231,7 +274,7 @@
       if(!survival){flightButton.onclick=toggleFlight;host.querySelector('.voxel-top').append(flightButton);} {for(const [label,code] of [['上升','Space'],['下降','ShiftLeft']]){const b=document.createElement('button');b.textContent=label;b.dataset.key=code;host.querySelector('.voxel-move').append(b);}}
       host.querySelector('[data-action=dig]').onpointerdown=e=>{e.preventDefault();e.currentTarget.setPointerCapture(e.pointerId);act(false);};host.querySelector('[data-action=dig]').onpointerup=host.querySelector('[data-action=dig]').onpointercancel=()=>{mining=null;cracks.visible=false;};host.querySelector('[data-action=place]').onclick=()=>act(true);host.querySelector('[data-action=jump]').onclick=jump;host.querySelector('[data-action=home]').onclick=home;
       function light(){scene.background.set(dimension==='nether'?'#402723':dimension==='end'?'#191c2c':night?'#142841':'#9cd4f0');scene.fog.color.copy(scene.background);ambient.intensity=dimension==='overworld'?(night?.6:2):1.1;sun.intensity=night?.3:2;}light();host.querySelector('[data-action=day]').onclick=()=>{dayTime=night?0:180;night=!night;light();status.textContent=night?'夜晚到了，小心怪物':'天亮了';};
-      function openInventory(station=null){if(document.pointerLockElement===renderer.domElement)document.exitPointerLock();options.onInventory?.(inventory,id=>{const r=window.VoxelShell.recipes[id];if(!r||(rules.modItem(r.output)&&!options.mods?.bedrock)||(!station&&!rules.pocket.has(id))||(station==='workbench'&&r.requires)||(station==='furnace'&&!r.requires)||!window.VoxelShell.canCraft({...inventory,furnace:inventory.furnace||Number(station==='furnace'||nearby('furnace'))},r))return r?.requires?'需要熔炉和配方材料：把熔炉带在背包或放在身边':'材料不足，先收集配方需要的材料';for(const [k,n] of Object.entries(r.cost))inventory[k]-=n;inventory[r.output]=(inventory[r.output]||0)+r.amount;slots();hud();return persist()?`合成了${r.name}`:'合成成功，但存档空间不足';},()=>{const food=inventory.cookedmeat?'cookedmeat':inventory.bread?'bread':inventory.apple?'apple':inventory.rawmeat?'rawmeat':null;if(!food)return '没有食物，挖树叶找苹果或狩猎动物';if(health>=20&&hunger>=20)return '生命和饱食已满';inventory[food]--;hunger=Math.min(20,hunger+(food==='cookedmeat'?8:food==='bread'?6:food==='apple'?4:2));health=Math.min(20,health+2);hud();persist();return '吃过食物，恢复饱食与生命';},{types,station,mods:options.mods||{},creative:!survival,hotbar:slotTypes,nearFurnace:station==='furnace'||nearby('furnace'),equip:(type,index=selectedSlot)=>{if(!(Object.hasOwn(inventory,type))||index<0||index>8)return false;slotTypes[index]=type;selectedSlot=index;selected=type;if(!survival)inventory[type]=Math.max(inventory[type]||0,64);slots();persist();return true;}});}
+      function openInventory(station=null){if(document.pointerLockElement===renderer.domElement)document.exitPointerLock();options.onInventory?.(inventory,id=>{const r=window.VoxelShell.recipes[id];if(!r||(rules.modItem(r.output)&&!options.mods?.bedrock)||(!station&&!rules.pocket.has(id))||(station==='workbench'&&r.requires)||(station==='furnace'&&!r.requires)||!window.VoxelShell.canCraft({...inventory,furnace:inventory.furnace||Number(station==='furnace'||nearby('furnace'))},r))return r?.requires?'需要熔炉和配方材料：把熔炉带在背包或放在身边':'材料不足，先收集配方需要的材料';for(const [k,n] of Object.entries(r.cost))inventory[k]-=n;inventory[r.output]=(inventory[r.output]||0)+r.amount;slots();hud();return persist()?`合成了${r.name}`:'合成成功，但存档空间不足';},()=>{const food=inventory.cookedmeat?'cookedmeat':inventory.bread?'bread':inventory.apple?'apple':inventory.rawmeat?'rawmeat':null;if(!food)return '没有食物，挖树叶找苹果或狩猎动物';if(health>=20&&hunger>=20)return '生命和饱食已满';inventory[food]--;hunger=Math.min(20,hunger+(food==='cookedmeat'?8:food==='bread'?6:food==='apple'?4:2));health=Math.min(20,health+2);hud();persist();return '吃过食物，恢复饱食与生命';},{types,station,mods:options.mods||{},creative:!survival,itemIcon,hotbar:slotTypes,nearFurnace:station==='furnace'||nearby('furnace'),equip:(type,index=selectedSlot)=>{if(!(Object.hasOwn(inventory,type))||index<0||index>8)return false;slotTypes[index]=type;selectedSlot=index;selected=type;if(!survival)inventory[type]=Math.max(inventory[type]||0,64);slots();persist();return true;}});}
       host.querySelector('[data-action=craft]').textContent='背包与合成';host.querySelector('[data-action=craft]').onclick=()=>openInventory();
       const onKey=e=>{if(e.code==='F5'){e.preventDefault();if(!e.repeat)viewMode=(viewMode+1)%3;return;}if(e.code==='KeyV'&&!e.repeat&&!options.paused?.()&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){toggleFlight();return;}if(e.code==='KeyF'&&!options.paused?.()&&!/INPUT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();interact();return;}if(e.code==='KeyP'){e.preventDefault();document.exitPointerLock?.();options.onPause?.();return;}if(e.code==='KeyE'&&!options.paused?.()&&!/INPUT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();openInventory();return;}if(options.paused?.())return;if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(['KeyW','KeyA','KeyS','KeyD','Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','ShiftLeft','ShiftRight'].includes(e.code)){e.preventDefault();keys.add(e.code);if(e.code==='Space'&&!e.repeat)jump();}if(/^Digit[0-9]$/.test(e.code)){const index=Number(e.code.slice(-1))-1;if(index>=0&&index<9){selectedSlot=index;selected=slotTypes[index];slots();}}};
       const onUp=e=>keys.delete(e.code),clear=()=>keys.clear();document.addEventListener('keydown',onKey);document.addEventListener('keyup',onUp);window.addEventListener('blur',clear);document.addEventListener('visibilitychange',clear);

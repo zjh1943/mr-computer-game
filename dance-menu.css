@@ -272,3 +272,62 @@
     translate:-4vw 0 !important;
   }
 }
+
+/* Keep the performers clear of the center note lanes. */
+.dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="dad"] {
+  left:2% !important;
+}
+.dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="gf"] {
+  left:28% !important;
+}
+.dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player {
+  left:72% !important; width:28% !important;
+}
+@media (max-width:768px) {
+  .dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="dad"] { left:0 !important; width:28% !important; }
+  .dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-rival > div[data-role="gf"] { left:29% !important; width:28% !important; }
+  .dance-cinematic.dance-yas-stage.dance-cinematic[data-dance-visual="yas-colorful-bunch"] .dance-stage .dance-player { left:67% !important; width:33% !important; }
+}
+.dance-menu .dance-picker-list button, .dance-menu .dance-picker-help,
+.dance-menu .dance-picker-preview p, .dance-menu .dance-character-sound-note {
+  font-family:DancePixel,DancePixelCJK,monospace !important;
+  font-size:clamp(14px,1.35vw,20px) !important;
+  line-height:1.45 !important;
+}
+.dance-menu .dance-picker-list button { min-height:36px; }
+.dance-menu .dance-character-sound-note { color:#f3e9ef !important; }
+.dance-mobile-character-swap { display:none; }
+.dance-cinematic .dance-mobile-character-swap.is-swapping { display:block; position:absolute; z-index:18; bottom:32%; left:8%; width:70px; height:70px; pointer-events:none; }
+.dance-cinematic .dance-mobile-character-swap[data-side="player"] { left:auto; right:8%; }
+.dance-mobile-character-swap > .dance-character-icon { position:absolute; width:58px; height:58px; background-repeat:no-repeat; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-old-icon { animation:dance-swap-old 340ms ease-in both; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-new-icon { animation:dance-swap-new 720ms ease-out both; }
+@media (max-width:768px) { .dance-cinematic .dance-mobile-character-swap.is-swapping { bottom:38%; left:3%; width:50px; height:50px; } .dance-cinematic .dance-mobile-character-swap[data-side="player"] { left:auto; right:3%; } .dance-mobile-character-swap > .dance-character-icon { width:46px; height:46px; } }
+@media (prefers-reduced-motion:reduce) { .dance-mobile-character-swap.is-swapping { display:none !important; } }
+/* Pixel lettering stays readable on both the picker and the stage. */
+.dance-menu .dance-game-choice strong,
+.dance-menu .dance-track-info > b {
+  font-family:DancePixel,DancePixelCJK,monospace !important;
+  font-weight:normal !important;
+  letter-spacing:1px !important;
+}
+.dance-menu .dance-picker-preview p,
+.dance-menu .dance-picker-list button,
+.dance-menu .dance-picker-help {
+  color:#f5e9f0 !important;
+}
+.dance-menu .dance-picker-list [aria-selected=true] { color:#fff !important; }
+.dance-cinematic .dance-mobile-character-swap.is-swapping {
+  bottom:32%; left:8%; width:90px; height:110px;
+}
+.dance-cinematic .dance-mobile-character-swap[data-side="player"] {
+  left:auto; right:8%;
+}
+.dance-mobile-character-swap > img {
+  width:56px; height:84px; object-fit:contain;
+}
+@media (max-width:768px) {
+  .dance-menu .dance-picker-list button,
+  .dance-menu .dance-picker-preview p,
+  .dance-menu .dance-picker-help { font-size:15px !important; }
+  

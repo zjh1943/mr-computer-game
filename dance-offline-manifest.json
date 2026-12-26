@@ -1,7 +1,7 @@
 {
-  "version": "20261225-stage-cover",
+  "version": "20261226-carrier",
   "songs": 22,
-  "bytes": 448571349,
+  "bytes": 449573626,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -97,6 +97,7 @@
     "/assets/dance-menu/erect-cover.jpg",
     "/assets/dance-menu/friend-cover.jpg",
     "/assets/dance-menu/horror-preview.svg",
+    "/assets/dance-menu/icon-carrier.svg",
     "/assets/dance-menu/intro1.ogg",
     "/assets/dance-menu/intro2.ogg",
     "/assets/dance-menu/intro3.ogg",
@@ -701,6 +702,10 @@
     "/assets/dance-yet-another/stages/sprunki-erect.jpg",
     "/assets/dance-yet-another/stages/sprunki-front.png",
     "/assets/dance-yet-another/stages/sprunki.jpg",
+    "/assets/fonts/PatrickHand-Regular.ttf",
+    "/assets/fonts/dance-pixel-latin.ttf",
+    "/assets/fonts/dance-vcr.ttf",
+    "/assets/fonts/fusion-pixel-12px.woff2",
     "/assets/friend-like-you/black-down.png",
     "/assets/friend-like-you/black-idle.png",
     "/assets/friend-like-you/black-left.png",

@@ -342,3 +342,18 @@
   .dance-cinematic .dance-mobile-character-swap.is-swapping { display:none !important; }
   .dance-swap-hidden { visibility:visible !important; }
 }
+
+/* Original Simon failure frames. */
+.dance-simon-failure { display:none; }
+.dance-failure-scene.has-simon-failure > .dance-simon-failure {
+  display:block; position:absolute; left:50%; top:50%;
+  transform:translate(-50%,-50%); width:min(60%, 60vh); height:auto;
+  max-height:78%; object-fit:contain;
+}
+.dance-failure-scene.has-simon-failure > .dance-gray-person,
+.dance-failure-scene.has-simon-failure > .dance-failure-icon { display:none !important; }
+.dance-mobile-character-swap > .dance-character-icon {
+  left:6px !important; top:6px !important; width:58px !important; height:58px !important;
+}
+.dance-mobile-character-swap.is-swapping .dance-mobile-old-icon { animation:dance-swap-old 340ms ease-in both !important; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-new-icon { animation:dance-swap-new 720ms ease-out both !important; }

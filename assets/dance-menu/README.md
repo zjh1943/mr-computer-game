@@ -6,12 +6,6 @@
 - Handwritten menu labels use Patrick Hand (OFL, license in ../fonts/PatrickHand-OFL.txt); pixel HUD/prompt faces are retained from the source mod.
 - `menu-music.ogg` is the source mod’s menu background loop (`freakyMenu`); it pauses before gameplay and resumes on the menu/results. No network multiplayer is included.
 
-## Character icon animation
+## Simon failure animation
 
-The Simon transition uses frames 0 through 16 of the local
-Yet Another Sprunki FNF Mod V2.1.0 file
-mods/Sprunki/images/characters/simondeath.png, with frame rectangles
-from simondeath.xml. The icon area is removed from the later frames
-so the game can display the current character's icon. Other characters
-use the gray character portion of the same source animation with their
-own icons. The retry lettering is excluded from playback.
+`simon-failure.png` contains the original firstDeath, deathLoop and deathConfirm frames from Yet Another Sprunki FNF Mod V2.1.0, extracted from mods/Sprunki/images/characters/simondeath.png using simondeath.xml. The game plays these frames when Simon loses.

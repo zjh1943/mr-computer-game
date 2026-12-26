@@ -1,7 +1,7 @@
 {
-  "version": "20261226-simon-swap",
+  "version": "20261226-simon-failure",
   "songs": 22,
-  "bytes": 449861047,
+  "bytes": 450591134,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -105,6 +105,7 @@
     "/assets/dance-menu/preview-layouts.json",
     "/assets/dance-menu/rainbrawl-cover.jpg",
     "/assets/dance-menu/scrollMenu.ogg",
+    "/assets/dance-menu/simon-failure.png",
     "/assets/dance-menu/simon-icon-change.png",
     "/assets/dance-menu/source-logo.png",
     "/assets/dance-menu/source-scenes/bf/1.png",

@@ -97,8 +97,12 @@
     const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
     for(const role of roles){window.DanceReference.draw(role.canvas,role.id,'idle',reduced?0:now/1000);
      if(!role.canvas.dataset.frame)continue;
-     const height=h*.66,width=height*role.canvas.width/role.canvas.height,center=roles.length===2?(role.role==='player'?.85:.15):({dad:.14,gf:.42,player:.85}[role.role]);
-     g.save();g.translate(w*center,h*.88);if(role.role!=='player')g.scale(-1,1);g.drawImage(role.canvas,-width/2,-height,width,height);g.restore();
+     if(!role.bounds){const c=role.canvas,px=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let x0=c.width,y0=c.height,x1=-1,y1=-1;
+     for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++)if(px[(y*c.width+x)*4+3]>32){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);}
+     if(x1<x0)continue;role.bounds={x:x0,y:y0,width:x1-x0+1,height:y1-y0+1};}
+     const b=role.bounds,center=roles.length===2?(role.role==='player'?.82:.18):({dad:.24,gf:.43,player:.82}[role.role]);
+     const scale=Math.min(h*.82/b.height,w*.28/b.width),width=b.width*scale,height=b.height*scale;
+     g.save();g.translate(w*center,h*.94);if(role.role!=='player')g.scale(-1,1);g.drawImage(role.canvas,b.x,b.y,b.width,b.height,-width/2,-height,width,height);g.restore();
     }
     g.drawImage(front,x,y,bw,bh);previewCanvas.hidden=false;banner.classList.add('has-idle-preview');return;
    }

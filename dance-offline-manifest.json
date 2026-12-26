@@ -1,7 +1,7 @@
 {
-  "version": "20261226-carrier",
+  "version": "20261226-handwritten",
   "songs": 22,
-  "bytes": 449573626,
+  "bytes": 449573784,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -97,7 +97,6 @@
     "/assets/dance-menu/erect-cover.jpg",
     "/assets/dance-menu/friend-cover.jpg",
     "/assets/dance-menu/horror-preview.svg",
-    "/assets/dance-menu/icon-carrier.svg",
     "/assets/dance-menu/intro1.ogg",
     "/assets/dance-menu/intro2.ogg",
     "/assets/dance-menu/intro3.ogg",

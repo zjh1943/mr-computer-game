@@ -24,7 +24,7 @@
     const mats=Object.fromEntries(Object.entries(surfaces).map(([name,color])=>{
       const opacity=name==='caveslime'?.8:name==='slime'?.78:1;
       const map=options.texture?.(color,'mob-'+name);
-      return [name,new T.MeshLambertMaterial({map,color:map?'#ffffff':color,transparent:opacity<1,opacity})];
+      return [name,new T.MeshLambertMaterial({map:map??null,color:map?'#ffffff':color,transparent:opacity<1,opacity})];
     }));
     const hostile=t=>t==='monster'||t==='skeleton';let projectiles=[];
     let creatures=[],lastNight=false,time=0,spawnTime=0,spawnIndex=0;

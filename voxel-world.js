@@ -105,6 +105,7 @@
       const camera=new T.PerspectiveCamera(72,1,.05,90);camera.rotation.order='YXZ';
       const renderer=new T.WebGLRenderer({antialias:false,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,survivalPack.LIMITS.pixelRatio));renderer.domElement.style.imageRendering='pixelated';view.prepend(renderer.domElement);
       let viewMode=0;const avatarMaterials=[];
+      const hand=view.querySelector('.voxel-hand');
       const geometry=new T.BoxGeometry(1,1,1),textures=[],materials={};
       function texture(color,kind){
         const canvas=document.createElement('canvas');canvas.width=canvas.height=16;canvas.style.imageRendering='pixelated';const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
@@ -162,6 +163,8 @@
         if(kind==='portal'){for(let r=0;r<7;r++){c.strokeStyle=r%2?'#60328c':'#c997ee';c.strokeRect(r+.5,r+.5,15-r*2,15-r*2);}}
         const t=new T.CanvasTexture(canvas);t.magFilter=T.NearestFilter;t.minFilter=T.NearestFilter;t.colorSpace=T.SRGBColorSpace;textures.push(t);return t;
       }
+      hand.style.setProperty('--voxel-sleeve', 'url('+texture('#22a5a9','avatar-sleeve').image.toDataURL()+')');
+      hand.style.setProperty('--voxel-skin', 'url('+texture('#bd8b65','avatar-hand').image.toDataURL()+')');
       for(const [type,[,color]] of Object.entries(types))materials[type]=new T.MeshLambertMaterial({map:texture(color,type==='grass'?'grass-top':type),transparent:['water','sulphurwater','glass','leaves','redleaves','jungleleaves'].includes(type),opacity:type==='water'?.62:type==='sulphurwater'?.82:type==='glass'?.38:1,alphaTest:type.endsWith('leaves')?.12:0});
       materials.lamp_on.emissive.set('#ffb849');materials.lamp_on.emissiveIntensity=.8;materials.torch.emissive.set('#ffc35a');materials.torch.emissiveIntensity=.7;
       materials.lava.emissive.set('#ff6b00');materials.lava.emissiveIntensity=.7;materials.portal.emissive.set('#9a44cc');materials.portal.emissiveIntensity=.5;

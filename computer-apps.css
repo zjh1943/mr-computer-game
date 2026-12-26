@@ -530,3 +530,16 @@
   background: var(--equipment-icon) center / contain no-repeat;
   box-shadow: none;
 }
+
+.voxel-hand {
+  background: var(--voxel-sleeve) top / 100% 38% no-repeat,
+    var(--voxel-skin) bottom / 100% 62% no-repeat;
+  image-rendering: pixelated;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .voxel-hand { animation: voxel-hand-idle 2.8s ease-in-out infinite alternate; }
+}
+@keyframes voxel-hand-idle {
+  from { translate: 0 0; }
+  to { translate: 2px 5px; }
+}

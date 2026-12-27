@@ -9,3 +9,9 @@
 ## Simon failure animation
 
 `simon-failure.png` contains the original firstDeath, deathLoop and deathConfirm frames from Yet Another Sprunki FNF Mod V2.1.0, extracted from mods/Sprunki/images/characters/simondeath.png using simondeath.xml. The game plays these frames when Simon loses.
+
+## Additional original character failure animations
+
+The native-failures directory contains frame atlases extracted from the user's local Yet Another Sprunki FNF Mod V2.1.0. The manifest records the original character definition, frame order and frame rates. Gray, Simon angry, Boyfriend, Pico and Rainbrawl death assets are included where corresponding character IDs are available. Other characters retain the existing fallback. These are source game-over animations, not separate source character-switch animations.
+
+Rebuild with scripts/import-native-failure-frames.ps1, passing the local mods/Sprunki directory as ModRoot. Original artwork and animation credit belongs to the source mod creators.

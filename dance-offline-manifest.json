@@ -1,7 +1,7 @@
 {
-  "version": "20261226-icon-swap-all",
+  "version": "20261226-native-animations",
   "songs": 22,
-  "bytes": 450593004,
+  "bytes": 452857188,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -102,6 +102,12 @@
     "/assets/dance-menu/intro3.ogg",
     "/assets/dance-menu/introGo.ogg",
     "/assets/dance-menu/menu-music.ogg",
+    "/assets/dance-menu/native-failures/boyfriend.png",
+    "/assets/dance-menu/native-failures/gray.png",
+    "/assets/dance-menu/native-failures/manifest.json",
+    "/assets/dance-menu/native-failures/pico.png",
+    "/assets/dance-menu/native-failures/rainbrawl.png",
+    "/assets/dance-menu/native-failures/simon-angry.png",
     "/assets/dance-menu/preview-layouts.json",
     "/assets/dance-menu/rainbrawl-cover.jpg",
     "/assets/dance-menu/scrollMenu.ogg",

@@ -33,6 +33,8 @@ const includeFiles = [
   "computer-apps.js",
   "arcade-games.js",
   "dance-music.js",
+  "dance-touch-layout.js",
+  "dance-touch-layout.css",
   "dance-mobile.js",
   "dance-mobile.css",
   "dance-menu.js",

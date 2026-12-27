@@ -2,7 +2,7 @@
 (()=>{
   const MOBILE_MAX_WIDTH=768;
   const isMobileWidth=width=>Number(width)>0&&Number(width)<=MOBILE_MAX_WIDTH;
-  const deviceLayout=(width,touch)=>isMobileWidth(width)?'mobile':touch&&width>768&&width<=1366?'tablet':'desktop';
+  const deviceLayout=(width,touch)=>touch&&width>=768&&width<=1600?'tablet':isMobileWidth(width)?'mobile':'desktop';
   const directions=[
     {lane:0,id:'left',name:'左',arrow:'←',color:'#cb75ed'},
     {lane:1,id:'down',name:'下',arrow:'↓',color:'#45dcf0'},

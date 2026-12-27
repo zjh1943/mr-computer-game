@@ -1,0 +1,73 @@
+/* Keep the touch HUD in the same coordinate system as the fullscreen host. */
+.dance-cinematic.dance-system-fullscreen > .dance-battle,
+.dance-cinematic.dance-mobile-fallback > .dance-battle,
+.dance-cinematic.dance-tablet-mode > .dance-battle,
+.dance-cinematic.dance-mobile-mode > .dance-battle {
+  top:auto!important; right:auto!important; translate:none!important;
+  left:50%!important; transform:translateX(-50%)!important;
+  width:min(66%,1100px)!important;
+  bottom:max(18px,env(safe-area-inset-bottom))!important;
+}
+.dance-cinematic.dance-mobile-mode > .dance-battle {width:84%!important}
+/* Both portraits have square frames. Keep their shared edge on the balance. */
+.dance-cinematic .dance-battle-icons {
+  --portrait-size:clamp(42px,6vw,76px);
+  width:calc(var(--portrait-size) * 1.8)!important;
+  height:var(--portrait-size)!important;
+  left:calc(100% - var(--player-share,50%) - var(--portrait-size) * .9)!important;
+  top:calc(50% - var(--portrait-size) / 2)!important;
+  transform:none!important; translate:none!important;
+}
+.dance-cinematic .dance-battle-icon.dance-character-icon,
+.dance-cinematic .dance-battle-icon.dance-friend-video-icon {
+  position:absolute!important; top:0!important;
+  width:var(--portrait-size)!important; height:var(--portrait-size)!important;
+  margin:0!important; rotate:none!important; transform:none!important;
+  background-repeat:no-repeat!important;
+}
+.dance-cinematic .dance-battle-opponent-icon {left:0!important}
+.dance-cinematic .dance-battle-player-icon {left:calc(var(--portrait-size) * .8)!important}
+@media(max-width:768px) {
+  .dance-cinematic .dance-battle-icons {--portrait-size:clamp(36px,10vw,58px)}
+}
+/* Loading can take time on a tablet. Leave the stage visible while it prepares. */
+.dance-cinematic.game-is-loading .dance-loading-stage {display:none!important}
+.dance-cinematic.game-is-loading:not(.dance-menu-open) > .dance-status {
+  display:block!important; position:absolute; z-index:80;
+  top:12px; left:50%; transform:translateX(-50%);
+  margin:0; padding:6px 12px; border-radius:8px;
+  background:#10283be8; color:white; white-space:nowrap;
+}
+/* Tablet receptors sit above the lanes, with both banks equally spaced. */
+.dance-cinematic.dance-tablet-mode .dance-stage .dance-lanes {
+  inset:70px 3% 100px!important;
+}
+.dance-cinematic.dance-tablet-mode .dance-stage .dance-targets {
+  top:0!important; bottom:auto!important;
+  left:0!important; right:0!important; transform:none!important;
+  translate:none!important; height:88px!important;
+}
+.dance-cinematic.dance-tablet-mode .dance-tablet-pad {
+  inset:70px 3% 100px!important;
+}
+.dance-cinematic.dance-tablet-mode .dance-stage .dance-lanes canvas {
+  inset:0!important; width:100%!important; height:100%!important;
+}
+/* In single-player mode center the playable bank; retain two banks for duels. */
+.dance-cinematic.dance-tablet-mode:not(.dance-duel-mode) .dance-stage .dance-lanes {
+  left:50%!important; right:auto!important; width:min(76%,560px)!important;
+  translate:-50% 0!important; grid-template-columns:1fr!important;
+}
+.dance-cinematic.dance-tablet-mode:not(.dance-duel-mode) .dance-opponent-bank {
+  display:none!important;
+}
+.dance-cinematic.dance-tablet-mode:not(.dance-duel-mode) .dance-player-bank {
+  grid-column:1!important;
+}
+.dance-cinematic.dance-tablet-mode:not(.dance-duel-mode) .dance-tablet-pad {
+  left:50%!important; right:auto!important; width:min(76%,560px)!important;
+  translate:-50% 0!important; grid-template-columns:1fr!important;
+}
+.dance-cinematic.dance-tablet-mode:not(.dance-duel-mode) .dance-tablet-touch-bank[data-side=left] {
+  display:none!important;
+}

@@ -1,7 +1,7 @@
 {
-  "version": "20261220-floor-motion1",
+  "version": "20261227-touch1",
   "songs": 15,
-  "bytes": 346945822,
+  "bytes": 346888579,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -825,6 +825,8 @@
     "/dance-sprunkin-stage.js",
     "/dance-temu-stage.css",
     "/dance-temu-stage.js",
+    "/dance-touch-layout.css",
+    "/dance-touch-layout.js",
     "/dance-video-data.js",
     "/game-player.css",
     "/game-player.js",

@@ -1,8 +1,9 @@
 const test=require('node:test');const assert=require('node:assert/strict');
 const {deviceLayout,createDualTouchInput,cameraPlacement}=require('../../dance-mobile');
 test('tablet touch screens get bottom banks while mouse desktops keep their layout',()=>{
- assert.equal(deviceLayout(390,true),'mobile');assert.equal(deviceLayout(768,true),'mobile');
+ assert.equal(deviceLayout(390,true),'mobile');assert.equal(deviceLayout(768,true),'tablet');
  assert.equal(deviceLayout(1024,true),'tablet');assert.equal(deviceLayout(1366,true),'tablet');
+ assert.equal(deviceLayout(1376,true),'tablet');assert.equal(deviceLayout(1440,true),'tablet');
  assert.equal(deviceLayout(1024,false),'desktop');assert.equal(deviceLayout(1920,true),'desktop');
 });
 test('two players can hold the same direction without sharing releases or scores',()=>{

@@ -1,7 +1,7 @@
 {
-  "version": "20261226-simon-failure",
+  "version": "20261226-icon-swap-all",
   "songs": 22,
-  "bytes": 450591134,
+  "bytes": 450593004,
   "assets": [
     "/app.js",
     "/arcade-games.js",

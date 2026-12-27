@@ -27,6 +27,45 @@
 }
 .dance-cinematic .dance-battle-opponent-icon {left:0!important}
 .dance-cinematic .dance-battle-player-icon {left:calc(var(--portrait-size) * .8)!important}
+/* The balance uses the same red opponent and green player colors on every stage. */
+.dance-cinematic > .dance-battle > .dance-balance {
+  background:#ef3e34!important;
+}
+.dance-cinematic > .dance-battle > .dance-balance > i {
+  display:block!important; right:0; left:auto;
+  background:#62e839!important;
+}
+.dance-cinematic .dance-opponent-swap .dance-swap-gray {
+  position:absolute; left:20%; bottom:0; width:60%; height:100%;
+  object-fit:contain; opacity:0;
+}
+.dance-cinematic .dance-opponent-swap.is-swapping .dance-swap-old {
+  animation:dance-swap-to-gray 400ms ease-in-out both;
+}
+.dance-cinematic .dance-opponent-swap.is-swapping .dance-swap-gray {
+  animation:dance-swap-gray 1200ms ease-in-out both;
+}
+.dance-cinematic .dance-opponent-swap.is-swapping .dance-swap-new {
+  animation:dance-swap-from-gray 1200ms ease-in-out both;
+}
+@keyframes dance-swap-to-gray {
+  from {opacity:1; transform:scale(1)}
+  to {opacity:0; transform:scale(.65)}
+}
+@keyframes dance-swap-gray {
+  0%,15% {opacity:0; transform:scale(.65)}
+  33%,60% {opacity:1; transform:scale(1)}
+  85%,100% {opacity:0; transform:scale(.65)}
+}
+@keyframes dance-swap-from-gray {
+  0%,60% {opacity:0; transform:scale(.65)}
+  100% {opacity:1; transform:scale(1)}
+}
+@media(prefers-reduced-motion:reduce) {
+  .dance-cinematic .dance-opponent-swap.is-swapping > * {
+    animation-duration:.01ms!important;
+  }
+}
 @media(max-width:768px) {
   .dance-cinematic .dance-battle-icons {--portrait-size:clamp(36px,10vw,58px)}
 }

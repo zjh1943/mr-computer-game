@@ -1,7 +1,7 @@
 {
-  "version": "20261227-touch1",
+  "version": "20261227-touch2",
   "songs": 15,
-  "bytes": 346888579,
+  "bytes": 346897867,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -182,6 +182,7 @@
     "/assets/dance-reference/garnold-playable.png",
     "/assets/dance-reference/garnold.png",
     "/assets/dance-reference/grass-extended.svg",
+    "/assets/dance-reference/gray-person-cutout.png",
     "/assets/dance-reference/gray-playable.png",
     "/assets/dance-reference/gray.png",
     "/assets/dance-reference/health-icons/amy.png",

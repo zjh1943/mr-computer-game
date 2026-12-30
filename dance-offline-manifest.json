@@ -1,7 +1,7 @@
 {
-  "version": "20261226-native-animations",
+  "version": "20261226-collections",
   "songs": 22,
-  "bytes": 452857188,
+  "bytes": 452330281,
   "assets": [
     "/app.js",
     "/arcade-games.js",
@@ -103,7 +103,6 @@
     "/assets/dance-menu/introGo.ogg",
     "/assets/dance-menu/menu-music.ogg",
     "/assets/dance-menu/native-failures/boyfriend.png",
-    "/assets/dance-menu/native-failures/gray.png",
     "/assets/dance-menu/native-failures/manifest.json",
     "/assets/dance-menu/native-failures/pico.png",
     "/assets/dance-menu/native-failures/rainbrawl.png",
@@ -112,7 +111,6 @@
     "/assets/dance-menu/rainbrawl-cover.jpg",
     "/assets/dance-menu/scrollMenu.ogg",
     "/assets/dance-menu/simon-failure.png",
-    "/assets/dance-menu/simon-icon-change.png",
     "/assets/dance-menu/source-logo.png",
     "/assets/dance-menu/source-scenes/bf/1.png",
     "/assets/dance-menu/source-scenes/bf/2.png",

@@ -261,9 +261,9 @@
     const rackHelp=el('p','拖一个角色到舞台上加入合奏；手机也可点角色加入。再点一次可静音。',host);rackHelp.className='dance-rack-help';
     const loadingStage=el('div',undefined,stage);loadingStage.className='dance-loading-stage';loadingStage.setAttribute('aria-hidden','true');
     for(const [kind,label] of [['character','搬来角色'],['floor','铺开彩色地板'],['sky','装好天空']]){const worker=el('span',undefined,loadingStage);worker.className='dance-loading-worker dance-loading-'+kind;worker.innerHTML='<i></i><b>'+label+'</b>';}
-    const failureScene=el('div',undefined,stage);failureScene.className='dance-failure-scene';failureScene.setAttribute('aria-live','polite');failureScene.innerHTML='<span class="dance-failure-icon"><span role="img" aria-label="被拿走的角色图标"></span></span><img class="dance-gray-person" src="./assets/dance-reference/gray-person-cutout.png" alt="小灰人"><strong></strong>';
-    const mobileSwap=el('div',undefined,stage);mobileSwap.className='dance-mobile-character-swap';mobileSwap.setAttribute('aria-hidden','true');mobileSwap.innerHTML='<canvas width="324" height="312"></canvas><span class="dance-mobile-old-icon"></span><span class="dance-mobile-new-icon"></span>';
-    const swapAtlas=new Image();swapAtlas.src='./assets/dance-menu/simon-icon-change.png';let swapState=null,swapFigure=null;
+    const failureScene=el('div',undefined,stage);failureScene.className='dance-failure-scene';failureScene.setAttribute('aria-live','polite');failureScene.innerHTML='<span class="dance-failure-icon"><span role="img" aria-label="被拿走的角色图标"></span></span><strong></strong>';
+    const mobileSwap=el('div',undefined,stage);mobileSwap.className='dance-mobile-character-swap';mobileSwap.setAttribute('aria-hidden','true');mobileSwap.innerHTML='<span class="dance-mobile-old-icon"></span><span class="dance-mobile-new-icon"></span>';
+    let swapState=null;
     const failureCanvas=el('canvas',undefined,failureScene);failureCanvas.className='dance-simon-failure';failureCanvas.width=324;failureCanvas.height=312;failureCanvas.setAttribute('aria-label','西蒙失败动画');const failureAtlas=new Image();failureAtlas.src='./assets/dance-menu/simon-failure.png';let failureStarted=0;
     const opponentSwap=el('div',undefined,stage);opponentSwap.className='dance-opponent-swap';opponentSwap.setAttribute('aria-hidden','true');opponentSwap.innerHTML='<span class="dance-swap-old" role="img"></span><span class="dance-swap-new" role="img"></span>';
     function danceName(id){return window.DanceReferenceData?.characters[id]?.name||window.DanceCharacterChoice.names[id?.replace(/-(playable|angry)$/,'')]||window.DanceCast?.[id]?.name||window.DanceCast?.[id?.replace('-playable','').replace('-angry','')]?.name||String(id||'角色').replace(/(^|[ _])\w/g,c=>c.toUpperCase());}
@@ -301,7 +301,7 @@
     let demoTimer=0;
     let ctx,floorAudio=null,raf=0,active=true,running=false,notes=[],opponentNotes=[],startTime=0,score=0,combo=0,playerBalance=55,battleStartedAt=0,failureActive=false,failureReturnTimer=0,failureEndTimer=0,opponentSwapTimer=0,mobileSwapTimer=0,spectatorTimer=0,rivalScore=0,nextSound=0,moveUntil=0,rivalBeat=-1,friendCrowdBeat=-1,selected=dancePlaybackSong(library[0],selectedLayout),media=null,mediaStems=[],mediaURL=null,db=null,starting=false,importing=false,video=null,playSession=0;const keyboardHolds=createDanceKeyboardHolds();const arrows=['←','↓','↑','→'],heldLanes=new Set(),activeHolds=new Map();
     const nativeFailures=new Map();let nativeFailure=null;
-    fetch('./assets/dance-menu/native-failures/manifest.json').then(r=>{if(!r.ok)throw Error('native failures');return r.json();}).then(data=>{for(const [id,meta] of Object.entries(data)){const image=new Image();image.src=meta.image;nativeFailures.set(id,{...meta,image});}}).catch(()=>{});
+    fetch('./assets/dance-menu/native-failures/manifest.json').then(r=>{if(!r.ok)throw Error('native failures');return r.json();}).then(data=>{for(const [id,meta] of Object.entries(data)){if(id==='gray')continue;const image=new Image();image.src=meta.image;nativeFailures.set(id,{...meta,image});}}).catch(()=>{});
     function drawSimonFailure(now){
       if(!failureScene.classList.contains('has-simon-failure'))return;
       const elapsed=Math.max(0,(now-failureStarted)/1000),g=failureCanvas.getContext('2d');
@@ -325,27 +325,21 @@
     function failureEndDelay(){return nativeFailure?failureReturnDelay()+Math.ceil(nativeFailure.animations.deathConfirm.frames.length/nativeFailure.animations.deathConfirm.fps*1000)+600:5000;}
     function clearDanceFailure(){clearTimeout(failureReturnTimer);clearTimeout(failureEndTimer);failureActive=false;failureScene.classList.remove('is-active','is-player-defeat','is-returning','has-simon-failure');failureScene.querySelector('strong').textContent='';player.classList.remove('dance-role-lost');rival.classList.remove('dance-role-lost');rack.querySelectorAll('.role-taken').forEach(b=>b.classList.remove('role-taken'));}
     function showSpectator(){spectator.hidden=false;clearTimeout(spectatorTimer);spectatorTimer=setTimeout(()=>{spectator.hidden=true;},1100);}
-    function endCharacterSwap(){clearTimeout(mobileSwapTimer);mobileSwap.classList.remove('is-swapping');swapFigure?.classList.remove('dance-swap-hidden');swapFigure=null;swapState=null;}
+    function endCharacterSwap(){clearTimeout(mobileSwapTimer);mobileSwap.classList.remove('is-swapping');swapState=null;}
     function playCharacterSwap(oldId,newId,side){
       if(!(window.DanceCast?.[oldId]||window.DanceReferenceData?.characters[oldId]?.icon)||!(window.DanceCast?.[newId]||window.DanceReferenceData?.characters[newId]?.icon))return;
-      endCharacterSwap();swapState={oldId,newId,side,start:performance.now()};
+      endCharacterSwap();swapState={side};
       setCharacterIcon(mobileSwap.querySelector('.dance-mobile-old-icon'),oldId);setCharacterIcon(mobileSwap.querySelector('.dance-mobile-new-icon'),newId);
-      mobileSwap.classList.add('is-swapping');mobileSwapTimer=setTimeout(endCharacterSwap,1400);
+      mobileSwap.querySelectorAll('span').forEach(n=>{n.style.opacity='';n.style.transform='';});
+      drawCharacterSwap();void mobileSwap.offsetWidth;mobileSwap.classList.add('is-swapping');mobileSwapTimer=setTimeout(endCharacterSwap,760);
     }
-    function drawCharacterSwap(now){
-      if(!swapState||!swapAtlas.complete||!swapAtlas.naturalWidth)return;
-      const progress=Math.min(1,(now-swapState.start)/1300);if(progress>=1){endCharacterSwap();return;}
-      const figure=swapState.side==='player'?player:(rival.querySelector(':scope > div[data-role="'+swapState.side+'"]')||rival.querySelector(':scope > div'));if(!figure)return;
-      const target=figure.querySelector('canvas.dance-original')||figure,rect=target.getBoundingClientRect(),stageRect=stage.getBoundingClientRect();
-      if(!rect.width||!rect.height||!stageRect.width||!stageRect.height)return;
-      const sx=stage.clientWidth/stageRect.width,sy=stage.clientHeight/stageRect.height,hh=Math.min(rect.height*sy,stage.clientHeight*.82),ww=hh*324/312;
-      Object.assign(mobileSwap.style,{left:((rect.left-stageRect.left+rect.width/2)*sx-ww*.53)+'px',top:((rect.bottom-stageRect.top)*sy-hh)+'px',width:ww+'px',height:hh+'px',right:'auto',bottom:'auto'});
-      if(swapFigure!==figure){swapFigure?.classList.remove('dance-swap-hidden');swapFigure=figure;figure.classList.add('dance-swap-hidden');}
-      const nativeStart=swapState.oldId==='simon',frame=nativeStart?Math.min(16,Math.floor(progress*17)):9+Math.min(7,Math.floor(progress*8));
-      const canvas=mobileSwap.querySelector('canvas'),ctx=canvas.getContext('2d');ctx.clearRect(0,0,324,312);ctx.drawImage(swapAtlas,(frame%6)*324,Math.floor(frame/6)*312,324,312,0,0,324,312);
-      const oldIcon=mobileSwap.querySelector('.dance-mobile-old-icon'),newIcon=mobileSwap.querySelector('.dance-mobile-new-icon'),iconProgress=Math.max(0,Math.min(1,(progress-.45)/.4));
-      oldIcon.style.opacity=frame<9?0:1-iconProgress;newIcon.style.opacity=frame<9?0:iconProgress;
-      oldIcon.style.transform='scale('+(1-iconProgress*.65)+')';newIcon.style.transform='scale('+(.35+iconProgress*.65)+')';
+    function drawCharacterSwap(){
+      if(!swapState)return;
+      const figure=swapState.side==='player'?player:(rival.querySelector(':scope > div[data-role="'+swapState.side+'"]')||rival.querySelector(':scope > div'));
+      if(!figure)return;
+      const r=figure.getBoundingClientRect(),t=stage.getBoundingClientRect();if(!t.width||!t.height)return;
+      const x=(r.left-t.left+r.width*.5)*stage.clientWidth/t.width,y=(r.bottom-t.top-r.height*.25)*stage.clientHeight/t.height;
+      Object.assign(mobileSwap.style,{left:x+'px',top:y+'px',right:'auto',bottom:'auto',width:'64px',height:'64px',transform:'translate(-50%,-50%)'});
     }
     function playPlayerDefeat(){if(failureActive||playMode==='watch')return;failureActive=true;running=false;const id=player.dataset.character||'simon',name=danceName(id),button=rack.querySelector('[data-voice="'+id+'"]'),icon=failureScene.querySelector('.dance-failure-icon .dance-character-icon')||failureScene.querySelector('.dance-failure-icon span');setCharacterIcon(icon,id);startSimonFailure(id);player.classList.add('dance-role-lost');button?.classList.add('role-taken');failureScene.querySelector('strong').textContent='我方输了';failureScene.classList.add('is-active','is-player-defeat');liveMix?.stop();stemPlayback?.stop();if(localTrackSource){localTrackSource.onended=null;try{localTrackSource.stop();}catch{}}media?.pause();mediaStems.forEach(stem=>stem.pause());status.textContent=`我方输了 · ${name}的图标正在回来`;failureReturnTimer=setTimeout(()=>{failureScene.classList.add('is-returning');player.classList.remove('dance-role-lost');button?.classList.remove('role-taken');status.textContent=`${name}的图标回来了 · 点重新开始再挑战`;},failureReturnDelay());failureEndTimer=setTimeout(()=>{failureScene.classList.remove('is-active','is-player-defeat','is-returning','has-simon-failure');failureScene.querySelector('strong').textContent='';failureActive=false;roundResults('本次挑战结束');},failureEndDelay());}
     function playOpponentDefeat(){if(failureActive||playMode==='watch')return;failureActive=true;running=false;const figure=rival.querySelector(':scope > div'),id=figure?.dataset.character||'gray',name=window.DanceCast?.[id]?.name||'对手',icon=failureScene.querySelector('.dance-failure-icon .dance-character-icon')||failureScene.querySelector('.dance-failure-icon span');setCharacterIcon(icon,id);startSimonFailure(id);rival.classList.add('dance-role-lost');failureScene.querySelector('strong').textContent='对方输了';failureScene.classList.add('is-active');liveMix?.stop();stemPlayback?.stop();if(localTrackSource){localTrackSource.onended=null;try{localTrackSource.stop();}catch{}}media?.pause();mediaStems.forEach(stem=>stem.pause());status.textContent=`对方输了 · ${name}被顶到进度条尽头`;failureEndTimer=setTimeout(()=>{failureScene.classList.remove('is-active','has-simon-failure');failureScene.querySelector('strong').textContent='';rival.classList.remove('dance-role-lost');failureActive=false;},failureEndDelay());}

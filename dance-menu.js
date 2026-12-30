@@ -26,7 +26,12 @@
  function idlePreviewTime(art,time,reduced){const idle=art?.animations?.idle;return reduced?0:time%Math.max(1/24,(idle?.frames?.length||1)/(idle?.fps||24));}
  function selectionStep(state,action,tracks){const next=step(state,action,tracks.length);if(state.page==='songs'&&action==='confirm'&&requiresHorrorConfirmation(tracks[next.index]))return {state,warning:next.index};return {state:next,warning:null};}
  function mount(host,{getTracks,onStart,onStop,onDifficulty=()=>{},onMode=()=>{},canUseFloor=()=>true,isBusy=()=>false}){
-  const requestedSong=new URLSearchParams(location.search).get('song'),initialIndex=getTracks().findIndex(t=>t.id===requestedSong);
+  const groups=[['all','全部合集'],['yas','Yet Another Sprunki'],['reference','Sprunki FNF'],['sprunkin','Sprunkin'],['dance-or-die','Dance or Die'],['abandoned','Abandoned'],['temu','Temu'],['video','其他节奏盒子'],['mix','合奏']];
+  function collectionOf(t){if(t.sourceCollection==='yet-another'||t.id.startsWith('yas-'))return 'yas';if(t.originalSource)return t.originalSource;if(t.videoAdapted)return 'video';if(t.id.startsWith('mix-'))return 'mix';return 'reference';}
+  const requestedSong=new URLSearchParams(location.search).get('song'),requestedTrack=getTracks().find(t=>t.id===requestedSong);
+  let collection=requestedTrack?collectionOf(requestedTrack):'yas';
+  const collectionTracks=()=>getTracks().filter(t=>collection==='all'||collectionOf(t)===collection);
+  const initialIndex=collectionTracks().findIndex(t=>t.id===requestedSong);
   let state={page:initialIndex>=0?'songs':'entry',index:Math.max(0,initialIndex)},tracks=[],disposed=false,enterTimer=0,entering=false;
   const backgroundMusic=new Audio('./assets/dance-menu/menu-music.ogg');backgroundMusic.loop=true;backgroundMusic.volume=.18;const playBackground=()=>backgroundMusic.play().catch(()=>{});
   const overlay=document.createElement('section');overlay.className='dance-menu';overlay.setAttribute('aria-label','节奏盒子选歌');
@@ -35,6 +40,7 @@
   const recordKey=track=>'dance-record:'+track.id+':'+difficulty.value+':'+mode.value;
   function bestScore(track){try{const value=localStorage.getItem(recordKey(track));return value===null?null:Number(value);}catch{return null;}}
   function recordScore(track,score){if(!track||mode.value==='watch'||mode.value==='practice'||!Number.isFinite(score))return null;const old=bestScore(track);if(old===null||score>old){try{localStorage.setItem(recordKey(track),String(score));}catch{}return score;}return old;}
+  const collectionLabel=document.createElement('label');collectionLabel.className='dance-menu-collection';collectionLabel.textContent='合集 ';const collectionSelect=document.createElement('select');collectionSelect.setAttribute('aria-label','选择合集');for(const [id,name] of groups){if(id!=='all'&&!getTracks().some(t=>collectionOf(t)===id))continue;const o=document.createElement('option');o.value=id;o.textContent=name;collectionSelect.append(o);}collectionSelect.value=collection;collectionLabel.append(collectionSelect);overlay.querySelector('.dance-game-choice').before(collectionLabel);collectionSelect.onchange=()=>{collection=collectionSelect.value;state.index=0;render();};
   const settings=document.createElement('label');settings.className='dance-menu-difficulty';settings.textContent='难度 ';const difficulty=document.createElement('select');difficulty.setAttribute('aria-label','选歌难度');for(const [value,name] of [['easy','简单'],['normal','普通'],['extreme','超难']]){const option=document.createElement('option');option.value=value;option.textContent=name;difficulty.append(option);}difficulty.onchange=()=>{onDifficulty(difficulty.value);render();};settings.append(difficulty);overlay.querySelector('.dance-game-choice').after(settings);
   const modeLabel=document.createElement('label');modeLabel.className='dance-menu-mode';modeLabel.textContent='玩法 ';const mode=document.createElement('select');mode.setAttribute('aria-label','选歌玩法');for(const [value,name] of playModes(true)){const option=document.createElement('option');option.value=value;option.textContent=name;mode.append(option);}modeLabel.append(mode);settings.after(modeLabel);
   mode.onchange=()=>{onMode(mode.value);render();};
@@ -134,7 +140,7 @@
    previewCanvas.hidden=false;banner.classList.add('has-idle-preview');
   }
   function render(){
-   if(disposed)return;if(state.page==='play'){backgroundMusic.pause();window.DanceReference?.retain([]);}else playBackground();tracks=getTracks();state.index=Math.min(state.index,Math.max(0,tracks.length-1));
+   if(disposed)return;if(state.page==='play'){backgroundMusic.pause();window.DanceReference?.retain([]);}else playBackground();tracks=collectionTracks();state.index=Math.min(state.index,Math.max(0,tracks.length-1));
    overlay.hidden=state.page==='play';host.classList.toggle('dance-menu-open',state.page!=='play');entry.hidden=state.page!=='entry';picker.hidden=state.page!=='songs';
    if(state.page!=='play')result.hidden=true;
    if(state.page!=='songs')return;

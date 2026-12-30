@@ -3,7 +3,7 @@ Add-Type -AssemblyName System.Drawing
 $ErrorActionPreference='Stop'
 $out=Join-Path $PSScriptRoot '../assets/dance-menu/native-failures'
 New-Item -ItemType Directory -Force $out | Out-Null
-$mapping=@{'gray'='graydeath';'simon-angry'='simoneddeath';'boyfriend'='boyfriend death';'pico'='pico death';'rainbrawl'='rainbrawl death'}
+$mapping=@{'simon-angry'='simoneddeath';'boyfriend'='boyfriend death';'pico'='pico death';'rainbrawl'='rainbrawl death'}
 $manifest=@{}
 foreach($id in $mapping.Keys){
  $config=Get-Content -Raw (Join-Path $ModRoot ('characters/'+$mapping[$id]+'.json')) | ConvertFrom-Json

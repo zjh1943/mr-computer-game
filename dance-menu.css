@@ -355,3 +355,10 @@
 .dance-failure-scene.has-simon-failure > .dance-failure-icon { display:none !important; }
 
 .dance-mobile-character-swap > canvas { min-height:0 !important; }
+
+.dance-menu-collection { display:flex; align-items:center; gap:.4rem; margin:.4rem 0; color:inherit; }
+.dance-menu-collection select { max-width:100%; font:inherit; }
+.dance-mobile-character-swap > .dance-character-icon { position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; animation:none !important; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-old-icon { animation:dance-swap-old 340ms ease-in both !important; }
+.dance-mobile-character-swap.is-swapping .dance-mobile-new-icon { animation:dance-swap-new 720ms ease-out both !important; }
+.dance-failure-scene .dance-gray-person { display:none !important; }

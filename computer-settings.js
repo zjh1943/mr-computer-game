@@ -13,11 +13,18 @@
   const originalComputer='./assets/sprunki-kiss-local/assets/a08bbafe2167b837995fd8bf79f5a27f.svg';
   const pyramixedView=(view,id)=>`./assets/sprunki-versions/pyramixed/${view}/${id}.svg`;
   const pyramixedAudio=id=>`./assets/sprunki-versions/pyramixed/audio/${id}.wav`;
+  const threeDView=view=>{const front=view==='front',back=view==='back';const art=front?'<rect x="22" y="20" width="76" height="65" rx="12" fill="#aeb6c0"/><rect x="29" y="27" width="62" height="50" rx="9" fill="#132739"/><circle cx="47" cy="48" r="6" fill="#a8e6ff"/><circle cx="73" cy="48" r="6" fill="#a8e6ff"/><path d="M49 62 Q60 73 71 62" fill="none" stroke="#a8e6ff" stroke-width="3"/>':back?'<rect x="22" y="20" width="76" height="65" rx="12" fill="#929ca8"/><path d="M35 34h50m-50 6h50m-50 6h50m-50 6h50m-50 6h50" stroke="#535d68" stroke-width="3"/>':'<rect x="42" y="20" width="36" height="65" rx="7" fill="#9aa5b2"/>';return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 108">'+art+'<path d="M51 85h18v9H51zM42 94h36v7H42z" fill="#9aa5b2"/></svg>');};
   const versionProfiles={
     original:{
       nameZh:'原版',nameEn:'Original',hostSprite:'mr-fun-computer',voice:'./assets/dance-audio/normal/computer.wav',
       pitch:1.35,rate:1.35,accent:'#6ec6ff',characters:safeCharacters,
       views:{front:originalComputer,left:originalComputer,right:originalComputer,back:originalComputer},
+      concert:{rate:1,detune:0,filter:0}
+    },
+    threeD:{
+      nameZh:'3D 版',nameEn:'Computer 3D',hostSprite:'mr-fun-computer',voice:'./assets/dance-audio/normal/computer.wav',
+      pitch:1.35,rate:1.35,accent:'#8ebcff',characters:safeCharacters,
+      views:Object.fromEntries(['front','left','right','back'].map(view=>[view,threeDView(view)])),
       concert:{rate:1,detune:0,filter:0}
     },
     pyramixed:{

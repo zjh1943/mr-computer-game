@@ -8748,7 +8748,7 @@ function startComputerTown3D(host) {
 function renderComputerDesktop() {
   if (!desktopInstalledApps) return;
   desktopInstalledApps.innerHTML = "";
-  installedComputerApps.filter((app) => !["chat", "store", "minecraft", "town"].includes(app)).forEach((app) => {
+  installedComputerApps.filter((app) => !["chat", "store", "minecraft", "town", "dance3d"].includes(app)).forEach((app) => {
     const button = document.createElement("button");
     button.type = "button";
     button.className = `desktop-app desktop-app-${app}`;
@@ -8998,7 +8998,7 @@ function openComputerApp(app) {
     return;
   }
   showComputerAppWindow(app);
-  if (app === "music" || app === "blocks3d" || app === "dance" || app === "dance3d") window.ComputerExperience?.fullscreen();
+  if (app === "music" || app === "blocks3d" || app === "dance") window.ComputerExperience?.fullscreen();
   saveGameState();
 }
 

@@ -9,7 +9,7 @@
   function sourceRenderScale(side,art){if(art?.screenDirections)return 1;const output=art?.observedPoses?.find(p=>p.pose==='idle')?.outputOrientation;if(output){const role=side==='player'?'player':'dad';return output===role?1:-1;}return art?.flip?(side==='player'?1:-1):(side==='player'?-1:1);}
   function friendActionFrame(age,hold=0){const tick=Math.floor(Math.max(0,age)*30+1e-7),sustain=Math.max(0,Math.ceil(Math.max(0,hold)*30)-4);return Math.min(8,tick<=4?tick:tick<=4+sustain?4:tick-sustain);}
   function friendPoseFrame(lane,age,hold=0){return lane<0?{pose:'idle',columns:1,frame:0}:{pose:['left','down','up','right'][lane],columns:9,frame:friendActionFrame(age,hold)};}
-  const catalog = {calculator:['算','计算器'],notes:['记','便签本'],tasks:['单','待办清单'],memory:['牌','记忆翻牌'],piano:['琴','小钢琴'],videos:['视','视频'],characters:['角','角色介绍'],mixbox:['合','节奏盒子音乐站'],dance:['舞','节奏音乐跳舞游戏'],dance3d:['3D','节奏盒子 3D'],blocks3d:['立','我的世界 3D']};
+  const catalog = {calculator:['算','计算器'],notes:['记','便签本'],tasks:['单','待办清单'],memory:['牌','记忆翻牌'],piano:['琴','小钢琴'],videos:['视','视频'],characters:['角','角色介绍'],mixbox:['合','节奏盒子音乐站'],dance:['舞','节奏音乐跳舞游戏'],blocks3d:['立','我的世界 3D']};
   const characterProfile=(group,sound,color,description)=>({age:'未公开',birthday:'未公开',group,sound,color,description});
   const characterProfiles={
     oren:characterProfile('节拍组','基础鼓点','橙色','橙色节拍手，负责稳定的基础节奏。'),raddy:characterProfile('节拍组','强劲鼓点','红色','红色鼓手，声音有力而直接。'),clukr:characterProfile('节拍组','金属镲片','银色','头顶转盘的银色演奏家。'),funbot:characterProfile('节拍组','机械节拍','银灰色','快乐机器人，会用机械节拍带动大家。'),vineria:characterProfile('节拍组','沙锤节奏','绿色','绿色藤蔓歌手，声音轻快。'),
@@ -118,11 +118,6 @@
   function sound(ctx,freq,start,duration=.16,type='sine',volume=.08){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(volume,start);g.gain.exponentialRampToValueAtTime(.001,start+duration);o.connect(g).connect(ctx.destination);o.onended=()=>{o.disconnect();g.disconnect();};o.start(start);o.stop(start+duration);}
   function mount(id,host){host.classList.add('extra-app');
     if(window.ArcadeGames?.catalog[id])return window.ArcadeGames.mount(id,host);
-    if(id==='dance3d'){
-      host.classList.add('computer-dance-3d');
-      const frame=document.createElement('iframe');frame.title='电脑先生 · 节奏盒子 3D';frame.src='/sprunki-3d.html?embedded=1';frame.allow='autoplay; fullscreen';frame.setAttribute('allowfullscreen','');frame.style.cssText='display:block;width:100%;height:100%;min-height:360px;border:0;background:#18263b';host.append(frame);
-      return ()=>{frame.src='about:blank';frame.remove();};
-    }
     if(id==='videos')return videos(host); if(id==='characters')return characters(host); if(id==='mixbox')return mixbox(host); if(id==='dance')return dance(host); if(id==='blocks3d')return blocks(host);
     if(id==='calculator'){
       const input=el('input',undefined,host);input.type='text';input.placeholder='输入两个数字，例如 12 × 3';input.setAttribute('aria-label','计算式');const out=el('output','',host);

@@ -1,5 +1,5 @@
 {
-  "version": "20261226-desktop-3d",
+  "version": "20261226-computer-3d",
   "songs": 22,
   "bytes": 452330281,
   "assets": [
@@ -990,12 +990,15 @@
     "/assets/sprunki-videos/Rl0rrnO-5uQ.webp",
     "/assets/sprunki-videos/Xp0wclT7zaA.webp",
     "/assets/sprunki-videos/a7maCc5wNCs.webp",
+    "/assets/sprunki-videos/catalog.json",
     "/assets/sprunki-videos/oi3FTvGrsLA.webp",
     "/assets/sprunki-videos/viyK3zCJzkM.webp",
     "/computer-apps.css",
     "/computer-apps.js",
     "/computer-experience.js",
     "/computer-knowledge.js",
+    "/computer-orbit-3d.css",
+    "/computer-orbit-3d.js",
     "/computer-portal.js",
     "/computer-settings.js",
     "/computer-voice.js",
@@ -1041,7 +1044,6 @@
     "/sprunki-video-library.js",
     "/sprunki-videos.css",
     "/sprunki-videos.js",
-    "/styles.css",
-    "/assets/sprunki-videos/catalog.json"
+    "/styles.css"
   ]
 }

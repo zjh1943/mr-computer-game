@@ -7,10 +7,10 @@
 
   const caption = document.createElement('div');
   caption.className = 'computer-idle-caption';
-  caption.textContent = '你好，我是电脑先生。';
+  caption.textContent = '♪ FUN time ♪';
   panel.append(caption); 
   let captionIndex=0; 
-  const captions=['你好，我是电脑先生。','点聊天和我说话吧！','电脑先生 · 在线']; 
+  const captions=['♪ FUN time ♪','你好，我是电脑先生。','♫ ♪ ♫','电脑先生 · 在线']; 
   setInterval(()=>{if(document.hidden)return;captionIndex=(captionIndex+1)%captions.length;caption.textContent=captions[captionIndex];},7000);
 
   const canvas = document.createElement('canvas');
@@ -209,6 +209,7 @@
   window.addEventListener('mr-computer-settings-change',sync);
   sync();
 })();
+
 
 
 

@@ -368,3 +368,12 @@
 @keyframes dance-streak-pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.85)}15%,70%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-65%) scale(1)}}
 .dance-result-actions{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){.dance-streak-notice.is-showing{animation:none;opacity:1}}
+
+.dance-menu-extras,.dance-result-actions{display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap}
+.dance-menu-extras select,.dance-menu-extras button,.dance-video-gallery button,.dance-video-gallery select{font:inherit;padding:.4rem .6rem;border-radius:6px}
+.dance-video-gallery{width:min(680px,94vw);max-height:90vh;overflow:auto;background:#202435;color:#fff;border:2px solid #737c99;border-radius:12px;z-index:100}
+.dance-video-gallery::backdrop{background:#000a}.dance-video-gallery header{display:flex;justify-content:space-between;align-items:center}.dance-video-gallery select{max-width:100%}.dance-video-gallery video{width:100%;max-height:55vh;background:#000}
+.dance-cinematic[data-visual-version=neon] .dance-stage{filter:saturate(1.45) contrast(1.08)}
+.dance-cinematic[data-visual-version=retro] .dance-stage{filter:sepia(.32) contrast(1.12)}
+.dance-cinematic[data-visual-version=soft] .dance-stage{filter:saturate(.75) brightness(1.08)}
+.dance-cinematic[data-visual-version=mono] .dance-stage{filter:grayscale(1) contrast(1.1)}

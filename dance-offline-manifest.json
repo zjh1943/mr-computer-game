@@ -1,5 +1,5 @@
 {
-  "version": "20261226-play-retry",
+  "version": "20261226-video-versions",
   "songs": 22,
   "bytes": 452330281,
   "assets": [
@@ -1041,6 +1041,7 @@
     "/sprunki-video-library.js",
     "/sprunki-videos.css",
     "/sprunki-videos.js",
-    "/styles.css"
+    "/styles.css",
+    "/assets/sprunki-videos/catalog.json"
   ]
 }

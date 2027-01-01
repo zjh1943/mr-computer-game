@@ -377,3 +377,4 @@
 .dance-cinematic[data-visual-version=retro] .dance-stage{filter:sepia(.32) contrast(1.12)}
 .dance-cinematic[data-visual-version=soft] .dance-stage{filter:saturate(.75) brightness(1.08)}
 .dance-cinematic[data-visual-version=mono] .dance-stage{filter:grayscale(1) contrast(1.1)}
+.dance-3d-link{display:inline-block;padding:.4rem .65rem;border:1px solid #91a6c4;border-radius:6px;color:inherit;text-decoration:none;background:#293b59}

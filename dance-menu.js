@@ -50,6 +50,7 @@
   versionSelect.value=versions.some(v=>v[0]===savedVersion)?savedVersion:'classic';
   function applyVersion(){host.dataset.visualVersion=versionSelect.value;try{localStorage.setItem('dance-visual-version',versionSelect.value);}catch{}}
   versionSelect.onchange=applyVersion;applyVersion();versionLabel.append(versionSelect);extras.append(versionLabel);
+  const stage3dLink=document.createElement('a');stage3dLink.href='/sprunki-3d.html';stage3dLink.textContent='3D 拖拽舞台';stage3dLink.className='dance-3d-link';extras.append(stage3dLink);
   const videoButton=document.createElement('button');videoButton.type='button';videoButton.textContent='视频收藏';extras.append(videoButton);
   overlay.querySelector('.dance-game-choice').before(extras);
   const videoDialog=document.createElement('dialog');videoDialog.className='dance-video-gallery';videoDialog.innerHTML='<header><strong>视频收藏</strong><button type="button" data-close>关闭</button></header><label>选择视频 <select data-video-list></select></label><p data-video-info></p><div data-video-player></div><button type="button" data-video-play>播放所选视频</button>';host.append(videoDialog);

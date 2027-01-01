@@ -1,3 +1,4 @@
+if(new URLSearchParams(location.search).has('embedded'))document.body.classList.add('embedded');
 import * as THREE from '/rhythm-world/vendor/three.module.min.js';
 const $=id=>document.getElementById(id), world=$('world'), msg=$('message');
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x75d7ff);scene.fog=new THREE.FogExp2(0x75d7ff,.014);

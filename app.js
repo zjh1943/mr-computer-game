@@ -8998,7 +8998,7 @@ function openComputerApp(app) {
     return;
   }
   showComputerAppWindow(app);
-  if (app === "music" || app === "blocks3d" || app === "dance") window.ComputerExperience?.fullscreen();
+  if (app === "music" || app === "blocks3d" || app === "dance" || app === "dance3d") window.ComputerExperience?.fullscreen();
   saveGameState();
 }
 

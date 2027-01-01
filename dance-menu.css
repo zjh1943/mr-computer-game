@@ -362,3 +362,9 @@
 .dance-mobile-character-swap.is-swapping .dance-mobile-old-icon { animation:dance-swap-old 340ms ease-in both !important; }
 .dance-mobile-character-swap.is-swapping .dance-mobile-new-icon { animation:dance-swap-new 720ms ease-out both !important; }
 .dance-failure-scene .dance-gray-person { display:none !important; }
+
+.dance-streak-notice{position:absolute;z-index:16;top:24%;left:50%;transform:translate(-50%,-50%);pointer-events:none;opacity:0;color:#fff4ae;font:900 clamp(20px,4vw,46px)/1.1 monospace;text-shadow:2px 2px #382746,-2px -2px #382746;white-space:nowrap}
+.dance-streak-notice.is-showing{animation:dance-streak-pop .95s ease-out both}
+@keyframes dance-streak-pop{0%{opacity:0;transform:translate(-50%,-50%) scale(.85)}15%,70%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-65%) scale(1)}}
+.dance-result-actions{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){.dance-streak-notice.is-showing{animation:none;opacity:1}}
